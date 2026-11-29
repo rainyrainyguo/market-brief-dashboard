@@ -4,6 +4,171 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-11-28-pm",
+      "date": "2026-11-28",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-11-28T18:58:00-08:00",
+      "summary": "晚报｜覆盖 11/28 08:06–18:58 PST，与早报去重。新增集中在地缘风险：沙特联军称拦截导弹并展开行动，胡塞声称袭击机场和能源设施；伊朗反对伊拉克边境贸易受外部干预。另有北京对台湾地方选举的新回应。周末未核实新市场报价、AI／半导体公司硬消息或机器人投资硬指标，不重播早报的 Google 算力意向和黑五数据。",
+      "cards": [
+        {
+          "id": "2026-11-28-pm-mideast",
+          "category": "macro",
+          "title": "宏观 / 市场环境：沙特拦截与胡塞袭击声明增加能源设施风险",
+          "status": "联军与胡塞各自声明；新增设施损害、减供未独立确认",
+          "importance": "高",
+          "body": [
+            "Reuters 11/28 20:40 UTC（12:40 PST）报道，沙特联军称拦截来袭导弹，并于周六晚展开针对胡塞作战资源的行动，未公布目标细节。胡塞称过去 48 小时袭击机场、炼厂、电站及 Hawiyah 天然气设施；具体日期与新增损害未明确，不把全部声明算成今天新战损。",
+            "Reuters 19:32 UTC（11:32 PST）另报道，伊朗安全官员会见伊拉克国家安全顾问时，反对外部势力干预两国经济合作。边境关闭及美方要求有此前报道背景；本期新增是伊朗回应，不是今天新颁布全面贸易禁令。"
+          ],
+          "whyImportant": "海上封锁、陆路贸易压力与沙特设施安全可能相互强化，但政治声明、拦截成功与实际供给损失必须分开。",
+          "investmentImpact": "分析：设施／航运风险→能源与运保成本→通胀→Fed 路径／美债收益率→高估值科技折现压力；避险买债可能短期反向影响利率。观察沙特设施实际运行、船流与保险及伊拉克通关执行；未核实新增减供数量，不由袭击声明直接计算油价或科技股跌幅。",
+          "tags": [
+            "美伊",
+            "中东",
+            "沙特",
+            "胡塞",
+            "伊拉克",
+            "原油",
+            "天然气",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜拦截、行动与胡塞声明的证据边界",
+              "url": "https://www.reuters.com/world/middle-east/saudi-arabia-intercepts-missiles-houthis-claim-attacks-riyadh-airport-energy-2026-11-28/"
+            },
+            {
+              "title": "Reuters｜伊朗对伊拉克边境贸易压力的回应",
+              "url": "https://www.reuters.com/world/middle-east/iran-urges-iraq-reject-us-interference-cross-border-trade-2026-11-28/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-28-pm-environment",
+          "category": "macro",
+          "title": "宏观 / 市场环境：风险消息新增，市场定价仍待恢复交易验证",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未取得油气同合约可靠新报价、美债收益率及期限溢价、美元、信用利差或实际资金流的新变化；不能把周五收盘当作周六对新冲突消息的反应。OPEC+ 11/29 决议仍待公布，会前消息不等于正式产量决定。",
+            "未核实新增美国 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、财政赤字／发债政策或美国选后财政、贸易、关税和监管措施正式落地；日本政府债务、JGB／日元及资金回流也没有本窗口合格新证据。"
+          ],
+          "whyImportant": "冲突新闻可能影响下一次开盘，但截至截稿没有可验证的新价格或资金流，不能宣布市场已经重新定价。",
+          "investmentImpact": "条件观察：财政发债→期限溢价→长端利率→科技估值；日本收益率提高→资金回流／日元融资成本上升→全球风险流动性。结合 OPEC+ 正式文本和恢复交易后的能源、美债、美元、信用走势验证，区分事实、市场预期与分析。",
+          "tags": [
+            "OPEC+",
+            "美债",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "日元",
+            "Fed",
+            "美元",
+            "信用利差",
+            "资金流",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜OPEC+ 会前报道，仅作待决事项跟踪",
+              "url": "https://www.reuters.com/business/energy/opec-may-roll-over-current-oil-output-targets-sunday-meeting-sources-say-2026-11-26/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-28-pm-taiwan",
+          "category": "semi",
+          "title": "半导体／地缘政治：北京回应台湾选举，暂无芯片供给变化",
+          "status": "双方政治表态；不是新禁运或已确认的军事升级",
+          "importance": "中",
+          "body": [
+            "Reuters 11/29 01:15 UTC（洛杉矶 11/28 17:15）报道，北京就台湾地方选举表示统一趋势不会改变；台湾陆委会要求尊重选民选择，并主张无前提、对等对话。新增是选后双方回应，早报席位结果不重复。",
+            "报道提及的军机、军舰活动发生在周五，不包装成本窗口新演习。未核实本期 TSMC 产能、出货、电力或物流变化，也没有新芯片管制或停工证据。"
+          ],
+          "whyImportant": "政治措辞可能影响风险溢价，但到半导体供给和盈利之间仍需实际政策、军事或运营证据。",
+          "investmentImpact": "分析／观察：对 TSMC、台湾先进制程及封装供应链，优先跟踪实际航运、设施运营、客户交付与正式政策，不把地方选举后的惯常立场表态直接外推为断供、涨价或估值折价已发生。",
+          "tags": [
+            "TSMC",
+            "台湾",
+            "两岸",
+            "地缘风险",
+            "半导体供应链"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜北京及台湾方面的选后回应",
+              "url": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-28-pm-ai",
+          "category": "ai",
+          "title": "AI / 科技：暂无足以调整盈利或 CapEx 判断的新确认",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实本窗口新增重大签约、客户付款、公司业绩／指引或可量化 CapEx 变化。早报 Google 追加 SpaceX 算力的意向、黑五统计，以及此前 NVDA 设备文件、发运暂停和 OpenAI／苹果诉讼不重复。",
+            "尚无可核实的新合同金额、受影响交付数量或恢复发运日期；周末评论、用户投诉和旧报道再分发不替代公司披露及独立验证。"
+          ],
+          "whyImportant": "新闻讨论热度不等同于新增收入、现金回收或订单取消，不能在同一风险上重复扣减估值。",
+          "investmentImpact": "观察清单：GOOGL／SPCX 是否将租赁意向转成合同；NVDA、DELL、SMCI 的许可、交付和回款；CRWV／NBIS 融资成交及客户付款；存储价格、库存和真实采购。没有新增硬证据前，不由评论重算行业需求。",
+          "tags": [
+            "AI",
+            "GOOGL",
+            "SPCX",
+            "NVDA",
+            "DELL",
+            "SMCI",
+            "CRWV",
+            "NBIS",
+            "CapEx"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA｜官方披露跟踪入口，非本期新订单证据",
+              "url": "https://nvidianews.nvidia.com/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-28-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无窗口内合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实零样本泛化、跨本体迁移、触觉／力控、数据效率、人工接管率／uptime、硬件经济性或真实付费 deployment／design win 的窗口内可比新增。",
+            "论文周末解读、合作备忘录、试生产目标和普通 demo 不替代实机指标及付费验收，不用旧研究或演示凑数；以下仅是官方跟踪入口。"
+          ],
+          "whyImportant": "可投资的部署进展需要可比成功率、接管、连续运行、完整成本及客户付款，不能只看演示完成任务。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体迁移损耗、触觉／力控精细操作、每任务数据量、每百次人工接管、连续运行与恢复、执行器／手／传感器／电池／减速器成本、付款及复购。继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期新硬指标支持调整盈利判断。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Physical Intelligence｜官方研究跟踪入口",
+              "url": "https://www.pi.website/blog"
+            },
+            {
+              "title": "NVIDIA｜官方公告跟踪入口",
+              "url": "https://nvidianews.nvidia.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-am",
       "date": "2026-11-28",
       "period": "am",
