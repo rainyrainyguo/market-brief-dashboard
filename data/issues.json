@@ -4,6 +4,183 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-11-29-am",
+      "date": "2026-11-29",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-11-29T08:07:00-08:00",
+      "summary": "早报｜覆盖 11/28 18:58–11/29 08:07 PST，与昨晚去重。重点是 OPEC+ 会后未给出后续产量新数字、红海港口威胁及巴基斯坦派兵的公开确认；市场尚未恢复交易，不能宣称价格已反映升级。机器人新增 Walker S3 工程指标声明，仍缺独立产线验证；AI／半导体暂无窗口内合格盈利或订单新增。",
+      "cards": [
+        {
+          "id": "2026-11-29-am-opec",
+          "category": "macro",
+          "title": "宏观 / 市场环境：OPEC+ 正式文本未公布后续产量新数字",
+          "status": "正式会后声明已发布；会前维持产量预期未成为已公布的新配额",
+          "importance": "高",
+          "body": [
+            "11/29 OPEC+ 第 42 次部长级会议正式文本认可最大可持续产能评估作为 2027 年基线参考；部分成员要求进一步讨论，至 2027 年 3 月底完成。后续所需产量决定留待 2027 年 6 月 6 日会议，或市场条件允许时提前作出；本次没有列出后续产量新数字。",
+            "同日七国声明强调航运安全，并称运输与保险成本超过商品价值三分之一；这是产油国集体声明口径，不是本期独立测算的每条航线现货费率。此前 Reuters 所报首季不变仍属消息人士预期，不能替代已发布文本。"
+          ],
+          "whyImportant": "从会前预期进入正式政策文本阶段，但实际供给、出口能力与名义配额仍是不同变量；未见明确新数字，不等于自动增产或已减产。",
+          "investmentImpact": "分析：航运／保险摩擦→到岸油价与通胀→Fed 路径、美债收益率→科技／半导体估值。观察后续补充配额、实际出口与运保报价；若供给恢复而需求偏弱，油价也可能回落，不能仅凭声明单向推断科技股涨跌。",
+          "tags": [
+            "OPEC+",
+            "原油",
+            "航运保险",
+            "通胀",
+            "Fed",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "OPEC｜11/29 第 42 次部长级会议正式声明",
+              "url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
+            },
+            {
+              "title": "OPEC｜11/29 七国正式声明",
+              "url": "https://www.opec.org/pr-detail/2055623-29-november-2026.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-am-redsea",
+          "category": "macro",
+          "title": "宏观 / 市场环境：红海港口威胁升级，巴基斯坦公开确认派兵",
+          "status": "军方部署声明已确认；袭击与损害仍须区分各方说法",
+          "importance": "高",
+          "body": [
+            "Reuters 11/29 09:53 UTC（01:53 PST）报道，胡塞威胁吉达等沙特红海港口，称是回应 Ras Isa 遇袭；联军此前要求该港撤离，随后称进行军事回应，但未具体确认袭击该港。新增是港口威胁及撤离／回应，不重播昨晚拦截声明，也不把威胁当成已发生减供。",
+            "Reuters 08:59 UTC（00:59 PST）报道，巴军周日首次公开说明：部队周六已出发，任务在沙特境内。人数、具体任务及期限未披露；这是部署公开确认，不等于已进入也门地面作战。"
+          ],
+          "whyImportant": "能源基础设施风险向港口和区域防务协作扩展；运输中断与冲突扩大概率值得上调关注，但新增实际损失量仍不清楚。",
+          "investmentImpact": "分析／观察：港口威胁→绕航、保险与油气交付风险→通胀和风险溢价→高估值 NVDA、TSMC 及科技板块折现压力；避险买债也可能暂时压低收益率。优先检查港口运营、船流、设施产出及保险，不能由派兵声明直接推算油价或科技股跌幅。",
+          "tags": [
+            "美伊",
+            "中东",
+            "胡塞",
+            "红海",
+            "沙特",
+            "巴基斯坦",
+            "能源供应"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜红海港口威胁与 Ras Isa 证据边界",
+              "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/"
+            },
+            {
+              "title": "Reuters｜巴军首次公开说明派兵",
+              "url": "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-am-market",
+          "category": "macro",
+          "title": "宏观 / 市场环境：周末无合格新定价，利率与流动性待开盘验证",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未取得原油／天然气同合约可靠新成交、美债收益率／期限溢价、美元、信用利差或实际资金流的新变化；周五收盘不能当成周日冲突消息的市场反应。",
+            "未核实本窗口新增 CPI／PPI／PCE、就业／工资、Fed 决议／点阵图、美国财政赤字／发债政策或选后财政、贸易、关税、监管正式变化；日本政府债务、JGB／日元及实际资金回流也没有合格新增。"
+          ],
+          "whyImportant": "新闻风险增加与市场已重新定价必须分开；缺少报价和资金流证据时，不给出虚假的即时方向或幅度。",
+          "investmentImpact": "观察清单：战争→油价→通胀→美债→科技估值；财政／发债→期限溢价→长端利率；日本收益率→资金回流／日元融资成本→全球风险资产流动性。恢复交易后对照能源、美债、美元与信用，而非把降息、日元套利平仓或资金流出传闻当成事实。",
+          "tags": [
+            "美债",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "日元",
+            "Fed",
+            "美元",
+            "信用利差",
+            "资金流",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "OPEC｜本期供给政策依据；并非市场成交报价",
+              "url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-am-tech",
+          "category": "semi",
+          "title": "AI / 半导体 / 科技：暂无合格新增订单或盈利变化",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实窗口内重大新合同、客户付款、公司业绩／指引、CapEx 或芯片出口许可实质变化；Google／SpaceX 算力意向、黑五数据和既有 NVDA／OpenAI 风险不重复计入。",
+            "今天再传播的 TSMC 亚利桑那活动安排与 A14 PDK，以及 DeepSeek 昇腾算子更新均有更早原始日期；FlashMLA 官方更新标为 11/26，不能按周日报道日期算新催化。"
+          ],
+          "whyImportant": "同一消息被重新解读不会自动增加订单、收入或现金流；投资判断需要可验证的新增交付与商业数据。",
+          "investmentImpact": "观察清单：NVDA／DELL／SMCI 的许可、交付和回款，GOOGL／SPCX 租赁意向转合同，CRWV／NBIS 融资与客户付款，存储实际采购及库存；没有新证据前，不因旧文再传播重算需求或估值。",
+          "tags": [
+            "AI",
+            "半导体",
+            "NVDA",
+            "TSMC",
+            "GOOGL",
+            "SPCX",
+            "DELL",
+            "SMCI",
+            "CRWV",
+            "NBIS"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA｜官方披露跟踪入口，非本期新订单证据",
+              "url": "https://nvidianews.nvidia.com/"
+            },
+            {
+              "title": "DeepSeek｜FlashMLA 官方日期，用于去重",
+              "url": "https://github.com/deepseek-ai/FlashMLA"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：Walker S3 有工程指标，尚缺产线验收",
+          "status": "厂商指标经媒体转述；独立可靠性与付费部署未验证",
+          "importance": "中",
+          "body": [
+            "IT之家 11/29 14:53 中国时间（11/28 22:53 PST）报道 Walker S3 发布：厂商称单次作业最长 8 小时、30 秒双电池热插拔，模块化设计令故障修复时间下降 76%。未披露这些比较的完整任务、负载、样本和测试条件；本期未取得对应可读取的官方测试报告。",
+            "这些是续航／可维护性信号，不是已验证的连续产线 uptime、低接管率或客户付款。Samsung 原型／CES 计划尚未给出合格部署指标，不将演示本身计作突破；其余重点公司的七项投资指标暂无窗口内合格新增。"
+          ],
+          "whyImportant": "换电与维修时间影响有效工时及总拥有成本，方向有意义；但额定续航与故障修复改善不能直接推出全天无人运行或正毛利。",
+          "investmentImpact": "观察清单：同任务真实 uptime、每百次人工接管、故障间隔与修复分布、售价／维护／电池成本、付费验收与复购；同时要求零样本泛化、跨本体迁移、触觉／力控及每任务数据量的可比结果。继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂不据厂商指标上调零部件销量或盈利预测。",
+          "tags": [
+            "Physical AI",
+            "Walker S3",
+            "续航",
+            "换电",
+            "可维护性",
+            "硬件经济性",
+            "可靠性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "IT之家｜发布当日厂商指标转述，非独立产线测试",
+              "url": "https://www.ithome.com/1/034/100.htm"
+            },
+            {
+              "title": "UBTECH｜官网核查入口，未取得本期完整测试报告",
+              "url": "https://www.ubtrobot.com/cn/"
+            },
+            {
+              "title": "Reuters｜Samsung 原型计划；不作为部署突破",
+              "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-pm",
       "date": "2026-11-28",
       "period": "pm",
