@@ -4,6 +4,185 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-11-30-am",
+      "date": "2026-11-30",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-11-30T07:58:00-08:00",
+      "summary": "早报｜覆盖 11/29 18:58–11/30 07:58 PST，与昨晚去重。最重要新增是 NVIDIA 将非美国 neocloud 纳入位置核验要求，以及中国发布腿式机器人相关出口许可规定。美股开盘与韩国收盘显示风险偏好修复，但加息预期仍高；油价从亚洲早盘回落转为上涨。Tesla／SpaceX 接近合并仍是消息人士报道，不是已签约。",
+      "cards": [
+        {
+          "id": "2026-11-30-am-nvda",
+          "category": "semi",
+          "title": "NVIDIA 正式扩大出口合规：非美国 neocloud 须用芯片身份与位置核验工具",
+          "status": "公司正式公告；实施成效与违规调查结论仍待验证",
+          "importance": "高",
+          "body": [
+            "NVIDIA 11/30 公告要求非美国 neocloud 使用 Fleet Intelligence，核验产品身份与位置以供 BIS 审计，并继续客户现场发货后核查。公司称工具目前覆盖超过 10 万颗数据中心 GPU；这是公司口径，不代表所有海外 GPU 已完成核验，也没有公告远程关机功能。",
+            "新增首席合规官向 CEO 和董事会汇报，正在评估外部人选；另设安全及全球情报／国家安全领导岗位。公司称正执行既有远程云访问规则；新增是企业执行措施，不是本日新颁布一套美国禁令。",
+            "技嘉 11/30 记者会另称，已将据报出现在上海的服务器序列号追溯至 2025 年末向马来西亚客户的交付，不知道如何流入上海；称若发现客户违约将立即停运。追溯交付不等于已裁定谁参与转运，也不等于该客户已被确认停供。"
+          ],
+          "whyImportant": "昨晚的条件性政治表态开始对应具体客户核验要求；合规成本、设备可用范围和回款风险可能沿服务器与算力租赁链条传导。",
+          "investmentImpact": "分析／观察：位置核验与客户审查→海外算力利用／交付和融资条件→NVDA、DELL、SMCI 及 neocloud 收入质量。区分合规投入与需求减少，公告未量化取消订单；优先看覆盖率、审计结果、许可与恢复交付、应收回款，以及合规官对董事会的独立报告是否有效。",
+          "tags": [
+            "NVDA",
+            "出口合规",
+            "Fleet Intelligence",
+            "neocloud",
+            "技嘉",
+            "DELL",
+            "SMCI",
+            "回款"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA｜11/30 出口合规与安全领导安排正式公告",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+            },
+            {
+              "title": "Reuters｜技嘉记者会的序列号追溯与条件性停运表态",
+              "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：中国发布腿式机器人及相关技术出口许可规定",
+          "status": "正式公告；12/29 生效，许可制并非全面禁运",
+          "importance": "高",
+          "body": [
+            "商务部、海关总署 11/30 20:00 中国时间（04:00 PST）发布第 63 号公告，12/29 起实施。范围包括达到条件的足式／轮足机器人、专用于受控机器人的一体化关节，以及为各类腿式机器人专门设计的有关软件、技术；不能把硬件门槛套用于全部软件／技术。",
+            "受控一体化关节须同时满足最大扭矩大于 200 N·m、扭矩密度大于 100 N·m/kg，并专用于受控机器人。不能拼接成受控物项的单足／双足机器人不在 2B905.a 硬件范围；软件／技术条目须另核对。2E905.f 基础研究运动与作业控制技术另有例外。",
+            "出口受控物项须申请许可；商务部称合规申请将予批准。本期没有新增可比泛化、跨本体迁移、触觉／力控、数据效率、接管率／uptime 或付费部署指标；监管变化本身不是性能突破。"
+          ],
+          "whyImportant": "真正的投资新增是跨境硬件、软件和技术供给的合规边界，可能影响海外客户交付与研发协作，而非一个普通 demo。",
+          "investmentImpact": "分析／观察：识别受控物项→许可与交付周期→海外部署成本／收入确认。Unitree 等中国供应商须逐型号核对；不能由许可制直接推导 Harmonic Drive、Nabtesco、THK、Nidec 或 ON、ADI、TER 获得替代订单。继续跟踪 NVDA、TSLA、Figure、Google／Gemini Robotics、Physical Intelligence 的真实 design win，以及关节／手／传感器／电池／减速器成本、客户付款和复购。",
+          "tags": [
+            "Physical AI",
+            "中国出口管制",
+            "Unitree",
+            "一体化关节",
+            "软件技术",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "商务部／海关总署｜第 63 号公告原文、范围与例外",
+              "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+            },
+            {
+              "title": "商务部｜12/29 生效与许可审查说明",
+              "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-am-markets",
+          "category": "macro",
+          "title": "宏观 / 市场环境：科技反弹扩展到现货，利率约束尚未解除",
+          "status": "美股为开盘快照、韩国为收盘；加息概率仍是市场预期",
+          "importance": "高",
+          "body": [
+            "Reuters 09:35 EST（06:35 PST）快照：标普 500 升 0.62%、纳指升 1.02%，同期报道 SOX 升 2.5%；均不是美股最终收盘。韩国 KOSPI 11/30 收盘升 6.21%，Samsung 升 7.04%、SK Hynix 升 11.44%；市场稳定基金启用预期是背景，不能把计划规模当成当天已投入金额。",
+            "MarketWatch 11:50 UTC（03:50 PST）报道，10 年美债收益率约 4.928%、2 年约 4.724%；12/9 加息 25bp 的市场概率约 99.6%。这些与股市不是同一分钟报价，且高概率不等于 Fed 已作决定。",
+            "本窗口未核实新增美国 CPI／PPI／PCE、就业／工资、Fed 决议／点阵图，或美国财政赤字／发债、选后贸易／关税／监管正式政策变化。没有合格新期限溢价、信用利差或净资金流量化证据；日本讲话与昨晚 JGB／日元反应不重播，未据此确认资金大规模回流。"
+          ],
+          "whyImportant": "反弹已从昨晚期货进入今天现货，但涨价并不等于存储盈利或 AI CapEx 上修；资产价格与基本面证据需要分开。",
+          "investmentImpact": "分析／观察：强就业／工资→通胀黏性→Fed 更紧→科技折现率；财政／发债→期限溢价→长端利率；日本收益率→资金回流诱因／日元融资成本→全球流动性。以上是待验证传导，不是本期已量化归因。对 MU、SNDK、SK Hynix，继续用价格、库存、客户采购验证盈利，而非由一天大涨宣布周期反转。",
+          "tags": [
+            "美股",
+            "SOX",
+            "SK Hynix",
+            "Samsung",
+            "Fed",
+            "美债",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "日元",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜09:35 EST 美股开盘快照",
+              "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+            },
+            {
+              "title": "KBS｜KOSPI 与存储股收盘，基金启用预期",
+              "url": "https://world.kbs.co.kr/service/news_view.htm?Seq_Code=205920&lang=e"
+            },
+            {
+              "title": "MarketWatch｜美债与 Fed 市场概率快照",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-chip-names-south-korea-double-stock-rescue-fund-15-billion/card/treasury-yields-mixed-ahead-of-crucial-data-yo9NKbJ8xxFEc2tX5nJY"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-am-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：布伦特转涨，仍须把冲突、实际供给与换月分开",
+          "status": "已发生盘中价格；不是新增战损或最终结算",
+          "importance": "中",
+          "body": [
+            "Reuters 13:50 UTC（05:50 PST）快照：布伦特 1 月合约 96.32 美元／桶、较前结算升 0.9%；2 月合约 91.94、升 1.10 美元。相较昨晚亚洲早盘回落已转为上涨，1 月合约今天到期；跨合约价差不作为单日涨跌。",
+            "本期没有独立核实新的沙特设施实际减供数量，也未取得合格天然气同合约新报价；昨晚胡塞袭击声明、OPEC+ 会后文本及既有美国封锁背景不再当新事件重播。"
+          ],
+          "whyImportant": "能源价格反应已经变化，但战争新闻、油价风险溢价和实际出口损失并非一回事，仍不能机械归因。",
+          "investmentImpact": "分析／观察：战争／航运成本→油气到岸成本→通胀→美债与 Fed→科技估值。若实际出口持续恢复，供给又可能限制涨幅；结合船流、保险、库存及同合约报价验证，不能由原油转涨宣布天然气同步上涨或高估值科技必跌。",
+          "tags": [
+            "美伊",
+            "中东",
+            "原油",
+            "天然气",
+            "合约换月",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜13:50 UTC 布伦特分合约报价与供给背景",
+              "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-am-tesla",
+          "category": "ai",
+          "title": "AI / 科技：Tesla／SpaceX 接近全股票合并的报道，尚无已签协议",
+          "status": "消息人士报道；时间与条款未获公司正式确认",
+          "importance": "中",
+          "body": [
+            "WSJ 报道双方正接近全股票合并，可能年底前或稍后达成协议，亦可能拖延；Reuters 11/29 22:32 EST（19:32 PST）转述。这里的“可能达成”不是已经签署、获批或完成交易。",
+            "本期未取得公司正式协议、交换比例或完整财务条款，不把市场评论中的目标价格、潜在溢价或指数纳入预测当成确定收益；合并报道也不是 Optimus 的新订单或机器人可靠性证据。"
+          ],
+          "whyImportant": "若推进，股票持有者面对的是资产组合、稀释与治理结构变化，需要按交易条款重新估值，而不只是增加一个 AI／机器人故事。",
+          "investmentImpact": "分析／观察：换股比例与估值→双方股东经济权益→融资及治理安排→估值折溢价。优先等待正式文件与审议条件，检查资本开支和现金流是否互相承担；没有条款前，不给出并购套利价差、确定协同利润或被动资金流入金额。",
+          "tags": [
+            "TSLA",
+            "SPCX",
+            "并购报道",
+            "换股",
+            "稀释",
+            "公司治理"
+          ],
+          "sources": [
+            {
+              "title": "WSJ｜接近合并的原始消息人士报道",
+              "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+            },
+            {
+              "title": "Reuters／Yahoo｜转述时间与未完成状态",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-pm",
       "date": "2026-11-29",
       "period": "pm",
