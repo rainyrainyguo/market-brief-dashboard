@@ -4,6 +4,210 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-11-29-pm",
+      "date": "2026-11-29",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-11-29T18:58:00-08:00",
+      "summary": "晚报｜覆盖过去约 12 小时（06:58–18:58 PST），与早报去重。亚洲开盘带来新定价：日本加息信号推动 JGB／日元，油价早盘回落，美股期货上涨但 Fed 加息预期仍高。补入早报未覆盖的美国芯片管制条件性表态；中国 PMI 显示生产改善、需求仍弱。机器人没有实质新增。",
+      "cards": [
+        {
+          "id": "2026-11-29-pm-japan",
+          "category": "macro",
+          "title": "宏观 / 市场环境：植田释放加息信号，JGB 与日元作出反应",
+          "status": "讲话与盘中价格已发生；12 月加息仍是预期",
+          "importance": "高",
+          "body": [
+            "日本时间 11/30 上午（洛杉矶 11/29 下午），植田和男在名古屋讲话称，将在包括下次会议在内的每次会议适当决策；在基础通胀大体达到 2% 后，需关注上行风险。当前政策利率约 1.25%；讲话不是今天已加息至 1.5% 的决议。",
+            "Reuters 11/30 02:04 UTC（11/29 18:04 PST）盘中报道：10 年 JGB 收益率升 5bp 至 2.69%。另篇汇市早盘快照为美元兑日元 159.44、日元升约 0.1%；不同截点，不拼成同一分钟行情。"
+          ],
+          "whyImportant": "这是早报后真实的政策沟通与市场反应；日元融资和日本资产回报要求会影响全球风险仓位，而不仅是日本银行股。",
+          "investmentImpact": "分析：日本收益率提高→本土资金回流诱因／日元融资成本上升→全球风险资产流动性收紧→高估值科技折现压力。但本期没有实际大规模回流或套利平仓证据；继续看 JGB 曲线、日元、跨境证券流与 12/17–18 决议，不能由 5bp 直接推算美股跌幅。",
+          "tags": [
+            "日本央行",
+            "JGB",
+            "日元",
+            "加息预期",
+            "全球流动性"
+          ],
+          "sources": [
+            {
+              "title": "日本央行｜植田名古屋讲话原文",
+              "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf"
+            },
+            {
+              "title": "Reuters／Economic Times｜JGB 盘中快照",
+              "url": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms"
+            },
+            {
+              "title": "Reuters｜美元／日元与 Fed 定价",
+              "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-pm-oil",
+          "category": "macro",
+          "title": "宏观 / 市场环境：胡塞从威胁转为宣称袭击，原油早盘却回落",
+          "status": "袭击为胡塞声明；油价为已发生盘中报价，非结算",
+          "importance": "高",
+          "body": [
+            "早报后的 Reuters 更新称，胡塞宣称袭击吉达港及沙特东部两处天然气设施，沙特未确认；联军称在 Ras Isa 摧毁五项胡塞作战能力。新增是双方行动声明，仍不能据此确认沙特设施停产或天然气减供。",
+            "11/30 01:29 UTC（11/29 17:29 PST），布伦特 1 月合约 94.94 美元／桶、跌 0.52%；更活跃的 2 月合约 90.46、跌 0.38 美元；WTI 82.96、跌 0.14%。布伦特 1 月合约周一到期，两个合约的价差不是同合约暴跌；报价也不是最终收盘。"
+          ],
+          "whyImportant": "升级新闻尚未令这次油价快照上涨；名义产量安排、真实出口与运输风险共同决定供需，不能机械使用“战争必然推高油价”。",
+          "investmentImpact": "分析：战争→实际油气损失／运保成本→通胀→美债与 Fed→科技估值；若出口继续、油价回落，通胀压力可能被部分抵消。观察沙特设施运行、港口船流和同合约价格；未取得可靠天然气新报价。OPEC+ 正式决定早报已完整说明，本期不重复算新催化。",
+          "tags": [
+            "美伊",
+            "胡塞",
+            "沙特",
+            "原油",
+            "天然气",
+            "合约换月",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜胡塞袭击声明、沙特未确认及联军回应",
+              "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/"
+            },
+            {
+              "title": "Reuters｜01:29 UTC 原油分合约报价",
+              "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-pm-export",
+          "category": "semi",
+          "title": "半导体：白宫顾问称若先进芯片流入中国获证实，将收紧管制",
+          "status": "条件性政策表态；不是新规则生效或违规事实裁定",
+          "importance": "高",
+          "body": [
+            "Bloomberg 11/29 10:14 EST（07:14 PST）报道 Hassett 在 CNN 表示：若证实先进芯片直接或经境外数据中心落入不当使用者手中，管制需要收紧；下一代芯片也将受更严审查。本条在过去约 12 小时内，早报未覆盖，现补入并标明时间。",
+            "他没有在该表态中确认最新芯片已流入中国，也未公布新规则文本、生效日、许可范围或受影响金额；不能写成今天已经新增禁运或确认 NVDA 订单取消。"
+          ],
+          "whyImportant": "管制讨论可能覆盖境外数据中心的间接使用，对海外算力租赁和客户尽调的影响可能超出实体芯片直接出口。",
+          "investmentImpact": "分析／观察：条件性政治表态→正式商务部规则／许可执行→客户可用算力与交付回款→NVDA、DELL、SMCI 及云商收入／风险溢价。重点看是否扩大远程使用限制、既有合同过渡安排和实际发运；中期选举后的政治压力不等同于已通过法律，不重复扣减同一批订单。",
+          "tags": [
+            "NVDA",
+            "出口管制",
+            "境外数据中心",
+            "DELL",
+            "SMCI",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "Bloomberg／Yahoo｜Hassett 条件性表态及发布时间",
+              "url": "https://ca.finance.yahoo.com/news/us-tighten-controls-chips-reached-151450980.html/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-pm-markets",
+          "category": "macro",
+          "title": "宏观 / 市场环境：股指期货反弹与加息预期并存",
+          "status": "早盘市场快照；Fed 概率不是政策决定",
+          "importance": "高",
+          "body": [
+            "Reuters 11/30 亚洲早盘快照：标普 500 期货升 0.5%、纳指期货升 0.6%；10 年美债收益率约 4.940%。这些是恢复交易后的观察值，不是美国周一现货收盘，也不能认定美债本窗口已大幅上行。",
+            "另一篇 01:44 UTC（17:44 PST）汇市报道显示美元指数 104.08，并引述 FedWatch：12/9 加息 25bp 被定价为近乎确定。尚未发布的美国就业、工资数据以及未来点阵图不能写成事实。",
+            "未核实本窗口新增美国 CPI／PPI／PCE、Fed 决议、财政赤字／发债政策或关税／监管正式文本变化；期限溢价、信用利差和实际资金流也无合格新量化证据。"
+          ],
+          "whyImportant": "风险偏好修复与高利率约束可以同时存在；科技股反弹不代表加息风险消失，美元走强也不自动证明有多少外资净流入。",
+          "investmentImpact": "分析／观察：强就业／工资→通胀黏性→Fed 更紧→科技折现率；财政／发债压力→期限溢价→长端利率，但本期未量化后者贡献。重点看本周就业实际值相对预期、收益率曲线、美元和信用利差；不把期货上涨当作 NVDA 或存储盈利已经改善。",
+          "tags": [
+            "Fed",
+            "加息预期",
+            "美债",
+            "美元",
+            "财政发债",
+            "期限溢价",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜亚洲开盘、股指期货与美债快照",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+            },
+            {
+              "title": "Reuters｜美元及 FedWatch 预期",
+              "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-pm-demand",
+          "category": "ai",
+          "title": "AI / 科技需求环境：中国 PMI 生产改善，订单仍在收缩区间",
+          "status": "官方数据已发布；不是科技企业新增订单",
+          "importance": "中",
+          "body": [
+            "国家统计局 11/30 09:30 中国时间（11/29 17:30 PST）发布：制造业 PMI 49.4，较上月升 0.1；生产指数 50.5、升 0.7；新订单 49.4、与上月持平。制造业整体仍低于 50，生产回升尚未得到订单扩张配合。",
+            "AI／半导体公司层面，本窗口未核实新增重大签约、客户付款、盈利指引或 CapEx 变化；早报的 Walker S3、既有算力意向和旧算子更新不再计入。"
+          ],
+          "whyImportant": "广泛工业需求与 AI 数据中心投资不能混为同一周期；PMI 温和回升不等于传统半导体订单已全面复苏。",
+          "investmentImpact": "分析／观察：生产强于订单→后续去库存／补库存路径仍需验证。对 ON、ADI 等工业／汽车相关芯片，更看客户库存与订单；对 MU、SNDK、SK Hynix，仍以服务器及存储实际采购、价格与库存判断，不能由总量 PMI 推出 HBM／NAND 需求反转。",
+          "tags": [
+            "中国PMI",
+            "工业需求",
+            "ON",
+            "ADI",
+            "MU",
+            "SNDK",
+            "SK Hynix",
+            "AI CapEx"
+          ],
+          "sources": [
+            {
+              "title": "国家统计局｜11 月 PMI 原始表及发布时间",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+            },
+            {
+              "title": "NVIDIA｜官方披露跟踪入口，非本期新订单证据",
+              "url": "https://nvidianews.nvidia.com/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无早报后的合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实早报后零样本泛化、跨本体迁移、触觉／力控精细操作、数据效率、人工接管／uptime、硬件经济性或真实付费部署／design win 的可比新增。Walker S3 厂商指标与 Samsung 原型计划早报已讲，不再重播。",
+            "新出现的二次解读、融资回顾及部署目标没有替代客户验收或可复现测试；以下是官方跟踪入口，不作为新突破证据。"
+          ],
+          "whyImportant": "机器人投资价值取决于稳定完成任务的成本及客户付款，演示和计划本身不能确认商业化拐点。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体迁移损耗、触觉／力控、每任务数据量、每百次接管、连续运行与恢复、执行器／手／传感器／电池／减速器成本、付款及复购。继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；无新证据支持本期调整盈利判断。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Physical Intelligence｜官方研究跟踪入口",
+              "url": "https://www.pi.website/blog"
+            },
+            {
+              "title": "NVIDIA｜官方公告跟踪入口",
+              "url": "https://nvidianews.nvidia.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-am",
       "date": "2026-11-29",
       "period": "am",
