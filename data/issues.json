@@ -4,6 +4,260 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-01-am",
+      "date": "2026-12-01",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-01T08:08:00-08:00",
+      "summary": "早报｜覆盖上期 11/30 19:05 至 12/1 08:08 PST。宏观优先：霍尔木兹新袭击声明伴随油价上行，十年美债超过 5%；美国制造业与职位空缺仍有韧性。AI 融资约束出现银行端证据；NVIDIA 出口调查新增合同记录，推理合作扩展至 Cerebras。机器人新增安全认证公告，尚无可比商业化硬指标。",
+      "cards": [
+        {
+          "id": "2026-12-01-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价重新急升，十年美债突破 5%",
+          "status": "市场盘中报价；伊朗袭击声明尚缺独立完整确认",
+          "importance": "高",
+          "body": [
+            "12/1 Reuters 报道：伊朗革命卫队称三艘油轮在霍尔木兹附近触雷，未披露船名及完整伤亡信息；报道指出海事安全机构记录与伊方声明并不总对应，不能把三艘全部写成独立证实。",
+            "14:17 UTC（06:17 PST）布伦特报 93.81 美元／桶、升 3.7%，WTI 85.55、升 3.8%。另一路市场快照：十年美债 5.036%、两年 4.833%，美元指数 104.66、美元兑日元 160.06；均非收盘。日元过 160 不代表官方已干预。",
+            "市场充分计入 12/8–9 Fed 会议加息，50bp 概率约 5.4%，属于预期。未核实窗口内新的美国 CPI／PPI／PCE、工资、Fed 决议／点阵图、财政赤字或发债政策变化；天然气、JGB、期限溢价、信用利差及净资金流没有取得合格新值，不用油价或美债涨幅替代。"
+          ],
+          "whyImportant": "高估值科技面临更高折现率与融资成本；反弹并不意味着能源通胀和利率约束消失。",
+          "investmentImpact": "分析／观察：战争→实际减供／运保成本→油价→通胀及 Fed→美债收益率→科技估值。财政／发债→期限溢价→长端利率；JGB 收益率→回流诱因／日元融资成本→全球风险资产流动性，仍是待验证链条。不能仅凭十年利率上升判定期限溢价增加，也不能仅凭日元变化断言资金回流。",
+          "tags": [
+            "美伊",
+            "中东",
+            "原油",
+            "天然气",
+            "美债",
+            "Fed",
+            "美元",
+            "JGB",
+            "日元",
+            "期限溢价",
+            "财政发债",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜伊朗声明及独立核实限制",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/"
+            },
+            {
+              "title": "Reuters｜06:17 PST 原油盘中报价",
+              "url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/"
+            },
+            {
+              "title": "Reuters｜美债、美元、日元与 Fed 定价快照",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-am-data",
+          "category": "macro",
+          "title": "宏观 / 市场环境：ISM 与职位空缺强，招聘却回落",
+          "status": "07:00 PST 发布的实际调查数据；不是非农或工资结果",
+          "importance": "高",
+          "body": [
+            "ISM 原始报告：11 月制造业 PMI 55.4，前值 55.5；新订单 56.9、前值 55.5；就业 54.2、前值 52.4；价格指数 70.2、前值 75.2。价格压力减速，但仍在上涨区间；指数不是通胀百分比。",
+            "BLS 10 月 JOLTS：职位空缺约 770 万、空缺率 4.6%；招聘约 540 万、主动离职约 330 万。Reuters 按表中精确值报道空缺 773.9 万、增加 21.4 万，高于调查预期 745 万；招聘减少 10.4 万至 536.5 万。BLS 将这些月度变化描述为基本未变，须保留统计限定。"
+          ],
+          "whyImportant": "需求和制造业就业仍有支撑，但职位空缺不等于实际新增雇员；招聘回落使劳动市场信号并非单向过热。",
+          "investmentImpact": "分析／观察：订单／就业韧性→需求与通胀持续性→Fed 终点利率及长端折现率。关注后续非农、失业率和工资是否验证；不能把本期 JOLTS 当成 11 月非农，也不能从空缺增加直接推出工资已加速。对科技／半导体，需求支撑与估值压力可能同时存在。",
+          "tags": [
+            "ISM",
+            "JOLTS",
+            "制造业",
+            "就业",
+            "工资观察",
+            "Fed",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "ISM｜11 月制造业原始报告",
+              "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+            },
+            {
+              "title": "BLS｜10 月 JOLTS 原始发布与统计限定",
+              "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+            },
+            {
+              "title": "Reuters｜JOLTS 精确值及预期比较",
+              "url": "https://www.reuters.com/world/us/us-job-openings-increase-highest-level-nearly-2-12-years-2026-12-01/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-am-funding",
+          "category": "ai",
+          "title": "AI / 科技：融资压力从估值争论延伸到银行授信",
+          "status": "SocGen 高管具名采访；OpenAI 部分为未独立核实媒体报道",
+          "importance": "高",
+          "body": [
+            "Reuters 06:08 UTC（11/30 22:08 PST）采访 SocGen 高管：银行正调整数据中心贷款条款、拒绝部分交易并折价出售部分敞口，预计明年更严格；高管对需求放缓的判断仍是预期，而非全行业融资已停。其今年提供 72 亿欧元数据中心融资，逾一半已分销。",
+            "Reuters 05:12 UTC（11/30 21:12 PST）转述 FT 知情人士消息，OpenAI 的 200 亿美元融资难以完成，估值与筹资能力受到质疑；Reuters 明示未能独立核实。没有已确认融资失败或违约公告。"
+          ],
+          "whyImportant": "银行端已有具体风险管理动作，较单纯股价波动更接近项目资金成本；私募融资报道仍须等待正式交割证据。",
+          "investmentImpact": "分析／观察：授信更严／股权融资困难→资金成本及自有资金要求上升→建设、GPU 采购和算力租约兑现节奏。关注 NVDA、CRWV、NBIS、云厂商及相关债权人。选后地方审批与监管不确定性可能增加融资折价，但本期没有据此确认新的全国性禁建、关税或财政法案；单家银行动作不等于系统性信用冻结。",
+          "tags": [
+            "AI融资",
+            "OpenAI",
+            "SocGen",
+            "数据中心",
+            "NVDA",
+            "CRWV",
+            "NBIS",
+            "中期选举后政策",
+            "信用风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜SocGen 高管采访与实际授信调整",
+              "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
+            },
+            {
+              "title": "Reuters｜FT 的 OpenAI 融资报道及未核实声明",
+              "url": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-am-compliance",
+          "category": "semi",
+          "title": "NVIDIA：出口调查新增 133 亿美元合同记录，CFO 仍称需求超过供应",
+          "status": "文件调查与公司表态；不是违法裁决或已实现收入",
+          "importance": "高",
+          "body": [
+            "Reuters 08:11 UTC（00:11 PST）称审阅 Megaspeed 2024–2025 年 110 项内部合同审批，涉及 133 亿美元安排，并出现 Alibaba 子公司及与 Inspur 有关联供应商。记录包含订单、定金、数据中心安排和贷款，不等于全部已完成销售；文件本身没有证明硬件进入中国。",
+            "15:19 UTC（07:19 PST）Reuters 报道 CFO Colette Kress 称需求仍超过供应，未见云厂商 AI 支出在 2027–2028 年见顶；她称 10-Q 经额外风险披露复核、接近完成，公司将配合 SEC 调查。这是管理层判断和进度表态，不是已提交报告或未来订单保证。"
+          ],
+          "whyImportant": "新增是可量化合同记录与最新财务披露进度；昨天公布的合规工具本身不能消除历史交易及监管审查风险。",
+          "investmentImpact": "分析／观察：合同链与最终受益人核查→出口许可／客户审查→可服务市场和交付节奏→收入及风险折价。对 NVDA、服务器供应链和海外 neocloud，关注正式 10-Q、监管结论、订单取消或回款；不把文件总额直接算作违规额、损失额或新订单。",
+          "tags": [
+            "NVDA",
+            "Megaspeed",
+            "Alibaba",
+            "Inspur",
+            "出口管制",
+            "SEC",
+            "10-Q",
+            "合规"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜内部记录范围与证据限制",
+              "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+            },
+            {
+              "title": "Reuters｜CFO 最新需求及 10-Q 表态",
+              "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-am-inference",
+          "category": "semi",
+          "title": "NVIDIA／Cerebras 正式合作：推理从整机竞争走向异构分工",
+          "status": "多年合作已公告；云端今年上线为预期",
+          "importance": "高",
+          "body": [
+            "12/1 官方公告：初始方案由 GB300 NVL72 处理 prompt／prefill，Cerebras CS-3 生成 token／decode，NVIDIA Dynamo 协调；公司称客户数据中心部署已开始，Cerebras Cloud 预计今年提供服务。",
+            "2027 路线图包括 Vera Rubin NVL72 与 CS-4／CS-5；NVLink Fusion／MGX 仍在探索。公告没有给出合同金额、具名付费客户、可比延迟／吞吐／每 token 成本测试，因此不能把宣传中的更快推理直接换算为利润提升。"
+          ],
+          "whyImportant": "Cerebras 获得融入 NVIDIA 生态的路径，NVIDIA 则可能通过系统、软件与互连参与异构推理；竞争关系开始包含合作。",
+          "investmentImpact": "分析／观察：prefill／decode 分工→KV 传输与调度效率→服务延迟、利用率和单位成本→云服务毛利。关注 CBRS、NVDA、网络与内存供应链；须用同模型、上下文、并发及功耗条件验证，不能认定所有推理负载都将采用该架构或 GPU 需求必然下降。",
+          "tags": [
+            "NVDA",
+            "CBRS",
+            "Cerebras",
+            "推理",
+            "Dynamo",
+            "GB300",
+            "Rubin",
+            "单位成本"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA／Cerebras｜正式合作、部署状态与路线图",
+              "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-am-security",
+          "category": "ai",
+          "title": "CrowdStrike／AWS 扩大多十亿美元合作，关注双向支出与收入质量",
+          "status": "正式战略合作；总规模不等于单向新增订单",
+          "importance": "中",
+          "body": [
+            "12/1 官方公告：合作扩大 CrowdStrike 对 AWS 基础设施的投入，以及 AWS 对 Falcon 平台的投入；AWS 亦为 AI agent 安全产品 Falcon Guardian 的 design partner。",
+            "公司称累计 AWS Marketplace 销售超过 50 亿美元。该数是累计销售，并非本季新增 ARR；多十亿美元关系未披露年度分摊、各方净支出及统一收入确认时点，design partner 也不等于已披露金额的付费验收。"
+          ],
+          "whyImportant": "AI agent 带来运行时治理和安全预算机会，但合作规模与财务净收益之间仍需拆解。",
+          "investmentImpact": "分析／观察：agent 上线→检测／阻断需求→付费使用与续费→ARR／现金流。对 CRWD、AMZN，关注交叉采购后的净经济价值、云成本及真实客户采用；不把双向承诺和累计 Marketplace 销售重复相加。AWS CEO 主题演讲按官方日程为今日 08:30–10:45 PST，截稿时尚未开始，后续芯片与模型发布不预写成事实。",
+          "tags": [
+            "CRWD",
+            "AMZN",
+            "AWS",
+            "AI安全",
+            "Falcon Guardian",
+            "design partner",
+            "ARR观察"
+          ],
+          "sources": [
+            {
+              "title": "CrowdStrike｜双向投入与合作正式公告",
+              "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-expands-strategic-collaboration-aws-through-multi"
+            },
+            {
+              "title": "AWS｜CEO 主题演讲官方日程",
+              "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：IGX Thor 安全认证有进展，实机经济性仍待验证",
+          "status": "公司披露认证；其他关键投资指标暂无合格实质新增",
+          "importance": "中",
+          "body": [
+            "NVIDIA 12/1 官方文章称 IGX Thor SoC 已获 TÜV Rheinland 的 IEC 61508 符合性认证。这是芯片／平台安全基础的进展，不能扩大成所有采用它的机器人整机均已认证、安全性或 uptime 已达标。",
+            "该文列举既有部署与合作，但未提供可比较的新 zero-shot、cross-embodiment、触觉／力控精细操作、机器人数据效率、人工接管率、连续运行、硬件成本或具名新增付费合同。LG 工厂测试、Figure 泛称部署及普通 demo 不据此算新商业化突破；PI／Figure 官方入口也未见窗口内合格新增。"
+          ],
+          "whyImportant": "功能安全基础有助于产品认证及客户准入；是否缩短验收、降低总成本，仍取决于整机集成和实际任务可靠性。",
+          "investmentImpact": "分析／观察清单：认证范围及整机认证→客户验收→付费扩张。继续跟踪留出任务成功率、跨本体损耗、接触精度、每任务数据、每百次接管、连续运行与恢复、actuator／hand／sensor／battery／reducer 成本及复购；覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence。本期证据不足以据此上调机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "NVDA",
+            "IGX Thor",
+            "功能安全",
+            "可靠性",
+            "硬件经济性",
+            "付费部署观察"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA｜12/1 认证披露及应用范围",
+              "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+            },
+            {
+              "title": "Physical Intelligence｜研究跟踪入口",
+              "url": "https://www.pi.website/blog"
+            },
+            {
+              "title": "Figure｜官方更新跟踪入口",
+              "url": "https://www.figure.ai/news"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-pm",
       "date": "2026-11-30",
       "period": "pm",
