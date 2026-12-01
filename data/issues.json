@@ -4,6 +4,217 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-11-30-pm",
+      "date": "2026-11-30",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-11-30T19:05:00-08:00",
+      "summary": "晚报｜覆盖 11/30 07:58–19:05 PST，与早报去重。韩国 11 月芯片出口金额创纪录，NVIDIA 公布以色列逾 20 万 GPU 的分期扩建计划；均需区分金额、部署目标与已交付收入。Anthropic 加密研究不等于现有加密被破解。科技收盘延续反弹，美元／短债仍偏紧；沙特新设施遇袭据联军称未影响运营。机器人无实质新增。",
+      "cards": [
+        {
+          "id": "2026-11-30-pm-korea",
+          "category": "semi",
+          "title": "韩国 11 月芯片出口金额创纪录：需求仍强，但不能当成出货量增幅",
+          "status": "最新贸易数据；出口金额不是销量或利润",
+          "importance": "高",
+          "body": [
+            "韩国 12/1 上午（洛杉矶 11/30 下午）公布的 11 月数据，经 Reuters 00:47 UTC（16:47 PST）报道：总出口 1,216.4 亿美元、同比升 100.2%，高于调查预期 96.8%；半导体出口 629.8 亿美元、升 264.9%，创月度金额纪录。",
+            "这是完整月份的新结果，不重播早间韩国股价。金额增长可同时包含价格、数量和产品组合变化；本条没有给出 HBM／DRAM／NAND 分项销量、均价或企业利润，不能把 264.9% 写成实物出货量增幅。"
+          ],
+          "whyImportant": "对 AI／存储需求提供了实际贸易层面的新增证据，较股价反弹更接近销售活动，但尚不足以证明高利润率能够永久维持。",
+          "investmentImpact": "分析／观察：出口金额强→韩国存储及 AI 供应链收入支撑；对 SK Hynix、Samsung、MU、SNDK，仍须核对产品组合、合同价格、库存、客户采购与扩产后供给。总量强不能排除个别客户削减 CapEx，也不能据此直接上调所有存储公司的盈利。",
+          "tags": [
+            "韩国出口",
+            "半导体",
+            "存储周期",
+            "SK Hynix",
+            "Samsung",
+            "MU",
+            "SNDK",
+            "HBM"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜11 月贸易实际值与预期比较",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/"
+            },
+            {
+              "title": "Yonhap｜主管部门公布的月度芯片出口金额",
+              "url": "https://en.yna.co.kr/view/AEN20261201002800320"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-pm-israel",
+          "category": "semi",
+          "title": "NVIDIA／伙伴计划在以色列分期部署逾 20 万 GPU",
+          "status": "正式建设与部署规划；不是本季全部交付或确认收入",
+          "importance": "高",
+          "body": [
+            "NVIDIA 11/30 正式公告，Crusoe、Highrise AI、Nebius、SDS AI 将在以色列 AI 工厂部署超过 20 万颗 Blackwell／Rubin GPU，分期上线至 2030 年；公司称建设已启动。AP 于 17:56 UTC（09:56 PST）报道，属于早报后的新增公告。",
+            "公告称 Nebius 在当地签约容量超过 200MW；SDS AI 计划在 2027 年增加 30,240 颗 Rubin，随后分期扩展。签约容量不是已通电容量，伙伴子项目不再叠加为总计划之外的新 GPU 订单；未披露本期统一合同金额、付款或收入确认。"
+          ],
+          "whyImportant": "提供了具名伙伴、硬件代际和时间范围，支持区域算力扩建方向；同时把交付、电力与融资执行风险带入 1–12 个月跟踪。",
+          "investmentImpact": "分析／观察：规划→融资／供电与施工→GPU 交付上线→付费利用率及现金回收。关注 NVDA、NBIS 和网络／电力配套的实际里程碑，不能把至 2030 年的总数全部计入未来一年收入；以色列的地缘与设施运营风险也会影响建设节奏及资本成本。",
+          "tags": [
+            "NVDA",
+            "NBIS",
+            "Crusoe",
+            "Blackwell",
+            "Rubin",
+            "AI CapEx",
+            "以色列",
+            "电力容量"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA｜以色列扩建正式公告及伙伴分项",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx"
+            },
+            {
+              "title": "AP｜公告时间与分期上线背景",
+              "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-pm-crypto",
+          "category": "ai",
+          "title": "AI / 科技：Anthropic 加密研究是理论进展，不是 RSA 或现有标准失守",
+          "status": "独立评估已发布；实际攻击能力未成立",
+          "importance": "高",
+          "body": [
+            "Cryptography Incident Review Group（CIRG）11/30 发布对 Anthropic 格密码结果的初评：所述量子算法对某些结构化格问题具有渐近意义，但用于当前 ML-KEM／ML-DSA 参数的计算代价仍远超实际可行范围。结果并不表明现行标准已被攻破。",
+            "CIRG 建议继续迁移到后量子加密，并提升算法可替换性；Reuters 22:34 UTC（14:34 PST）核验称，没有 AI 实验室公开宣布破解 RSA。把研究结果、对未来改进的担忧和社交媒体的破解传闻分开。"
+          ],
+          "whyImportant": "AI 辅助密码研究值得持续跟踪，但理论复杂度改善与可执行攻击之间存在巨大距离；不能由传闻宣布银行、云服务或数字资产的加密已失效。",
+          "investmentImpact": "分析／观察：研究进展→独立复核与现实资源估算→安全标准／客户迁移预算→安全软件、云及硬件支出。对 ANT 和网络安全板块，技术关注度不是已确认合同或收入；优先看复现、标准机构反馈及客户实际采购，不按“加密崩溃”故事调整估值。",
+          "tags": [
+            "ANT",
+            "AI研究",
+            "密码学",
+            "后量子加密",
+            "RSA传闻",
+            "网络安全"
+          ],
+          "sources": [
+            {
+              "title": "CIRG｜11/30 独立初评、实际成本与建议",
+              "url": "https://cirg.org/statements/1/"
+            },
+            {
+              "title": "Reuters｜RSA 传闻与已确认结果的界限",
+              "url": "https://www.reuters.com/legal/government/ai-encryption-scare-ebbs-new-security-fears-emerge-2026-11-30/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-pm-markets",
+          "category": "macro",
+          "title": "宏观 / 市场环境：科技收盘走强，美元与短债仍体现紧政策约束",
+          "status": "美股为正式收盘；汇债为后续亚洲早盘快照",
+          "importance": "高",
+          "body": [
+            "11/30 美股收盘：标普 500 升 0.65%、纳指升 1.45%、SOX 升 2.7%；GOOGL 升逾 7%、NVDA 升 1.4%、ANT 升 16% 至 106.45 美元；SNDK 升 5.2%、CRWV 升近 9%、NBIS 升 6.6%。这些替代早报开盘值，不当成新增业绩指引。",
+            "Reuters 12/1 01:19 UTC（11/30 17:19 PST）报道美元指数 104.45、美元兑日元 159.56；2 年美债收益率升 2.6bp 至 4.761%。市场仍充分计入 12/9 至少加息 25bp；这是预期与报价，不是 Fed 决议，也不是日元已发生官方干预。",
+            "本窗口未核实新增美国 CPI／PPI／PCE、就业工资、Fed 决议／点阵图或财政赤字／发债、选后贸易关税监管正式变化；不重复早报的企业合规公告。未取得合格新长端期限溢价、信用利差、实际跨境资金回流或净资金流证据，也不拿短债变化替代这些指标。"
+          ],
+          "whyImportant": "风险偏好修复与折现率约束仍并存；科技上涨不能证明加息风险解除，美元上涨也不能直接换算外资流入额。",
+          "investmentImpact": "分析／观察：就业／工资与通胀→Fed 终点利率→科技估值；财政／发债→期限溢价→长端利率；JGB／日元→回流诱因及融资成本→全球流动性。以上仍须独立证据验证。重点观察未来实际数据、利率曲线与信用，避免因一天反弹同时上调盈利和估值倍数。",
+          "tags": [
+            "美股收盘",
+            "SOX",
+            "Fed",
+            "美债",
+            "美元",
+            "财政发债",
+            "期限溢价",
+            "JGB",
+            "日元",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股及 AI／存储公司最终收盘",
+              "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+            },
+            {
+              "title": "Reuters｜亚洲早盘美元、日元与 2 年美债",
+              "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ahead-us-labour-data-2026-12-01/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：沙特新设施遇袭据称未停运，油价结算须分合约",
+          "status": "联军确认有限火情并称运营未受影响；油价为结算",
+          "importance": "中",
+          "body": [
+            "Reuters 21:26 UTC（13:26 PST）报道，沙特联军称 Khamis Mushait 一处天然气设施遭胡塞无人机袭击，有限火情、无人受伤、运营未受影响；胡塞亦认领。新增是此处设施与沙特方面的运营说明，不沿用此前仅有胡塞声明的其他地点作为已确认减供。",
+            "11/30 结算：到期的布伦特 1 月合约 95.66 美元／桶、升 0.23%；更活跃的 2 月合约 90.44、跌约 0.40 美元；WTI 82.40、跌 0.82%。早报上涨快照不是最终结果；两个布伦特合约价差不是单日崩跌。未取得可靠天然气同合约新报价。"
+          ],
+          "whyImportant": "已确认的设施事件仍要看实际产出损失；本次联军称未影响运营，不能只凭袭击数量计算油气供应缺口。",
+          "investmentImpact": "分析／观察：战争→实际减供／运保成本→能源通胀→美债与 Fed→科技折现率。出口持续与供给增加也可能压低价格；结合设施运行、船流、保险和库存验证，不把胡塞行动直接推导为油气同步涨价或科技必跌。",
+          "tags": [
+            "美伊",
+            "中东",
+            "沙特",
+            "胡塞",
+            "原油",
+            "天然气",
+            "合约换月",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Khamis Mushait 新事件与未影响运营声明",
+              "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-attacked-gas-facility-2026-11-30/"
+            },
+            {
+              "title": "Reuters｜11/30 分合约最终结算",
+              "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无早报后合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实早报后零样本泛化、跨本体迁移、触觉／力控精细操作、数据效率、人工接管率／uptime、硬件经济性或真实付费 deployment／design win 的可比新增。早报中国出口许可规定、Walker S3 旧指标、Samsung 计划及普通 demo 不重播。",
+            "新的行业汇编与量产目标不替代客户付费验收、长期实机运行和可比测试；以下仅是官方跟踪入口，不是本期突破证据。"
+          ],
+          "whyImportant": "产业投资判断需要每个有效任务的完整成本和稳定交付能力；设施规划、融资及演示热度不能直接证明机器人商业化拐点。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、接触操作精度、每任务数据、每百次人工接管、连续运行／恢复、执行器／手／传感器／电池／减速器成本、付费及复购。持续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期新证据支持调整盈利判断。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Physical Intelligence｜官方研究跟踪入口",
+              "url": "https://www.pi.website/blog"
+            },
+            {
+              "title": "NVIDIA｜官方公告跟踪入口",
+              "url": "https://nvidianews.nvidia.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-am",
       "date": "2026-11-30",
       "period": "am",
