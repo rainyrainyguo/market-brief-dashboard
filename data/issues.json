@@ -4,6 +4,227 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-02-am",
+      "date": "2026-12-02",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-02T08:00:00-08:00",
+      "summary": "早报｜覆盖上期 12/1 19:07 至 12/2 08:00 PST。宏观优先：ADP 就业略弱于 Reuters 调查预期，但工资仍增长，美债和美元约束未解除，科技早盘回吐。AI 债券新增分析显示项目与公司信用明显分化；中国大厂转移 NVIDIA 预算仍属知情人士报道。国会问询后声明增加出口监管风险；霍尔木兹又有袭击声明。机器人无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-02-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：ADP 略低于预期，科技回吐，利率压力仍在",
+          "status": "就业为实际发布；股汇债为不同时点快照；Fed 路径为预期",
+          "importance": "高",
+          "body": [
+            "12/2 ADP 原始报告：11 月私营就业增加 7.6 万；10 月从 8.6 万下修至 6.7 万。制造业减少 5,000。基本工资、总薪酬分别同比升 3.3%、4.8%；两者不是 BLS 平均时薪，也不是 CPI。Reuters 调查预期就业增加 8 万，差距较小；ADP 不等同于周五非农。",
+            "06:45 PST 美股快照：标普跌 0.08%、纳指跌 0.72%、SOX 跌 2.5%，NVDA 早盘跌约 3.5%。汇债另一快照显示十年美债 5.076%、美元指数 104.70、美元兑日元 161.36；它并非统一的 ADP 发布后报价，不能把全部变化归因于 ADP。",
+            "该汇率报道中的 Fed 50bp 加息概率约 8.8%，低于昨晚约 11.6%，25bp 仍基本计入；2027 年终点区间 4.50%–4.75%也是市场定价。日元干预仍是风险与口头警告，未核实实际行动。本窗口没有合格新增 CPI／PPI／PCE、Fed 决议／点阵图、财政赤字／发债或选后关税正式变化；JGB、期限溢价及实际净资金流不补造新值。"
+          ],
+          "whyImportant": "就业略弱不足以证明通胀约束解除；科技股同时面对折现率、出口监管和融资风险，不能用单一数据解释全部走势。",
+          "investmentImpact": "分析／观察：就业／工资→通胀持续性→Fed→长端利率及科技估值。财政／发债→期限溢价→长端利率；JGB／日元融资成本→潜在回流→全球风险资产流动性，仍须独立证据。优先核对周五非农与工资、债券曲线及信用；股价跌幅不能换算成资金流出，美债收益率也不能直接充当期限溢价。",
+          "tags": [
+            "ADP",
+            "就业",
+            "工资",
+            "Fed",
+            "美债",
+            "美元",
+            "日元",
+            "JGB",
+            "期限溢价",
+            "财政发债",
+            "资金流",
+            "SOX"
+          ],
+          "sources": [
+            {
+              "title": "ADP｜11 月就业、工资与 10 月修订原始发布",
+              "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November"
+            },
+            {
+              "title": "Reuters｜ADP 与 8 万调查预期比较",
+              "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+            },
+            {
+              "title": "Reuters｜06:45 PST 股市快照",
+              "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+            },
+            {
+              "title": "Reuters｜汇率、美债及 Fed 定价快照",
+              "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-am-credit",
+          "category": "ai",
+          "title": "AI / 科技融资：新增债券分析显示风险集中在项目与无担保债",
+          "status": "新发布的三个月历史比较；不是隔夜利差突然跳升",
+          "importance": "高",
+          "body": [
+            "Reuters 12/2 05:03 UTC（12/1 21:03 PST）对 110 只、2029–2033 年到期债券的分析：近三个月数据中心项目债利差扩大中位数 118bp，对比大型云公司 18bp、芯片公司 30bp。",
+            "其中 CoreWeave 四只无担保债利差扩大中位数 557bp，收益率约 17.5%。这是不同债务样本的历史变化与当时定价，不能写成 CRWV 今晚新增借款利率，亦不能套用到其有担保贷款。"
+          ],
+          "whyImportant": "相比昨天单家银行收紧授信的采访，本期新增了跨债券样本的量化分化；同为 AI 投资，现金流、抵押、租户与施工风险不同。",
+          "investmentImpact": "分析／观察：项目利差扩大→再融资和新项目成本→股权资金要求／建设节奏→GPU 与配套订单兑现。关注 CRWV、NBIS、ORCL、NVDA 及数据中心项目；分别核对公司担保、债务顺位、抵押品、租户集中、供电及租约起租条件。不能把风险较高的项目债推成全行业信用冻结，也不能把已签租约等同可立即偿债的现金。",
+          "tags": [
+            "AI融资",
+            "信用利差",
+            "CRWV",
+            "NBIS",
+            "ORCL",
+            "NVDA",
+            "项目债",
+            "无担保债",
+            "现金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜110 只债券样本、三个月利差与债务结构",
+              "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-am-china",
+          "category": "semi",
+          "title": "中国大厂据报转移 NVIDIA 预算，尚非已确认取消订单",
+          "status": "Reuters 四名知情人士报道；重分配比例尚未最终决定",
+          "importance": "高",
+          "body": [
+            "Reuters 12/2 04:19 UTC（12/1 20:19 PST）称 Tencent、Alibaba、ByteDance 正将部分 2027 年 NVIDIA 芯片／算力服务预算转向国产替代。消息人士称 Tencent 考虑最多转移相关预算的一半；三家公司最终规模仍未确定，须等待执法清晰度。",
+            "报道列出 Huawei、Enflame、T-Head、Cambricon 等方向，但这不是各公司的正式采购公告，也不证明国产产能或模型训练效率足以完全替代。不能把“最多一半”扩大成中国全部 AI CapEx 减半。"
+          ],
+          "whyImportant": "新增是具名大客户的预算配置线索，出口限制的影响可能从许可与渠道审查传到实际算力采购结构。",
+          "investmentImpact": "分析／观察：海外算力受限→预算转移／延后→国产芯片与软件迁移→部署效率及模型迭代。对 NVDA 和海外 neocloud 关注订单／回款与利用率，对国产链关注真实交付、良率和软件适配；替代需求增加不自动等于总投资不降或国产厂商利润立即兑现。预算意向与已取消合同分开。",
+          "tags": [
+            "NVDA",
+            "Tencent",
+            "Alibaba",
+            "ByteDance",
+            "Huawei",
+            "Enflame",
+            "T-Head",
+            "Cambricon",
+            "出口管制",
+            "AI CapEx"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜预算重分配、消息来源与未定比例",
+              "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-am-congress",
+          "category": "semi",
+          "title": "NVIDIA 国会问询后新增声明：议员称黄仁勋承认部分芯片流入中国",
+          "status": "议员官方声明及证词转述；不是公开完整记录或司法裁决",
+          "importance": "高",
+          "body": [
+            "12/1 闭门问询后的官方声明，经 12/2 报道进一步披露：Meeks 称黄仁勋在宣誓后表示现同意部分 NVIDIA 芯片被转移至中国；并称仍有合规流程与行政部门沟通问题待查，安排总法律顾问 Tim Teter 次日作证。",
+            "Moolenaar 的官方声明要求本月把两党出口管制立法纳入国防授权法案，并称逐字记录预计周中公布。这里是议员对证词的转述和立法主张，不是法案已通过、全部交易违法或公司明知参与走私的认定；本期未取得完整逐字记录。"
+          ],
+          "whyImportant": "相较上期传票报道，新增是问询后的公开立场及明确立法推动，监管风险没有因管理层乐观需求表态而解除。",
+          "investmentImpact": "分析／观察：证词／文件披露→国会监督与法案文本→许可、审计和客户合规成本→可服务市场及估值风险折价。关注 NVDA、服务器商和海外云供应商，等待逐字记录、公司回应和最终条文；选后政治推动与已生效政策分开，不能直接推算罚款、禁售范围或损失金额。",
+          "tags": [
+            "NVDA",
+            "国会监督",
+            "出口管制",
+            "NDAA",
+            "Tim Teter",
+            "选后政策",
+            "证据限定"
+          ],
+          "sources": [
+            {
+              "title": "众议院外交委员会民主党｜Meeks 问询后原始声明",
+              "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/"
+            },
+            {
+              "title": "众议院中国委员会｜Moolenaar 原始声明与立法要求",
+              "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-am-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：霍尔木兹新增袭击声明，布伦特继续上行",
+          "status": "油价为 06:08 PST 盘中；袭击数量存在重叠与核实限制",
+          "importance": "高",
+          "body": [
+            "12/2 14:08 UTC（06:08 PST）布伦特 95.55 美元／桶、升 0.80%，WTI 87.24、升 0.96%，在昨日期货结算基础上继续走高，非今日收盘。",
+            "伊朗革命卫队又公布两起周二夜间油轮触雷声明，海军另称周三凌晨有船起火。Reuters 指出不同声明中的船只是否重叠并不清楚，因此不把所有数字简单相加，也不据此计算确定减供量。",
+            "本窗口未取得可靠的天然气同合约新报价；昨晚美国 LNG 出口许可和月度船运数据不重复当新增。"
+          ],
+          "whyImportant": "风险从单日油价跳升延续到航运预期，但船只声明、实际货流损失和油气价格是三层不同证据。",
+          "investmentImpact": "分析／观察：战争／航运风险→运保及实际供应→油价→通胀→美债与 Fed→高估值科技。关注船流、设施运行、库存和保险，天然气另看 Henry Hub／TTF／JKM 与天气、LNG 流量；不能从原油上涨推出气价同步上涨，也不能从袭击声明推出新一轮全面封航已被独立确认。",
+          "tags": [
+            "美伊",
+            "中东",
+            "霍尔木兹",
+            "原油",
+            "天然气",
+            "航运",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜06:08 PST 原油快照与新增声明",
+              "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/"
+            },
+            {
+              "title": "Reuters｜伊朗海军声明及事件重叠限制",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz-2026-12-02/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无窗口内合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实窗口内 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件经济性或新增付费 deployment／design win 的可比实质进展。",
+            "PI／Figure 官方页面未见相应新披露；旧模型重发、Serve 对话演示、早报已有安全认证及昨晚 104ms 推理指标不重播。以下仅为官方跟踪入口，不是突破证据。"
+          ],
+          "whyImportant": "投资判断需要任务成功与完整成本，普通演示、融资和训练算力规划不能替代长期部署数据。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、接触操作精度、每任务数据、每百次人工接管、连续运行与恢复、actuator／hand／sensor／battery／reducer 成本、付费与复购；持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence。暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Physical Intelligence｜官方研究跟踪入口",
+              "url": "https://www.pi.website/blog"
+            },
+            {
+              "title": "Figure｜官方更新跟踪入口",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "NVIDIA｜官方公告跟踪入口",
+              "url": "https://nvidianews.nvidia.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-pm",
       "date": "2026-12-01",
       "period": "pm",
