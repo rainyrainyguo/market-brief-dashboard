@@ -4,6 +4,284 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-01-pm",
+      "date": "2026-12-01",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-01T19:07:00-08:00",
+      "summary": "晚报｜覆盖 12/1 08:08–19:07 PST，与早报去重。科技收盘继续反弹，但美债／美元与大幅加息预期更紧；原油升近 5%，美国另批准 LNG 出口增量。Marvell 提供新财报与指引，AWS 发布 Trainium3SR／Ergo。晚间新增 NVIDIA 传票及 OpenAI 自研芯片选址报道，均保留未独立核实限定。机器人有推理延迟工程指标，暂无新增可靠性或付费部署硬证据。",
+      "cards": [
+        {
+          "id": "2026-12-01-pm-markets",
+          "category": "macro",
+          "title": "宏观 / 市场环境：科技收盘延续反弹，利率和美元约束继续加重",
+          "status": "美股正式收盘；汇债为报道快照；Fed 加息幅度为市场预期",
+          "importance": "高",
+          "body": [
+            "12/1 收盘：标普 500 升 0.81%，纳指升 1.31%，SOX 升 4.7%，NVDA 升 2.8%。成交量约 188 亿股，低于近 20 日均值 201 亿股；不能把价格反弹直接换算为净资金流入。",
+            "Reuters 后续快照：十年美债 5.06%、升约 13.4bp；两年 4.845%、升约 11bp。50bp 加息概率由早报约 5.4% 上升，至亚洲早盘约 11.6%，仍是期货定价。12/2 02:34 UTC（12/1 18:34 PST）美元指数 104.74、美元兑日元约 160.85；日本财相再次口头警告必要时采取果断行动，未确认实际干预。",
+            "早报已报告 ISM／JOLTS，本期新增是后续定价，不重播数据。本窗口未核实新的美国 CPI／PPI／PCE、工资、Fed 决议／点阵图、财政赤字／发债、选后关税／监管正式变化；未取得合格新 JGB、期限溢价、信用利差或实际跨境净流量。"
+          ],
+          "whyImportant": "风险偏好修复与更高折现率并存，不能把 SOX 大涨解释成货币环境已转松。",
+          "investmentImpact": "分析／观察：强需求／通胀风险→Fed 预期→融资成本及科技估值；财政／发债→期限溢价→长端利率；JGB 收益率／日元融资成本→潜在资金回流→全球流动性。后三项须各自验证，美债涨幅不能直接充当期限溢价，口头干预不能充当资金回流。关注非农与工资能否改变政策路径、反弹成交是否扩展及信用是否恶化。",
+          "tags": [
+            "SOX",
+            "NVDA",
+            "美债",
+            "Fed",
+            "美元",
+            "日元",
+            "JGB",
+            "财政发债",
+            "期限溢价",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜最终收盘与成交量",
+              "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+            },
+            {
+              "title": "Reuters｜后续美债及期货定价",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+            },
+            {
+              "title": "Reuters｜18:34 PST 汇率与日本口头警告",
+              "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油结算升近 5%，美国批准 LNG 出口增量",
+          "status": "原油为结算；LNG 为正式许可及初步船运统计",
+          "importance": "高",
+          "body": [
+            "12/1 结算：布伦特 94.79 美元／桶、升 4.81%，WTI 86.41、升 4.87%，替代早报盘中值。Reuters 报道 Trump 当天称不寻求与伊朗达成协议，而希望长期结束战争；这不是停火或恢复通航公告。三艘油轮触雷仍沿用早报的伊方声明限定，不重复升级成独立证实。",
+            "DOE 正式允许 Cheniere 的 Corpus Christi 设施额外出口最多 0.69 Bcf／日，许可量增 15.45%；多数相关液化列车已运行，增量仍取决于达到获批生产能力。Reuters／LSEG 初步船运数据称美国 11 月 LNG 出口 1,206 万吨、创纪录，不能写成最终官方统计。",
+            "天然气没有取得可靠同合约新价格；LNG 出口许可、出口流量与 Henry Hub／TTF／JKM 价格分别跟踪，不用原油涨幅代替气价。"
+          ],
+          "whyImportant": "航运风险抬升能源通胀风险，同时美国 LNG 许可提供供给侧缓冲；政策许可不等于当日足量新增出口。",
+          "investmentImpact": "分析／观察：战争→航运／运保与实际减供→油价→通胀→美债／Fed→高估值科技折现率。美国 LNG 扩张可能缓和海外供应，同时增加美国本土用气需求；对 LNG、VG、XOM 和数据中心电力成本，最终方向还取决于管输、液化爬坡、库存、天气与合同结构，不能一概推断全球天然气同步降价。",
+          "tags": [
+            "美伊",
+            "中东",
+            "原油",
+            "天然气",
+            "LNG",
+            "Cheniere",
+            "VG",
+            "XOM",
+            "通胀",
+            "电力成本"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/1 最终结算及 Trump 表态",
+              "url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/"
+            },
+            {
+              "title": "DOE｜Corpus Christi 出口正式授权",
+              "url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng"
+            },
+            {
+              "title": "Reuters｜LSEG 初步 LNG 船运统计",
+              "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-pm-mrvl",
+          "category": "semi",
+          "title": "Marvell 新财报：数据中心增长 75%，下一季收入指引明显加速",
+          "status": "季度实际值与未来指引分列；并购目标不是交割结果",
+          "importance": "高",
+          "body": [
+            "12/1 盘后 FY2027 Q3 公告：收入 31.55 亿美元、同比升 52%，数据中心收入升 75%；GAAP／non-GAAP EPS 分别 0.75／1.11 美元，non-GAAP 毛利率 58.4%，经营现金流 7.755 亿美元。",
+            "Q4 指引：收入 39 亿美元±5%，non-GAAP EPS 1.47±0.09 美元、毛利率 59%–60%；管理层预期数据中心收入同比翻倍以上，并上调 FY2028 收入展望，但本条公告未给出新 FY2028 具体数值。",
+            "Lumentum 新增进展是 S-4／联合委托书披露安排及并购后目标：公司希望在 2027 年底前完成，FY2031 合并 non-GAAP EPS 目标超过 35 美元。这些仍是目标，不是已实现协同或监管批准；不把 11 月签约重新当成新收购。"
+          ],
+          "whyImportant": "实际收入与现金流提供需求证据，Q4 指引支持 AI 互连增长；但更远期并购盈利不能与未来一年可兑现利润混用。",
+          "investmentImpact": "分析／观察：AI 定制芯片／互连需求→交付与收入→产品组合及毛利→现金流。关注 MRVL、LITE、AVGO、光互连与封装链；核对订单转化、客户集中、供给约束及并购融资／稀释。指引是预期，不因收入加速就直接提高估值倍数，也不由这份财报推断所有存储厂商盈利同步上修。",
+          "tags": [
+            "MRVL",
+            "LITE",
+            "AVGO",
+            "AI互连",
+            "定制芯片",
+            "光通信",
+            "财报",
+            "指引",
+            "并购"
+          ],
+          "sources": [
+            {
+              "title": "Marvell｜12/1 8-K 附件：财报、Q4 指引及并购更新",
+              "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-pm-trainium",
+          "category": "semi",
+          "title": "AWS 发布 Trainium3SR：SRAM 解码路线进入有限预览",
+          "status": "正式产品公告；性能为公司测试；Trainium4 尚属路线图",
+          "importance": "高",
+          "body": [
+            "12/1 AWS 主题演讲后正式发布 Trainium3SR：Trainium3 承担 prefill，新增 SRAM 芯片承担 decode；现为有限预览。Amazon 称 Ergo 输出从 Trainium3 上超过 400 tokens／秒提高至组合系统最高 2,200；不是跨所有模型通用的 5 倍加速结论。",
+            "Trainium4 计划 2027 年下半年可用，现称相对 Trainium3 目标为 10 倍计算、5 倍内存带宽、2 倍内存容量。未提供客户实际单位成本／毛利或完整同负载独立比较，不把目标当已量产性能。"
+          ],
+          "whyImportant": "早报 NVIDIA／Cerebras 合作之后，AWS 也给出 prefill／decode 分工方案，异构推理已成为多个平台的具体产品方向。",
+          "investmentImpact": "分析／观察：模型／硬件协同→延迟与每 token 成本→用户需求、云定价和算力份额。对 AMZN、NVDA、AVGO 及 HBM／DRAM 链，SRAM 解码可能改变单任务内存结构，但不能直接推出总 HBM 需求下降；还需看模型覆盖、部署规模、利用率及需求弹性。不要把吞吐、单用户输出速度和总拥有成本当作同一指标。",
+          "tags": [
+            "AMZN",
+            "Trainium3SR",
+            "Trainium4",
+            "SRAM",
+            "HBM",
+            "NVDA",
+            "AVGO",
+            "异构推理"
+          ],
+          "sources": [
+            {
+              "title": "Amazon｜芯片分工、测试数据、预览与路线图",
+              "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-pm-models",
+          "category": "ai",
+          "title": "AI / 科技：Ergo 开放权重与低价 API，OpenAI／AWS 扩大安全与工程合作",
+          "status": "正式发布；价格、补贴、预览与未来功能分开",
+          "importance": "中",
+          "body": [
+            "Amazon 12/1 发布 Ergo，定位软件工程／agent 推理，权重按自有 Open-Weights License 提供，不能直接称无条件开源。Bedrock 标价每百万输入／输出 token 为 1／3 美元；Turbo 模式仍为有限预览、价格未公布。官方性能比较不代替客户工作负载验证。",
+            "OpenAI 同日正式扩大 AWS 合作，提供网络安全模型与联合工程支持；GPT-6.2 Cyber 仍为即将进入 Bedrock。面向合格必要服务行业客户的 OpenAI 出资 AWS credits 总额最高 2,500 万美元，每户 5 万、到期 2027/3/31；补贴不是付费收入或新增融资。"
+          ],
+          "whyImportant": "云平台既提供自有模型，也分销伙伴模型；竞争更集中到实际任务效果、价格、集成和企业采购渠道。",
+          "investmentImpact": "分析／观察：更低模型价格与部署支持→试用／生产采用→付费留存及任务完成成本→云与模型收入。关注 AMZN、模型服务商及安全软件；比较每个成功任务的 token、重试、工具调用和人工审核成本。官方合作不消除早报所述融资疑虑，也不能用 credits 规模充当合同收入。",
+          "tags": [
+            "AMZN",
+            "Ergo",
+            "开放权重",
+            "API定价",
+            "OpenAI",
+            "Bedrock",
+            "AI安全",
+            "补贴与收入"
+          ],
+          "sources": [
+            {
+              "title": "Amazon｜Ergo 定价、许可与 Turbo 状态",
+              "url": "https://www.aboutamazon.com/amazon-ergo"
+            },
+            {
+              "title": "OpenAI｜AWS 合作及 credits 资格、金额与期限",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-pm-doj",
+          "category": "semi",
+          "title": "NVIDIA：晚间新增传票报道，须区分证人与调查对象",
+          "status": "Bloomberg 知情人士报道；Reuters 明示尚未独立核实",
+          "importance": "高",
+          "body": [
+            "Reuters 12/2 02:41 UTC（12/1 18:41 PST）转述 Bloomberg：美国当局近几周向 NVIDIA 发出传票，以协助调查潜在对华芯片走私；报道称该等刑事调查把 NVIDIA 当作证人，而非调查焦点。Reuters 尚未独立核实。",
+            "这是本窗口新披露的信息，不是传票刚在今晚发出，也不是已被起诉、无罪认定或所有监管问题结案。早报的 133 亿美元记录与 CFO 需求表态不重复汇报。"
+          ],
+          "whyImportant": "监管风险取决于调查范围、交易证据与责任归属；“收到传票”本身不能直接翻译为公司已被认定犯罪。",
+          "investmentImpact": "分析／观察：调查取证→客户／渠道合规与许可变化→交付、应收及法律成本→盈利与风险折价。关注 NVDA、服务器供应商和海外 neocloud 的正式文件、公司回应及监管结论；不按未经核实报道计算罚款或收入损失，也不因证人身份假定不存在其他监管风险。",
+          "tags": [
+            "NVDA",
+            "DOJ",
+            "出口管制",
+            "传票报道",
+            "证人身份",
+            "合规风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Bloomberg 传票报道及核实限定",
+              "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-pm-jalapeno",
+          "category": "ai",
+          "title": "OpenAI 自研芯片选址与融资条款出现新报道，尚非落地订单",
+          "status": "The Information 知情人士报道；谈判中、未独立核实",
+          "importance": "中",
+          "body": [
+            "Reuters 12/2 01:09 UTC（12/1 17:09 PST）转述 The Information：OpenAI 与 SB Energy 商谈，在拟租用的数据中心部署约 300MW 的 Jalapeno 自研芯片；SB Energy 亦与贷款人商谈数十亿美元融资，讨论利率在百分之十几的高位、最终利率未定。",
+            "Reuters 尚未独立核实，相关公司未即时回应。300MW 是报道中的商谈规模，不是已通电、已验收或可计入收入的交付；芯片此前已公布，新增是选址和项目融资谈判。"
+          ],
+          "whyImportant": "自研 ASIC 的机会与项目资本成本同时出现；即使技术可用，融资条件仍会影响建设和采购兑现。",
+          "investmentImpact": "分析／观察：ASIC 设计→供电／建设与融资→芯片部署→利用率和每 token 成本。跟踪 OpenAI、AVGO、SoftBank／SB Energy 及 NVDA 的竞争关系；不把谈判当作已取消 GPU 订单，也不把未定贷款利率套用到整个 AI 行业。下一步看正式租约、融资交割、担保／追索结构和实际部署日期。",
+          "tags": [
+            "OpenAI",
+            "Jalapeno",
+            "AVGO",
+            "SB Energy",
+            "SoftBank",
+            "ASIC",
+            "项目融资",
+            "NVDA"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜300MW 及融资谈判报道、未核实声明",
+              "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：新增 104ms 推理指标，可靠性与付费部署仍缺证据",
+          "status": "公司披露工程指标；暂无其他合格关键指标新增",
+          "importance": "中",
+          "body": [
+            "Amazon 12/1 披露 RunwayML 的 Praxis-1 机器人模型经联合内核优化后，在 Trainium3 上等待下一步动作的时间为 104ms。该指标有助于评估控制延迟，但不能据此认定完整感知—网络—执行器闭环也为 104ms，更不能换算成人工接管率、连续运行 uptime 或任务成功率。",
+            "本窗口未核实 zero-shot、cross-embodiment、触觉／力控精细操作、数据效率、硬件单机经济性或新增付费 deployment／design win 的可比新证据。早报 IGX Thor 认证、旧部署、融资转载及普通 demo 不重复凑数。PI／Figure 官方页面仅作跟踪入口。"
+          ],
+          "whyImportant": "机器人推理需满足时间约束，但更快地产生动作并不自动代表动作正确、接触安全或可持续盈利。",
+          "investmentImpact": "分析／观察清单：在同任务／硬件／网络下核对延迟分布与最差延迟，再看成功率、跨本体损耗、每任务数据、每百次接管、uptime／恢复、actuator／hand／sensor／battery／reducer 成本及付费复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无证据据此上调机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "Trainium3",
+            "RunwayML",
+            "Praxis-1",
+            "推理延迟",
+            "可靠性",
+            "硬件经济性",
+            "付费部署观察"
+          ],
+          "sources": [
+            {
+              "title": "Amazon｜Praxis-1 104ms 工程指标",
+              "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+            },
+            {
+              "title": "Physical Intelligence｜官方研究跟踪入口",
+              "url": "https://www.pi.website/blog"
+            },
+            {
+              "title": "Figure｜官方更新跟踪入口",
+              "url": "https://www.figure.ai/news"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-am",
       "date": "2026-12-01",
       "period": "am",
