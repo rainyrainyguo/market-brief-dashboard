@@ -4,6 +4,291 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-03-am",
+      "date": "2026-12-03",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-03T08:07:00-08:00",
+      "summary": "早报｜覆盖 12/2 19:08 至 12/3 08:07 PST，报价注明具体时点。宏观优先：初请下降、服务订单走强但就业分项收缩；加密安全担忧推动隔夜避险，不能把美债上涨当成通胀问题解决。科技公司联合催促加密迁移；NVIDIA 公开听证及书面证词提供新证据；Rapidus 部分产品排程变化与整体目标须分开。原油回落、美国天然气库存新发布，日本十年债拍卖亦有新增；机器人无合格实质更新。",
+      "cards": [
+        {
+          "id": "2026-12-03-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：就业与服务业分化，避险压低美债收益率",
+          "status": "初请与 ISM 已发布；市场为盘前快照；Fed 为预期",
+          "importance": "高",
+          "body": [
+            "12/3 劳工部原始发布：截至 11/28 周初请 18.1 万，较修订后的 19.1 万减少 1 万；前值由 18.9 万上修。四周均值 19.4 万。续请对应更早一周，升 4.4 万至 173 万；不能把初请下降写成招聘加速。",
+            "ISM 11 月服务业 PMI 55.8，前值 54.5；新订单 61.9，前值 55.9；就业 48.9，前值 51.4；价格 68.5，前值 73.0。需求增强、就业转收缩、价格上涨范围收窄并存；价格指数不是 CPI 涨幅。",
+            "Reuters 盘前报道快照：标普／纳指 100 期货均跌约 1.3%，比特币跌逾 13%至约 50,862 美元；十年美债收益率降约 6bp 至 5.016%，美元指数曾触 105.1。FedWatch 加息 25bp 概率约 95%，余下为 50bp。这不是 08:00 的统一实时报价，也不是美股收盘。",
+            "本窗口未核实新增 CPI／PPI／PCE、工资、Fed 决议／点阵图、美国财政赤字／发债政策或正式新关税；期限溢价、信用利差与实际净资金流不补造新值。已进入中期选举后阶段，监督与立法诉求须和生效政策分开。"
+          ],
+          "whyImportant": "新增数据不足以给出单向宽松结论；本次债券上涨同时带有风险偏好下降的背景，低一点的收益率不自动抵消科技盈利与监管风险。",
+          "investmentImpact": "分析／观察：需求／就业／工资→通胀与 Fed→折现率→科技估值；安全担忧→风险溢价／杠杆收缩→风险资产。财政／发债→期限溢价→长端利率仍需独立验证，不能把十年收益率变化全部归给期限溢价。继续看非农、工资、信用和真实资金流。",
+          "tags": [
+            "初请",
+            "ISM",
+            "就业",
+            "Fed",
+            "美债",
+            "美元",
+            "信用利差",
+            "期限溢价",
+            "财政发债",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "美国劳工部｜12/3 初请、续请及修订原始数据",
+              "url": "https://www.dol.gov/ui/data.pdf"
+            },
+            {
+              "title": "ISM｜11 月服务业 PMI 原始报告",
+              "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/"
+            },
+            {
+              "title": "Reuters｜12/3 盘前股债汇、比特币与 Fed 定价快照",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-am-encryption",
+          "category": "ai",
+          "title": "八家科技公司联合催促加密迁移：安全支出信号，不等于加密已全面失效",
+          "status": "联合声明已发布；没有已验证的全面破解证据",
+          "importance": "高",
+          "body": [
+            "隔夜新增联合呼吁来自 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle，要求尽快迁移至 NIST 后量子密码标准。公司页面日期为 12/2，Reuters 在 12/3 报道这一深夜联合行动；不是今早突然通过的新法律。",
+            "背景文件必须一起读：12/2 NSA 提醒加速升级，并强调固件签名和硬件信任根的更新难度；同日 ONCD／NSA／CISA 联合声明仍明确评估，近期 AI 进展尚不构成即时、广泛的密码系统威胁。不能写成比特币私钥、银行系统或全部 PQC 已被攻破。"
+          ],
+          "whyImportant": "实质信号是政府与主要平台同步推动迁移，可能提前企业和关键设施的升级评估；技术风险的存在与短期可利用程度不同。",
+          "investmentImpact": "分析／观察：密码资产盘点→迁移／设备更新预算→云、安全软件与硬件产品需求。关注 NET、MSFT、GOOGL、AMZN、ORCL 等的合同、升级成本和毛利；PQC 是算法与系统迁移，不能直接推出量子计算硬件公司的订单或盈利增加。加密资产下跌也不能当成攻击成功证据。",
+          "tags": [
+            "加密安全",
+            "PQC",
+            "NET",
+            "MSFT",
+            "GOOGL",
+            "AMZN",
+            "ORCL",
+            "ANT",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic｜八家公司联合声明原文",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+            },
+            {
+              "title": "ONCD／NSA／CISA｜联合评估与威胁限定",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+            },
+            {
+              "title": "NSA｜迁移、固件签名及硬件信任根建议",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+            },
+            {
+              "title": "Reuters｜深夜联合声明的报道时间与背景",
+              "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-am-nvda",
+          "category": "semi",
+          "title": "NVIDIA 进入公开听证：公司书面证词增加合规与定位软件细节",
+          "status": "公开听证进行中；书面陈述为公司说法，不是监管结论",
+          "importance": "高",
+          "body": [
+            "12/3 07:00 PST 参议院银行委员会公开听证开始，黄仁勋出席；本期不把尚未结束的听证写成已有最终结论。新增可读原件是其书面证词：称已部署 Fleet Intelligence 协助识别／防止芯片走私，并说明新增合规、情报及董事会监督安排。",
+            "证词重申不相信 MegaSpeed 曾转移芯片，并称继续调查、配合政府；这是管理层立场。有关机构与岗位并非都在今天新成立，不能把此次披露当成今天全面补齐合规。上期 Teter 问询内容不重播。"
+          ],
+          "whyImportant": "公开原件使公司承诺可被核对，但软件部署、有效覆盖、客户接受度与政府认定仍是不同层次。",
+          "investmentImpact": "分析／观察：证词／客户定位要求→合规成本与客户接入条件→海外云需求、许可与渠道收入质量→NVDA 估值风险折价。观察最终法条、软件覆盖和独立审计；不能由管理层否认推定调查结束，也不能由调查推定违法或量化损失。",
+          "tags": [
+            "NVDA",
+            "出口管制",
+            "Fleet Intelligence",
+            "公开听证",
+            "选后监督"
+          ],
+          "sources": [
+            {
+              "title": "参议院银行委员会｜12/3 听证时间、证人与直播入口",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+            },
+            {
+              "title": "参议院银行委员会｜黄仁勋 12/3 书面证词原文",
+              "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+            },
+            {
+              "title": "Reuters｜公开听证已开始的现场报道",
+              "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-am-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油盘中回落，美国天然气库存高于五年均值",
+          "status": "油价为盘中；天然气为实际库存；袭击仍按声明限定",
+          "importance": "高",
+          "body": [
+            "12/3 07:18 PST：布伦特 2027 年 2 月合约 93.18 美元／桶，跌 2.26%；WTI 2027 年 1 月合约 84.88，跌约 2.4%。伊朗革命卫队又称油轮触雷爆炸，沙特主导联盟称拦截胡塞导弹；声明不等于独立核实减供，也不与前几日船只数字相加。",
+            "07:30 PST EIA 原始报告：截至 11/27 美国本土天然气库存 3,834 Bcf，周减 24 Bcf；较去年少 91 Bcf，但较五年均值多 96 Bcf，约高 2.6%。这是库存而非气价；未取得可比、可靠的最新 Henry Hub／TTF／JKM 合约报价。"
+          ],
+          "whyImportant": "地缘风险仍在，但油价没有单向跟随威胁上升；美国天然气库存也呈同比偏低、相对五年均值偏高的双面信号。",
+          "investmentImpact": "分析／观察：战争→实际油气供应／运保→能源价格→通胀→Fed／美债→科技估值。库存、天气、LNG 货流需分别验证；油价回落可缓和通胀边际压力，不能当成战争结束或天然气同步下跌。保留供应再中断的尾部风险。",
+          "tags": [
+            "美伊",
+            "中东",
+            "霍尔木兹",
+            "原油",
+            "天然气",
+            "EIA",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜07:18 PST 原油快照及各方袭击声明",
+              "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
+            },
+            {
+              "title": "EIA｜12/3 天然气库存原始发布",
+              "url": "https://ir.eia.gov/ngs/ngs.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-am-japan",
+          "category": "macro",
+          "title": "宏观 / 市场环境：日本十年债拍卖落地，汇率协调不等于已干预",
+          "status": "拍卖为官方结果；会谈表态据现场报道；回流为待验证机制",
+          "importance": "中",
+          "body": [
+            "日本财务省 12/3 十年期 JGB 拍卖：竞争性投标 6,606.0 十亿日元，接受 1,999.8 十亿，计算投标倍数约 3.30；平均中标收益率 2.779%。这是一级发行收益率，不是最新二级市场报价，亦不能单凭倍数判定资金已从美股回流。",
+            "FXStreet 06:57 PST 报道片山皋月与 Bessent 已线上会谈，称紧密协调汇率并针对快速、单边变动采取行动；尚非本期核实的实际买入日元。该会谈结果采用媒体报道，未取得双方正式联合公报。"
+          ],
+          "whyImportant": "日本融资成本及汇率政策会影响本国债务负担、海外资产的相对吸引力与日元融资交易，但拍卖、口头表态和跨境资金流须分开。",
+          "investmentImpact": "分析／观察：JGB 收益率／对冲后回报→日本资金潜在回流→全球债券与风险资产流动性；日元急升亦可能触发融资交易减仓。继续核对干预实绩、JGB 曲线与跨境净流量。本期没有证据证明已发生大规模回流或全球流动性抽离。",
+          "tags": [
+            "日本债务",
+            "JGB",
+            "日元",
+            "外汇干预",
+            "全球流动性",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "日本财务省｜12/3 十年期 JGB 拍卖原始结果",
+              "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm"
+            },
+            {
+              "title": "FXStreet｜会谈后表态报道，非正式联合公报",
+              "url": "https://www.fxstreet.com/news/japans-katayama-signals-bold-fx-action-after-talks-with-bessent-202612031457"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-am-rapidus",
+          "category": "semi",
+          "title": "Rapidus 部分产品据报后移；公司仍维持 FY2027 下半年量产目标",
+          "status": "公司正式澄清与发言人报道并列；不能概括为全线延期",
+          "importance": "中",
+          "body": [
+            "Rapidus 12/3 官方声明称，部分媒体量产报道并非公司发布，仍全力推进日本 FY2027 下半年量产目标。Reuters 同日引述发言人称采用分阶段安排：部分芯片在截至 2028/3 财年生产，部分更高要求产品延至截至 2029/3 财年或以后。",
+            "两者分别涉及整体起步目标和产品／客户规格排程。FY2027 下半年约为 2027/10–2028/3；不能写成所有 2nm 量产都推迟到 2029 年，也不能把计划当成已验证的量产能力。"
+          ],
+          "whyImportant": "先进制程的客户可用性还依赖 PDK、规格与验证进度，晶圆厂开始生产不等于全部客户产品立即可交付。",
+          "investmentImpact": "分析／观察：客户规格／PDK→设计验证→量产及爬坡→现金回收与竞争格局。未来 1–12 个月更应看真实 design win、良率、客户认证与设备支出；对 TSMC、设计工具及设备链的影响需订单证据，不由单一排程直接推算份额或利润。",
+          "tags": [
+            "Rapidus",
+            "2nm",
+            "TSMC",
+            "PDK",
+            "先进制程",
+            "量产排程"
+          ],
+          "sources": [
+            {
+              "title": "Rapidus｜12/3 关于部分报道的正式声明",
+              "url": "https://www.rapidus.inc/news_topics/news-info/20261203-2/"
+            },
+            {
+              "title": "Reuters｜发言人所述分阶段产品安排",
+              "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-am-deepseek",
+          "category": "ai",
+          "title": "DeepSeek 为前沿开源权重设置风险门槛，尚非全面转闭源",
+          "status": "公司政策已公开；没有已确认的特定模型撤回",
+          "importance": "中",
+          "body": [
+            "12/3 报道的新政策已核对 DeepSeek 原始文件：对达到特定领域前沿水平的模型，公开权重须通过红线分析并保留有记录的安全裕度；评估公开权重时不能依赖在线服务层护栏。",
+            "文件仍明确坚持开源权重路线，区分权重下载与网页／API 服务。原件仅标注 2026 年 12 月，具体 12/3 披露日期依据 Reuters；不宣称已取消某个模型发布，也不等于全面改为闭源。"
+          ],
+          "whyImportant": "模型的开放渠道和使用条件可能比参数或榜单分数更影响企业私有部署、定制及供给选择。",
+          "investmentImpact": "分析／观察：发布门槛→模型可获取性／等待时间→私有部署与托管 API 的选择→推理基础设施及服务商竞争。关注正式模型卡、许可与实际发布；不能直接推出推理 GPU 需求下降或闭源厂商定价权已上升。",
+          "tags": [
+            "DeepSeek",
+            "开源权重",
+            "AI安全",
+            "API",
+            "私有部署",
+            "推理需求"
+          ],
+          "sources": [
+            {
+              "title": "DeepSeek｜系统性风险管理政策摘要原文",
+              "url": "https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf"
+            },
+            {
+              "title": "Reuters｜12/3 政策披露与适用范围",
+              "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "窗口内未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、human intervention rate／uptime、硬件单位经济性或真实付费 deployment／design win 的可比改善。官方跟踪入口不作为突破证据；上期 Tesla 芯片报道及普通 demo 不重复。"
+          ],
+          "whyImportant": "机器人估值需要任务能力、长期可靠性和完整成本支撑，模型或芯片热点不能替代真实部署证据。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、精细接触任务、每任务数据、每百次人工接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本与付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无新增证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Figure｜官方跟踪入口，非新增事件证据",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非新增事件证据",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-pm",
       "date": "2026-12-02",
       "period": "pm",
