@@ -4,6 +4,208 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-02-pm",
+      "date": "2026-12-02",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-02T19:08:00-08:00",
+      "summary": "晚报｜覆盖 12/2 08:00–19:08 PST，承接今日早报。宏观优先：纳指收跌、十年美债仍在 5% 上方，但上涨家数占优，尚非全面避险。NVIDIA 法务问询增加监管不确定性；Salesforce 季度收入指引低于预期，检验 AI 商业化质量。新增关注 DayOne 解约及 Tesla AI4.5 取消报道，均保留未核实限定；机器人没有可比部署指标新证据。",
+      "cards": [
+        {
+          "id": "2026-12-02-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：科技收跌，长端利率仍约 5.07%",
+          "status": "收盘与汇债快照为事实；Fed 路径为市场预期",
+          "importance": "高",
+          "body": [
+            "12/2 收盘：标普 7,401.26，跌 0.04%；纳指 24,689.01，跌 0.45%；道指 51,257.32，涨 0.63%。NVDA 跌约 3%，SNDK 跌逾 4%；标普上涨／下跌家数约 1.9:1，显示科技承压同时存在板块轮动，不能概括为全面抛售。",
+            "17:44 PST 发布的亚洲早盘报道：十年美债 5.068%、美元指数 104.92、美元兑日元 160.67；这是另一时点快照。FedWatch 对 12/9 加息 25bp 定价 91.3%，其余为 50bp；这是预期，不是 Fed 决议或点阵图。",
+            "早报已报道的 ADP 与工资不重复。下午窗口未核实新增 CPI／PPI／PCE、就业／工资发布、Fed 决议／点阵图、财政赤字／发债、正式关税或监管条文；亦未取得 JGB、期限溢价、信用利差及实际净资金流的可靠新值。当前已是中期选举后，继续区分议员主张与生效政策。"
+          ],
+          "whyImportant": "高利率约束与公司监管、盈利消息同时作用；市场广度尚好，不足以把科技下跌解释成全市场流动性危机。",
+          "investmentImpact": "分析／观察：通胀／工资→Fed→折现率→科技估值；财政／发债→期限溢价→长端利率；日本收益率／日元融资成本→潜在资金回流→全球风险资产流动性。后两条是待验证机制，不能从美债或日元单次报价推定已发生。接下来核对非农与工资、债券曲线、JGB、信用及真实资金流。",
+          "tags": [
+            "美债",
+            "Fed",
+            "美元",
+            "日元",
+            "JGB",
+            "期限溢价",
+            "财政发债",
+            "资金流",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/2 美股收盘与市场广度",
+              "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+            },
+            {
+              "title": "Reuters｜17:44 PST 汇债与 Fed 定价快照",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价小幅收高，能源设施威胁仍属条件性表态",
+          "status": "期货结算已发生；威胁不等于设施遇袭或实际减供",
+          "importance": "高",
+          "body": [
+            "12/2 结算：布伦特 2027 年 2 月合约 95.33 美元／桶，涨 0.54；WTI 2027 年 1 月合约 86.99，涨 0.58，约分别涨 0.6%、0.7%。这是结算更新，不能与早报盘中价混作同一时点。",
+            "伊朗武装部队参谋长称，若伊朗能源设施遭攻击，将打击区域能源设施。这是条件性威胁，并非已经发生的新一轮设施攻击；早报油轮触雷声明不重复累计。本期未取得日期与合约可靠的天然气新增报价，不用原油涨幅代替气价。"
+          ],
+          "whyImportant": "能源设施与航运风险会影响供应尾部风险，但威胁、实际货流损失和持久通胀冲击必须分开。",
+          "investmentImpact": "分析／观察：战争升级→航运／能源供应→油气价格→通胀→美债及 Fed→高估值科技／半导体。优先看设施运行、真实船流、保险、库存及 Henry Hub／TTF／JKM；不能仅凭威胁调高确定减供量，也不能据油价上涨断言天然气同步上涨。",
+          "tags": [
+            "美伊",
+            "中东",
+            "原油",
+            "天然气",
+            "霍尔木兹",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Newsquawk｜12/2 原油合约结算与条件性威胁",
+              "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-058-higher-at-8699bbl"
+            },
+            {
+              "title": "WSJ｜油价结算交叉核对",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-attacks-on-shipping-renew-supply-concerns-72f9a67f"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-pm-nvda",
+          "category": "semi",
+          "title": "NVIDIA 总法律顾问完成问询，议员称部分回答与 CEO 不一致",
+          "status": "问询已发生；矛盾与合规问题为议员转述／指控",
+          "importance": "高",
+          "body": [
+            "12/2 新进展是 Tim Teter 完成闭门问询。中国委员会主席 Moolenaar 在官方声明中称，其回答在安全政策、芯片转移及军事用途问题上与黄仁勋部分说法不一致。",
+            "尚无本期取得的完整逐字记录可供独立比对；议员要求推动出口管制立法不等于法案通过，也不是司法认定。早报 CEO 问询及中国客户预算转移消息不重复当作新增。"
+          ],
+          "whyImportant": "监管风险从管理层问询延伸至法务与合规流程，可能影响客户审查、出口许可和渠道安排。",
+          "investmentImpact": "分析／观察：证词／文件→监督及最终法条→许可与合规成本→NVDA、服务器商、海外云供应商可服务市场及风险折价。优先等待完整记录、公司回应和正式文本；尚不能量化罚款、禁售范围或收入损失。",
+          "tags": [
+            "NVDA",
+            "出口管制",
+            "国会监督",
+            "Tim Teter",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "众议院中国委员会｜12/2 问询后原始声明",
+              "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-pm-crm",
+          "category": "ai",
+          "title": "Salesforce 盘后指引低于预期：AI 使用量还须转成收入与现金",
+          "status": "财报与公司指引已发布；共识及盘后价格为报道快照",
+          "importance": "高",
+          "body": [
+            "Salesforce Q3 FY2027 收入约 116 亿美元，同比增长 13%，其中 Informatica 贡献 4.70 亿美元；cRPO 336 亿美元、增长 14%。经营现金流约 16 亿美元、同比降 29%，自由现金流约 15 亿美元、降 33%。",
+            "Q4 收入指引 121.4亿–122.9 亿美元，低于 Reuters 所列 123.4 亿美元共识；Reuters 报道盘后股价一度跌约 11%，不是次日收盘。与此同时，公司将全年收入指引中点上调 7,500 万美元，不能写成全年收入预期下调。"
+          ],
+          "whyImportant": "收入增长含并购贡献；季度指引与现金流说明，企业 AI 的使用增长尚不能直接等同有机收入或股东现金回报。",
+          "investmentImpact": "分析／观察：Agent 使用→付费转化／续约→收入与现金→软件估值。关注 CRM 及企业 AI 软件的可比有机增长、消费计费兑现、cRPO 转收入及现金季节性；不能把单季现金流下降直接认定为 AI 产品失败，也不能拿累计使用量代替付费收入。",
+          "tags": [
+            "CRM",
+            "企业AI",
+            "财报",
+            "收入指引",
+            "cRPO",
+            "现金流",
+            "并购"
+          ],
+          "sources": [
+            {
+              "title": "Salesforce｜Q3 FY2027 财报及 Q4／全年指引",
+              "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx"
+            },
+            {
+              "title": "Reuters｜收入指引共识与盘后反应",
+              "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-pm-dayone",
+          "category": "semi",
+          "title": "DayOne 据报终止 MegaSpeed 相关合同：关注渠道限制的经营传导",
+          "status": "Bloomberg 消息人士报道，经 Reuters 转述且未独立核实",
+          "importance": "中",
+          "body": [
+            "18:24 PST 发布的 Reuters 报道转述 Bloomberg：DayOne 据称正在终止与 MegaSpeed 旗下马来西亚 Speedmatrix 的合同，涉及曾租用的 18MW 容量。报道所述向贷款方告知的行动发生于上周；本窗口新增是报道披露，并非今天刚决定解约。",
+            "Reuters 明确称无法立即核实。18MW 是数据中心容量，不能换算成已取消 GPU 数量、收入损失或已确认违约金额。"
+          ],
+          "whyImportant": "若获证实，出口限制影响可能从预算意向进一步传到算力租赁合同与融资审查。",
+          "investmentImpact": "分析／观察：芯片合规限制→客户合同／容量重配→利用率与现金流→数据中心融资条件。关注 DayOne、海外 neocloud 与 NVDA 渠道的替代租户、退款、供电及债务约束；暂不把单条未核实报道推广为全行业订单取消。",
+          "tags": [
+            "DayOne",
+            "MegaSpeed",
+            "NVDA",
+            "数据中心",
+            "出口管制",
+            "合同风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜DayOne 解约报道、18MW 及核实限制",
+              "url": "https://www.reuters.com/world/asia-pacific/dayone-cuts-ties-with-megaspeed-after-us-chip-curbs-bloomberg-news-reports-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：Tesla 芯片路线传闻提示硬件约束",
+          "status": "芯片取消为未获公司确认的报道；机器人部署指标无实质更新",
+          "importance": "中",
+          "body": [
+            "16:40 PST 发布的 Reuters 转述 The Information：Tesla 据称因内存带宽问题取消车用 AI4.5，并考虑改用 AI5／AI6；最终车用芯片选择未定，Tesla 未即时回应。不能据此认定 Optimus 芯片取消或机器人量产延期。",
+            "除这条硬件路线报道外，窗口内未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、部件成本或付费 deployment／design win 的可比实质改善。Figure／PI 官方入口未见合格新增；普通 demo 与旧模型不补数。"
+          ],
+          "whyImportant": "Physical AI 的经济性取决于带宽、功耗、续航及成本配合，算力峰值或芯片命名不能替代产品级验证。",
+          "investmentImpact": "分析／观察：内存／带宽与功耗约束→硬件重设计→验证周期、单位成本与续航→商业兑现。持续跟踪 TSLA、NVDA、ON、ADI、TER、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；需要留出任务成功率、跨本体损耗、每任务数据、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及真实付费／复购，暂无证据支持据此上调机器人盈利预测。",
+          "tags": [
+            "TSLA",
+            "Physical AI",
+            "硬件经济性",
+            "内存带宽",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Tesla AI4.5 报道与未确认限定",
+              "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
+            },
+            {
+              "title": "Figure｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-am",
       "date": "2026-12-02",
       "period": "am",
