@@ -4,6 +4,297 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-04-am",
+      "date": "2026-12-04",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-04T08:09:00-08:00",
+      "summary": "早报｜覆盖 12/3 19:09–12/4 08:09 PST，承接上期晚报。主线是就业／工资转弱与 AI 收入、披露风险并存：利率回落未阻止科技开盘下跌。新增重点为 OpenAI 内部收入目标报道、NVIDIA 潜在文件延期、Solidigm 纽约 NAND 项目撤回报道；另追踪密歇根调查、中东对话表态、原油、日本国债及最新披露的周度资金流。机器人暂无窗口内合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-04-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：非农负增长、工资放缓，利率回落仍难托住科技股",
+          "status": "就业与调查已发布；汇债为盘中快照；Fed 为市场预期",
+          "importance": "高",
+          "body": [
+            "12/4 05:30 PST，BLS 公布 11 月非农减少 6,000 人，Reuters 调查预期增加 90,000；9、10 月合计下修 78,000。失业率由 4.1% 降至 4.0%，但参与率仅 61.8%，不能单凭失业率下降判断就业转强。平均时薪环比 +0.2%、同比 +3.0%。",
+            "非农公布后 Reuters 初始市场快照：两年美债约 4.81%（-5bp）、十年约 5.04%（-4bp）。06:50 PST 汇市报道：美元指数 104.86（-0.22%）；FedWatch 仍充分计入下周至少加息 25bp，2027 年进一步加息预期略降。这是报道时点定价，并非 Fed 决议或当前实时概率。",
+            "07:00 PST 发布的密歇根大学 12 月初值：消费者信心 55.7，前值 51.5；一年通胀预期由 3.7% 降至 3.5%，长期由 3.3% 降至 3.2%。这是消费者预期，不能替代 CPI／PPI／PCE。06:30 PST 美股开盘标普跌 0.73%、纳指跌 1.59%、道指跌 0.03%；均非收盘涨跌。"
+          ],
+          "whyImportant": "就业、工资和通胀预期有助缓和继续紧缩担忧，但 AI 收入与公司披露风险仍能抵消折现率下降的利好。",
+          "investmentImpact": "分析／观察：工资／通胀预期→Fed 路径→美债→科技估值；盈利与融资风险→现金流预期及风险溢价，可能反向压低股价。继续看 12/8–9 Fed 会议、指引与点阵图。本窗口未核实新增 CPI／PPI／PCE、美国赤字／发债方案、期限溢价或信用利差可靠新值；长端利率下降不能直接写成期限溢价下降。中期选举已结束，后续财政／关税／监管须以正式文件追踪；上期许可法不重播。",
+          "tags": [
+            "非农",
+            "工资",
+            "Fed",
+            "美债",
+            "美元",
+            "通胀预期",
+            "估值",
+            "财政发债",
+            "信用利差",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "BLS｜11 月就业、工资及修订原文",
+              "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+            },
+            {
+              "title": "密歇根大学｜12 月初值及通胀预期原文",
+              "url": "https://www.sca.isr.umich.edu/"
+            },
+            {
+              "title": "Reuters｜非农后美债初始反应",
+              "url": "https://za.investing.com/news/economic-indicators/soft-november-jobs-report-complicates-fed-math-4611617"
+            },
+            {
+              "title": "Reuters｜06:50 PST 美元与 Fed 市场定价",
+              "url": "https://ca.marketscreener.com/news/dollar-drops-after-jobs-report-but-still-up-for-the-week-ce7851d2dd8ff12d"
+            },
+            {
+              "title": "Reuters｜美股开盘数据",
+              "url": "https://www.investing.com/news/stock-market-news/nasdaq-sp-500-open-lower-as-nvidia-falls-on-report-of-delayed-quarterly-filing-5067580"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-am-openai",
+          "category": "ai",
+          "title": "OpenAI 被报道落后内部收入目标：AI 需求与融资质量再受审视",
+          "status": "WSJ 引述知情人士；Reuters 未独立核实，公司未即时回应",
+          "importance": "高",
+          "body": [
+            "上期截点之后发布的 Reuters 转述称，WSJ 报道 OpenAI 11 月末某项收入年化运行率约 500 亿美元，较内部季度目标低近 20%。这是 run-rate 与内部目标的比较，不是单季收入 500 亿美元，也不是同比下滑 20%。",
+            "02:37 PST 的 Reuters 盘前快照：AMD、AVGO、INTC 分别跌约 6.3%、4.5%、5.8%，CRWV／NBIS／IREN 跌约 6.2%–7.5%。这些发生在非农之前，不能冒充 08:09 的报价；本期未取得据此取消算力订单的确认。"
+          ],
+          "whyImportant": "AI 基建估值依赖终端付费收入持续增长；内部目标落差的报道会提高市场对回款、客户集中和融资可持续性的要求。",
+          "investmentImpact": "分析／观察：收入兑现→经营现金流／融资能力→算力采购与租赁履约→云厂商、neocloud、GPU 供应链。重点看 MSFT、ORCL、CRWV、NBIS、NVDA、AMD 的客户敞口、预付款及应收；等待公司回应和可核验收入。不能从单家公司内部目标落差直接推导整个 AI 行业需求坍塌。",
+          "tags": [
+            "OpenAI",
+            "AI收入",
+            "run-rate",
+            "MSFT",
+            "ORCL",
+            "CRWV",
+            "NBIS",
+            "NVDA",
+            "AMD",
+            "融资风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters 转述 WSJ｜内部目标报道及未核实限定",
+              "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
+            },
+            {
+              "title": "Reuters｜02:37 PST AI 与芯片盘前反应",
+              "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-am-nvda",
+          "category": "semi",
+          "title": "NVIDIA 被报道可能再延季度文件：新增是披露风险，尚非重述结论",
+          "status": "Semafor 记者引述消息人士；公司尚未确认，延期原因未知",
+          "importance": "高",
+          "body": [
+            "12/4 Reuters 转述 Semafor 记者 Rohan Goswami 的消息：NVIDIA 预计延后向 SEC 提交季度财务文件；其后更新称股价早盘跌近 7%。记者称原因尚不清楚，公司未即时回应。潜在再次延期是上期听证结束后的新增，不能写成正式延期公告。",
+            "财报业绩发布与 SEC 季度文件是两件事：该季度业绩已于 11/17 公布。当前报道没有确认历史财务重述、虚增收入或新增确定罚款，也不能把分析师对补充披露的猜测当成公司解释。"
+          ],
+          "whyImportant": "迟交风险会让市场重新衡量信息可靠性、治理和资本成本，影响可能超出当季 GPU 需求。",
+          "investmentImpact": "分析／观察：文件／审计披露不确定性→风险溢价及仓位约束→NVDA 估值和芯片情绪。优先等 SEC 实际文件、公司说明、审阅结论；不要仅以听证旧证词或股价下跌推断违法、重述及订单损失。",
+          "tags": [
+            "NVDA",
+            "SEC",
+            "季度文件",
+            "公司治理",
+            "披露风险",
+            "半导体"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜潜在延期、原因未知及公司未回应",
+              "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-am-solidigm",
+          "category": "semi",
+          "title": "Solidigm 纽约 NAND 项目被报撤回：出口许可与本土建厂的联动风险",
+          "status": "Reuters 消息人士报道；纽约州确认撤回，公司保留限定",
+          "importance": "高",
+          "body": [
+            "12/4 Reuters 报道，SK Hynix 旗下 Solidigm 撤回纽约州 NAND 工厂计划，标题涉及约 450 亿美元项目；纽约州州长发言人确认不再选择纽约扩产。SK Hynix 声明称仍评估竞争力和扩产选项，目前未确认具体计划。",
+            "消息人士称，大连工厂新增设备的美国出口许可仍未获批、NAND 市场走弱亦促成决定。这些原因属消息人士口径；纽约项目不等于已开工产能，也不是取消 HBM 工厂。"
+          ],
+          "whyImportant": "美国建厂承诺、对华设备许可和存储周期相互影响，政策目标不一定转化为落地资本开支。",
+          "investmentImpact": "分析／观察：出口审批／关税压力→跨国 CapEx 安排→设备订单与区域产能；关注 SK Hynix、MU、SNDK、AMAT、LRCX。项目退出对未来供给可能有约束，但不足以扭转 1–12 个月 NAND 景气；HBM 与 NAND 的需求及利润逻辑须分别判断。",
+          "tags": [
+            "SK Hynix",
+            "Solidigm",
+            "NAND",
+            "MU",
+            "SNDK",
+            "AMAT",
+            "LRCX",
+            "出口许可",
+            "美国建厂"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜纽约项目撤回、州政府确认及公司声明",
+              "url": "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-am-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：伊朗释放对话信号，油价继续跌；停火尚未达成",
+          "status": "领导人表态已发生；原油为盘中；谈判结果未确定",
+          "importance": "高",
+          "body": [
+            "12/4 伊朗总统表示仍愿与美国对话、寻求和平解决，同时强调自卫权；巴基斯坦总理重申愿在伊斯兰堡主持会谈。新增是外交表态，不是已达成停火、解除封锁或恢复安全航运。",
+            "Reuters 05:32 PST 快照：布伦特期货 90.44 美元／桶，跌 2.7%；WTI 82.19，跌 2.6%。市场继续权衡美国库存／供给与中东风险；库存报告本身是旧数据，不重复当成今天新发布，且这一油价快照早于上述外交报道，不能倒推由后者造成。",
+            "天然气方面，07:23 PST Reuters 新标题指美国期货受产量、温和天气及库存影响走弱，但可读页面未给完整合约和价格；ICE 页面亦未返回可核验报价，本期不补造 Henry Hub／TTF／JKM 数字。"
+          ],
+          "whyImportant": "油价继续回落有助降低边际通胀压力，但海湾货流和安全风险尚未因对话意愿而消失。",
+          "investmentImpact": "分析／观察：战争／实际航运→油气与运保→通胀→Fed／美债→科技估值；外交表态只有转成可执行协议和稳定货流才足以持续压低风险溢价。观察谈判安排、真实袭击核实、设施运行和油气期限结构。",
+          "tags": [
+            "美伊",
+            "中东",
+            "原油",
+            "天然气",
+            "霍尔木兹",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜伊朗对话表态及巴基斯坦会谈倡议",
+              "url": "https://www.reuters.com/world/asia-pacific/iranian-president-says-iran-is-ready-dialogue-with-us-2026-12-04/"
+            },
+            {
+              "title": "Reuters｜05:32 PST 原油盘中报价",
+              "url": "https://ca.marketscreener.com/news/oil-extends-decline-as-rising-us-supply-offsets-middle-east-disruptions-ce7851d2d98bfe2d"
+            },
+            {
+              "title": "Reuters｜美国天然气新报道，仅标题可读",
+              "url": "https://ca.marketscreener.com/news/us-natgas-futures-ease-on-output-mild-weather-storage-ce7851d2dd81f225"
+            },
+            {
+              "title": "ICE｜TTF 官方数据入口，本次未返回报价",
+              "url": "https://www.ice.com/products/27996665/Dutch-TTF-Gas-Futures/data?span=3"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-am-japan",
+          "category": "macro",
+          "title": "宏观 / 市场环境：JGB 转为上涨，不能机械套用日本收益率上升叙事",
+          "status": "日本交易时段报价已报道；BOJ 加息仍属预期",
+          "importance": "中",
+          "body": [
+            "12/4 日本时段 Reuters 报道：十年 JGB 收益率跌 2bp 至 2.760%，二十年跌 2bp 至 3.670%，三十年跌 2bp 至 3.985%；AI 股票抛售伴随避险买债。最新方向是收益率下降，不是继续冲高。",
+            "报道指市场围绕 BOJ 12/17–18 加息 25bp 至 1.5% 定价，尚非决定。06:50 PST Reuters 汇市快照美元兑日元 160.64；接近被关注的干预区间不等于已经干预，也不是已发生资金回流的证据。"
+          ],
+          "whyImportant": "日本股票走弱与本国债券避险上涨并存；利率、汇率和资金跨境行为须分开观察。",
+          "investmentImpact": "分析／观察：日本收益率及汇率对冲后回报→日本资金配置／潜在回流→全球风险资产流动性；今天债券反弹本身不足以证明这条链已经发生。继续看财政融资、JGB 拍卖、BOJ 决议、日元及实际跨境流量。",
+          "tags": [
+            "JGB",
+            "BOJ",
+            "日元",
+            "日本债务",
+            "全球流动性",
+            "资金回流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜日本国债反弹及 BOJ 预期",
+              "url": "https://www.zawya.com/en/capital-markets/china-and-asia-pacific/japanese-bonds-rally-as-ai-selloff-sparks-haven-demand-2783802"
+            },
+            {
+              "title": "Reuters｜美元兑日元盘中报价",
+              "url": "https://ca.marketscreener.com/news/dollar-drops-after-jobs-report-but-still-up-for-the-week-ce7851d2dd8ff12d"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-am-flows",
+          "category": "macro",
+          "title": "宏观 / 市场环境：股票基金恢复周度流入，货币基金吸金更大",
+          "status": "本日披露的截至 12/2 周度统计；并非今早实时资金流",
+          "importance": "中",
+          "body": [
+            "Reuters 12/4 引述 LSEG Lipper：截至 12/2 一周，全球股票基金净流入 171.4 亿美元，其中欧洲 116.5 亿、美国约 6.90 亿；科技行业基金流入 5.70 亿。全球债券基金流出 44.9 亿，货币基金流入 1,153.7 亿。",
+            "统计区间早于隔夜 OpenAI 报道和今早非农，不能用来解释今天卖盘，更不能把货币基金流入全部解释为卖科技股所得现金。"
+          ],
+          "whyImportant": "风险资产配置修复与现金类需求增加可以同时出现；区域和资产类型分化比“全面 risk-on”更有信息量。",
+          "investmentImpact": "分析／观察：相对收益／避险需求→基金申赎→资产配置与边际买盘。财政／发债压力→期限溢价→长端利率仍是后续观察链，不能凭这些基金流量推断国债供需已失衡或信用利差扩大。",
+          "tags": [
+            "资金流",
+            "LSEG Lipper",
+            "股票基金",
+            "货币基金",
+            "美债",
+            "期限溢价"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/4 披露的周度 LSEG Lipper 统计",
+              "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：窗口内暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、部件单位经济性或真实付费 deployment／design win 的新增可比改善。",
+            "今日媒体转载的 Asylon／Digit 空军合同原公告为 12/3、早于上期截点；不作为本期新签约。Figure 与 Physical Intelligence 官方页未见窗口内新指标，普通 demo 和旧发布不补数。"
+          ],
+          "whyImportant": "机器人投资需要任务能力、可靠性和完整成本的证据，媒体转载日期和融资热度不能替代部署进展。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、触觉精细任务、每任务数据、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本与付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Figure｜官方跟踪入口",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口",
+              "url": "https://www.pi.website/blog"
+            },
+            {
+              "title": "Agility｜12/3 旧公告，用于核对日期",
+              "url": "https://www.agilityrobotics.com/content/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections"
+            },
+            {
+              "title": "PR Newswire｜原公告 12/3 16:38 ET 时间核对",
+              "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/financial-services-latest-news-list/?page=1&pagesize=50"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-pm",
       "date": "2026-12-03",
       "period": "pm",
