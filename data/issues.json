@@ -4,6 +4,287 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-03-pm",
+      "date": "2026-12-03",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-03T19:09:00-08:00",
+      "summary": "晚报｜覆盖 12/3 08:07–19:09 PST，承接今日早报。宏观优先：美股修复早盘跌势、SOX 收涨 3.9%，但美债与美元未提供全面宽松信号。许可改革已成法，兼有供电提速与数据中心成本自担两面影响；ANT 纳入 Nasdaq-100 获正式确认。NVIDIA 听证后监督延续；安全股与加密杠杆明显分化；Cognition 新融资提供 AI 软件商业化线索。原油结算下跌，机器人无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-03-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：芯片修复早盘跌势，利率与美元约束仍在",
+          "status": "美股为收盘；汇债为晚间报道快照；Fed 为市场预期",
+          "importance": "高",
+          "body": [
+            "12/3 收盘：标普涨 0.06%、纳指涨 0.34%、道指跌 0.20%；SOX 涨 3.9%，NVDA 仍跌约 0.8%。相较早报盘前下跌，风险偏好有所修复，但并非所有科技公司同步改善。",
+            "Reuters 美国时段晚间快照：十年美债约 5.08%、美元指数 105.07、美元兑日元 160.79。FedWatch 对 12/9 加息 25bp 定价约 95%；另篇收盘报道显示 1 月再加 25bp 概率逾 70%。这些是市场定价，不能写成 Fed 已决定。",
+            "早报初请、ISM、日本拍卖与汇率会谈不重播。下午窗口未核实新增 CPI／PPI／PCE、就业／工资、Fed 决议／点阵图、美国财政赤字／发债或正式新关税；JGB 二级报价、期限溢价、信用利差和跨境净资金流不补造新值。"
+          ],
+          "whyImportant": "股价修复与长端利率偏高可以同时存在；今天的分化比“科技全面转牛／全面避险”更有信息量。",
+          "investmentImpact": "分析／观察：非农／工资→通胀及 Fed→折现率→科技估值；财政／发债→期限溢价→长端利率。日本收益率／对冲后回报→潜在资金回流→全球流动性仍须资金流证据；日元报价不等于已经干预。重点等待 12/4 非农与工资，不能把反弹直接归为新增资金流入。",
+          "tags": [
+            "SOX",
+            "NVDA",
+            "美债",
+            "美元",
+            "Fed",
+            "非农",
+            "JGB",
+            "期限溢价",
+            "财政发债",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/3 美股及半导体收盘、1 月 Fed 定价",
+              "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+            },
+            {
+              "title": "Reuters｜美国时段汇债与 12 月 Fed 定价快照",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-pm-permitting",
+          "category": "macro",
+          "title": "宏观 / 市场环境：能源许可改革已签署，数据中心须承担电力配套成本",
+          "status": "签署成法已发生；项目效果与投资收益仍待兑现",
+          "importance": "高",
+          "body": [
+            "12/3 白宫正式确认 H.R.2347《Bipartisan American Affordability and Jobs Act of 2026》签署成法，改革联邦许可、扩展跨州输电权限并加快能源项目流程。新增是正式签署，不是把此前国会通过重新当作今天表决。",
+            "白宫说明要求数据中心开发商承担为其设施供电所需的发电、输电成本；Reuters 报道主要环境审查设两年目标，并有审批协调及期限安排。两年是审查目标，不是保证两年内建成投产；政府宣称的宏观收益并非已实现数据。"
+          ],
+          "whyImportant": "这是选后已发生的政策变化，直接关联 AI 数据中心的供电瓶颈、项目排程和成本分摊。",
+          "investmentImpact": "分析／观察：许可提速→电源／输电建设→可供电机房→GPU 部署；但成本由开发商承担→项目 CapEx／融资需求→自由现金流和回报门槛。关注 GEV、ETN、VRT、云厂商及 neocloud 的合同、并网和成本转嫁。对供给链可能有利，不代表所有 AI 项目利润率上升或设备马上交付。",
+          "tags": [
+            "许可改革",
+            "选后政策",
+            "电力",
+            "数据中心",
+            "AI CapEx",
+            "GEV",
+            "ETN",
+            "VRT"
+          ],
+          "sources": [
+            {
+              "title": "白宫｜12/3 H.R.2347 正式签署公告",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+            },
+            {
+              "title": "白宫｜数据中心电力成本分担说明",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+            },
+            {
+              "title": "Reuters｜审查目标、审批机制与执行限定",
+              "url": "https://www.reuters.com/legal/litigation/trump-signs-energy-infrastructure-permitting-bill-into-law-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-pm-ant",
+          "category": "ai",
+          "title": "ANT 纳入 Nasdaq-100 正式确认：12/21 开盘前生效",
+          "status": "指数提供商已公告；未来被动买入规模并未确定",
+          "importance": "高",
+          "body": [
+            "Nasdaq 12/3 正式公告：Anthropic 将按 Fast Entry 条款，在 12/21 周一开盘前纳入 Nasdaq-100，并与年度调整同时实施；其他年度增删名单于 12/11 收盘后公布。此前市场预期现在有正式公告支持。",
+            "纳入日期不等于所有跟踪基金今天已完成买入。公告没有给出本期可用的最终权重或实际买入金额，因此不把券商估算当成确定净流入，也不由此推算目标股价。"
+          ],
+          "whyImportant": "ANT 从可能纳入变为已公告的指数事件，影响 QQQ／QQQM 等跟踪产品的配置安排与短期交易供需。",
+          "investmentImpact": "分析／观察：指数纳入→跟踪组合调整需求→成交与价格冲击；提前交易、最终权重和同期卖盘共同决定结果。观察 12/11 完整名单、正式权重及 12/18 收盘附近的调仓活动；12/18 为生效前最后交易日的日历推算，非保证所有基金在该时点买入。被动需求不能替代盈利、现金流与估值判断。",
+          "tags": [
+            "ANT",
+            "Nasdaq-100",
+            "QQQ",
+            "QQQM",
+            "指数纳入",
+            "被动资金",
+            "估值"
+          ],
+          "sources": [
+            {
+              "title": "Nasdaq｜ANT 纳入、生效日及年度名单公告安排原文",
+              "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+            },
+            {
+              "title": "Reuters｜纳入正式确认与需求不确定性",
+              "url": "https://www.reuters.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride-2026-12-04/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-pm-nvda",
+          "category": "semi",
+          "title": "NVIDIA 公开听证结束，监督继续指向文件与内部调查",
+          "status": "公开证词和议员要求已发生；尚非违法裁决或调查结案",
+          "importance": "高",
+          "body": [
+            "早报时仍在进行的公开听证已结束。黄仁勋公开表示相信搭载 NVIDIA 芯片的电脑正被走私进入中国，同时坚持公司没有向其认为会转移芯片的客户出售受限产品；这是对流向和主观知情程度的不同陈述，不等于承认公司明知参与走私。",
+            "Scott 要求保留相关记录。Reed 官网另有 12/3 信函，要求董事会收到 Wachtell 调查报告后 24 小时内交委员会、公开适当删节版并安排调查负责人作证；页面未给具体发布时间，作为当天补充披露。要求提供报告不等于报告已完成、已公开或公司已答应。"
+          ],
+          "whyImportant": "听证结束没有消除监管事件风险，后续文件与独立调查比现场言辞更可能改变执法及估值判断。",
+          "investmentImpact": "分析／观察：证词／内部文件→合规与治理审查→许可、客户审查及渠道成本→NVDA 与海外云供应商收入质量和风险折价。等待报告、公司回应及最终法规；不能用日内股价反弹证明风险解除，也不能预估确定罚款或禁售规模。",
+          "tags": [
+            "NVDA",
+            "出口管制",
+            "公开听证",
+            "公司治理",
+            "Wachtell",
+            "选后监督"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜听证结束后的证词要点",
+              "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+            },
+            {
+              "title": "Reuters｜保留记录要求与公司立场",
+              "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+            },
+            {
+              "title": "参议员 Reed｜12/3 索取内部调查报告的信函原文",
+              "url": "https://www.reed.senate.gov/news/releases/us-senators-want-to-see-nvidias-internal-investigation-of-ceos-misconduct"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-pm-security",
+          "category": "ai",
+          "title": "安全股上涨、加密杠杆出清：交易分化尚未等同订单兑现",
+          "status": "股价与平台统计为已报道快照；没有全面破解证据",
+          "importance": "高",
+          "body": [
+            "12/3 收盘 PANW、CRWD、ZS 均涨逾 13%。Reuters 引述 CoinGlass 的滚动 24 小时统计，约 18.6 亿美元头寸被清算，几乎都是多头；CoinGecko 统计加密总市值同期减少约 2,000 亿美元。滚动统计不等同 08:07 以后新增金额，市值减少也不是等额现金流出。",
+            "本期新增是交易与杠杆结果，早报八家公司联合声明不重播。政府原文关于近期 AI 进展尚不构成即时、广泛密码威胁的限定仍须保留；未取得新的、公开验证的比特币加密实用破解证据。"
+          ],
+          "whyImportant": "同一安全担忧同时推高防御软件预期并打击加密资产，反映风险重新定价，而非科技市场单向去风险。",
+          "investmentImpact": "分析／观察：迁移担忧→安全预算预期→软件估值；抵押品跌价→保证金／清算→风险资产波动。关注安全厂商实际合同、产品覆盖和成本，及 COIN／MSTR 的交易量、融资与杠杆；不能把股价大涨当成收入增长 13%，也不能把加密清算自动推广为美股融资链断裂。",
+          "tags": [
+            "PANW",
+            "CRWD",
+            "ZS",
+            "COIN",
+            "MSTR",
+            "加密安全",
+            "去杠杆",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜安全股收盘表现",
+              "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+            },
+            {
+              "title": "Reuters｜CoinGlass 清算与 CoinGecko 市值滚动统计",
+              "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+            },
+            {
+              "title": "ONCD／NSA／CISA｜威胁评估原文，背景限定",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-pm-cognition",
+          "category": "ai",
+          "title": "Cognition 融资逾 30 亿美元：AI 编程商业化与高估值同时扩张",
+          "status": "融资及经营指标为公司披露；run-rate 非全年审计收入",
+          "importance": "中",
+          "body": [
+            "Cognition 12/3 公告融资逾 30 亿美元、估值 780 亿美元，投资方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenir。公司称自 9 月上轮融资后，收入年化运行率由近 9 亿升至逾 14 亿美元，Devin 每日合并 PR 增 95%。",
+            "公司称约 20% Devin 会话涉及安全工作，安全扫描两个月增至五倍。这些是公司口径，不能当成独立审计收入、软件缺陷率下降或人工接管率改善；融资估值亦不同于公开市场成交估值。"
+          ],
+          "whyImportant": "新增资金与商业化指标说明 AI 编程仍获资本支持，竞争正扩展到软件维护和安全；增长和盈利质量仍须分开。",
+          "investmentImpact": "分析／观察：AI 编程采用→付费使用与续约→推理成本及毛利→企业软件竞争。关注 MSFT／GitHub、ANT、云平台及开发工具公司的价格与客户留存；比较真实收入、客户集中、推理成本与现金消耗，不能把 PR 数量直接等同生产率或把融资金额当营收。",
+          "tags": [
+            "Cognition",
+            "Devin",
+            "AI编程",
+            "MSFT",
+            "ANT",
+            "融资",
+            "run-rate",
+            "软件安全"
+          ],
+          "sources": [
+            {
+              "title": "Cognition｜12/3 融资及经营指标原始公告",
+              "url": "https://cognition.com/blog/cognition-at-78b"
+            },
+            {
+              "title": "Reuters｜12/3 融资报道与公司披露口径",
+              "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油结算跌约 2.5%–3%，不代表中东风险消失",
+          "status": "原油为结算更新；地缘旧声明不重复累计",
+          "importance": "中",
+          "body": [
+            "12/3 布伦特 2027 年 2 月合约结算 92.94 美元／桶，跌 2.39、约 2.5%；WTI 2027 年 1 月合约 84.36，跌 2.63、约 3%。这是早报盘中价格之后的新增结算，不能与盘中价混用。",
+            "早报已讲的油轮、胡塞袭击声明及美国天然气库存不重复作为新增。本窗口未核实新的全面停火、封航或确定减供规模；未取得日期、合约可靠的天然气新报价，相关旧结算不冒充今日价格。"
+          ],
+          "whyImportant": "油价回落与航运风险并存，短期供需和地缘尾部风险需要分别计价。",
+          "investmentImpact": "分析／观察：战争→油气货流／运保→能源价格→通胀→Fed／美债→高估值科技。油价下跌有助缓和边际通胀压力，但今晚十年美债仍约 5.08%，不能把链条当成机械同步。继续看设施运行、实际航运及 Henry Hub／TTF／JKM，而非只跟威胁标题。",
+          "tags": [
+            "美伊",
+            "中东",
+            "原油",
+            "天然气",
+            "霍尔木兹",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/3 布伦特与 WTI 最终结算",
+              "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "窗口内未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、human intervention rate／uptime、部件单位经济性或真实付费 deployment／design win 的可比实质改善。展会普通 demo、旧模型及无部署数据的芯片演示不补数；以下仅为官方跟踪入口。"
+          ],
+          "whyImportant": "机器人投资需要可重复任务能力、长期可靠性与完整成本，融资和演示热度不能替代部署证据。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、精细接触任务、每任务数据、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Figure｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-am",
       "date": "2026-12-03",
       "period": "am",
