@@ -4,6 +4,155 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-05-am",
+      "date": "2026-12-05",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-05T08:11:00-08:00",
+      "summary": "早报｜覆盖 12/4 19:00–12/5 08:11 PST，承接上期晚报。隔夜实质新增集中于中东：沙特称 Farasan 港码头遭导弹袭击，多哈论坛表态显示调停仍有僵局。尚无确定能源减供或新停火协议，周末不把周五结算冒充新报价。AI、半导体和机器人未核实窗口内足以改变投资判断的新增，不用旧闻或普通演示凑数。",
+      "cards": [
+        {
+          "id": "2026-12-05-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：沙特港口遇袭、调停仍有僵局，能源尾部风险未消失",
+          "status": "袭击损害为交战方声明；外交表态已报道；无确定减供或停火协议",
+          "importance": "高",
+          "body": [
+            "12/5 AP 报道，沙特军方称 Farasan 港码头遭弹道导弹击中，损害有限、无人受伤，并指责胡塞武装；胡塞方面亦声称攻击，但对破坏程度描述更大。不能将任何一方的战果声明直接写成独立确认，更不能据此推算石油减供。",
+            "同日多哈论坛上，伊朗外长警告局势可能失控；卡塔尔首相称调停面临挑战、时有僵局。新增是本日袭击及谈判状态表态，不是已确认全面升级、停火或恢复安全航运。",
+            "本窗口未核实油气新增可靠成交／结算；布伦特、WTI、Henry Hub 周五结算已在晚报覆盖，TTF／JKM 不补造周六报价。亦未核实新增 CPI／PPI／PCE、就业／工资、Fed 决议／点阵图、美国赤字／发债方案或正式关税变化；美债、美元、JGB／日元、信用利差、期限溢价与净资金流不填入旧值冒充隔夜变化。"
+          ],
+          "whyImportant": "红海港口安全与霍尔木兹风险可能叠加；周五油价下跌不能证明周末地缘风险已解除，但港口受损也不自动等于能源出口中断。",
+          "investmentImpact": "分析／观察：战争→实际货流／运保→油气→通胀→美债／Fed→高估值科技与半导体。下次开市看价格缺口、运费保险及设施运行，先核实实物流再判断估值传导。财政／发债→期限溢价→长端利率、日本收益率／对冲后回报→潜在资金回流→全球流动性仍待新证据；中期选举已结束，政策判断须追踪正式选后财政、贸易及监管文件，不能用外交讲话替代政策。",
+          "tags": [
+            "美伊",
+            "中东",
+            "Farasan",
+            "胡塞",
+            "原油",
+            "天然气",
+            "通胀",
+            "美债",
+            "Fed",
+            "JGB",
+            "期限溢价",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "AP｜12/5 港口遇袭与各方声明，须保留核实限定",
+              "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c"
+            },
+            {
+              "title": "AP｜12/5 多哈论坛与调停状态",
+              "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856"
+            },
+            {
+              "title": "Doha Forum｜官方议程，仅核对会议背景",
+              "url": "https://dohaforum.org/program?trk=public_post_main-feed-card-text"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-am-semi",
+          "category": "semi",
+          "title": "半导体：暂无窗口内合格新增，继续等公司文件与实际订单",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实上期之后新的正式 10-Q 完成公告、已确认财务重述、出口裁决或重大设备／存储订单变化。NVIDIA 迟报及内控缺陷、TSMC 投资额澄清、周五芯片收盘均已覆盖；周末转载不重新当成新增。以下为官方跟踪及既有文件入口，不是本期新公告。"
+          ],
+          "whyImportant": "文件风险、公司资本开支和实际需求需要分别验证；标题重复出现不代表风险又增加一次或订单已变化。",
+          "investmentImpact": "观察清单：NVDA 正式季度文件、整改和受控产品出货复核；TSM 设备安装／量产排程；MU、SNDK、SK Hynix 的价格、客户订单与资本开支。未有本期新证据支持调整收入／盈利预测，也不据周末二手评论推算罚款或取消订单。",
+          "tags": [
+            "NVDA",
+            "TSM",
+            "MU",
+            "SNDK",
+            "SK Hynix",
+            "10-Q",
+            "订单",
+            "CapEx"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA｜官方财务报告跟踪入口",
+              "url": "https://investor.nvidia.com/financial-info/financial-reports/"
+            },
+            {
+              "title": "SEC｜12/4 已覆盖的迟报通知，作为后续核对基准",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-am-ai",
+          "category": "ai",
+          "title": "AI / 科技：暂无窗口内可核实的重大商业化增量",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实足以改变 1–12 个月投资判断的新收入、融资、付费订单或正式监管决定。OpenAI 内部目标、AI 网络攻击及实验室安全评估的既有报道不重播；研究稿件、周报或页面显示“12/5”本身不足以证明事件在本窗口首发。"
+          ],
+          "whyImportant": "技术能力、独立验证和商业回报之间仍有距离；投资判断需要新增证据，而非重新包装的新闻日期。",
+          "investmentImpact": "观察清单：MSFT、GOOGL、AMZN、ANT 与 OpenAI 的付费增长、推理成本、续约及云采购兑现；监管须区分信息请求、拟调查、正式立案和最终裁决。当前未据未核实传闻上调收入或处罚假设。",
+          "tags": [
+            "AI商业化",
+            "MSFT",
+            "GOOGL",
+            "AMZN",
+            "ANT",
+            "OpenAI",
+            "收入质量",
+            "监管"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI｜官方新闻跟踪入口",
+              "url": "https://openai.com/news/"
+            },
+            {
+              "title": "Anthropic｜官方新闻跟踪入口",
+              "url": "https://www.anthropic.com/news"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实窗口内 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。首发时点不明的压缩模型报道、旧安全基准及普通 demo 不计本期突破。"
+          ],
+          "whyImportant": "仿真分数、板载推理速度与真实机器人的长期可靠性、付费部署需要分别验证。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据、触觉精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Figure｜官方跟踪入口，非突破证据",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非突破证据",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-pm",
       "date": "2026-12-04",
       "period": "pm",
