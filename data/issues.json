@@ -4,6 +4,227 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-04-pm",
+      "date": "2026-12-04",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-04T19:00:00-08:00",
+      "summary": "晚报｜覆盖 12/4 08:09–19:00 PST，承接今日早报。利率下降未抵消 AI 风险：SOX 收跌约 6.4%，NVIDIA 盘后正式确认迟报及内控重大缺陷。TSMC 澄清亚利桑那总投资仍为 2,650 亿美元，不能再加计 1,000 亿。新增 AI 网络攻击报道须保留未独立核实限定；原油与美国天然气更新至结算。机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-04-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美债上涨仍托不住 AI，芯片跌幅明显扩大",
+          "status": "美股为收盘；汇债为美国尾盘快照；Fed 为市场定价",
+          "importance": "高",
+          "body": [
+            "12/4 收盘：标普跌 1.47%、纳指跌 2.37%、道指跌 0.77%；SOX 跌约 6.4%。ORCL 跌约 9.5%，CRWV／NBIS／IREN 各跌逾 11%；ANT 反而涨约 4.1%。本期新增是收盘与分化结果，早报 OpenAI 内部目标报道和 ANT 纳入公告不重新算新闻。",
+            "Reuters 美国尾盘快照：两年美债 4.802%、十年 5.014%，分别降约 5.98bp、6.23bp；美元指数 104.92，跌约 0.16%。FedWatch 对 1 月再加息定价约 63%，低于周四约 70%；下周加息仍被充分计入，其中加 50bp 概率约 6%。均为当时市场预期，并非 Fed 决定。",
+            "早报非农、工资和密歇根调查不重播；本窗口未核实新增 CPI／PPI／PCE、Fed 决议／点阵图、美国赤字／发债计划、正式新关税或可靠信用利差／期限溢价数值。日本已进入周末，JGB 与日元没有本窗口合格新增政策或干预确认；早报周度基金流量不当成今天卖盘。"
+          ],
+          "whyImportant": "折现率下降与股价下跌同时发生，说明盈利兑现、治理和风险溢价比单一利率方向更能解释 AI 链条表现。",
+          "investmentImpact": "分析／观察：工资／通胀→Fed→美债→估值，与收入／治理风险→现金流预期／风险溢价共同作用。财政／发债→期限溢价→长端利率、日本收益率／对冲后回报→潜在资金回流→全球流动性仍是待验证链条。中期选举已结束，继续跟踪正式选后财政、贸易及监管文件。下一关键窗口为 12/8–9 Fed 会议；不把债券上涨等同全面 risk-on。",
+          "tags": [
+            "SOX",
+            "ORCL",
+            "CRWV",
+            "NBIS",
+            "IREN",
+            "ANT",
+            "Fed",
+            "美债",
+            "美元",
+            "期限溢价",
+            "JGB",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股及 AI 链条收盘、板块分化",
+              "url": "https://www.streetinsider.com/Market%2BCheck/Wall%2BSt%2Bslides%2Bas%2BNvidia%2C%2BOpenAI%2Bfuel%2Bfresh%2BAI%2Bjitters/27436790.html"
+            },
+            {
+              "title": "Reuters｜美国尾盘汇债与 Fed 定价",
+              "url": "https://ca.marketscreener.com/news/stocks-slip-on-nvidia-filing-delay-ce7851d2dc89f727"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-pm-nvda",
+          "category": "semi",
+          "title": "NVIDIA 正式确认迟报与内控重大缺陷：早报传闻升级为 SEC 文件",
+          "status": "公司已提交 NT 10-Q；尚非既往财务重述或违法裁决",
+          "importance": "高",
+          "body": [
+            "SEC 于 12/4 16:45:13 ET（13:45:13 PST）接收 NVIDIA 迟报通知。公司确认无法按原期限提交截至 10/25 季度的 10-Q，拟在延期期间内提交；这是公司计划，不是文件已完成。",
+            "公司披露财报内控存在重大缺陷，包括管理层关系未按政策报告、相关信息与举报未有效传递。既往管理层的相关内控／披露控制有效性结论及 PwC 对内控有效性的报告不应再依赖；公司同时明确，这些缺陷尚未造成既往合并财务报表错报。",
+            "公司另在重评台湾部分受控产品出货的出口合规及相关会计／披露影响。Reuters 晚间报道股价常规时段跌约 8%，盘后再跌约 3.5%；盘后为报道快照，不能与收盘跌幅直接相加，也不代表最终调查结果。"
+          ],
+          "whyImportant": "风险从“可能晚交、原因未知”变为公司确认的控制缺陷和出货复核，影响收入可信度、合规成本与资本市场信任。",
+          "investmentImpact": "分析／观察：内控／出货复核→会计及合规不确定性→风险溢价、融资与估值。优先等正式 10-Q、审阅范围、整改及是否出现新的财务调整；不能把内控报告失去可依赖性写成历史营收已被推翻。重点覆盖 NVDA，以及存在渠道／客户关联的 SMCI；尚不能据此量化罚款或订单取消。",
+          "tags": [
+            "NVDA",
+            "SEC",
+            "10-Q",
+            "内控重大缺陷",
+            "PwC",
+            "出口合规",
+            "SMCI",
+            "估值"
+          ],
+          "sources": [
+            {
+              "title": "SEC｜12/4 NT 10-Q 原文",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+            },
+            {
+              "title": "SEC｜提交日期及接收时间",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+            },
+            {
+              "title": "Reuters｜公司确认及盘后市场反应",
+              "url": "https://finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-pm-tsmc",
+          "category": "semi",
+          "title": "TSMC 澄清投资总额：2,650 亿美元，不能重复加到 3,650 亿",
+          "status": "第五阶段动工已发生；公司与白宫投资口径存在分歧",
+          "importance": "高",
+          "body": [
+            "12/4 亚利桑那园区第五阶段举行动工仪式。魏哲家谈到 1,000 亿美元投资后，特朗普称总额达到 3,650 亿；TSMC 随后向 Reuters 明确，该 1,000 亿已包含在此前公布的 2,650 亿美元总额中，7 月财报电话会已经提过，并非新增。",
+            "Reuters 更新称，白宫官员仍重申 3,650 亿口径。评估公司 CapEx 应采用 TSMC 明确的 2,650 亿口径，保留分歧；动工也不等于设备交付、量产或良率达标。"
+          ],
+          "whyImportant": "重复计算投资额会夸大先进制程扩产、设备需求和本土制造政策的边际变化。",
+          "investmentImpact": "分析／观察：已批准项目→施工／设备安装→客户认证／良率→实际收入。关注 TSM、ASML、AMAT、LRCX、KLAC 的真实排程与订单；本次不能凭标题上调 1,000 亿美元新增需求。选后制造与贸易政策仍可能改变区位、成本和回报，需区分政治表述与公司预算。",
+          "tags": [
+            "TSM",
+            "美国建厂",
+            "CapEx",
+            "ASML",
+            "AMAT",
+            "LRCX",
+            "KLAC",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜TSMC 澄清及白宫不同口径",
+              "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-pm-cyber",
+          "category": "ai",
+          "title": "AI 网络攻击新增报道涉及美国机构，归因与能力仍待公开验证",
+          "status": "NYT／FT 引述消息人士；Reuters 未独立核实相关报道",
+          "importance": "高",
+          "body": [
+            "12/4 后半段 Reuters 转述 NYT：美国官员怀疑与中国有关的黑客使用 Artex 等 AI 工具，入侵多个政府机构系统，包括 CIA／FBI 使用的敏感网络。报道称工具可自动化攻击、快速针对多家组织；这不是相关机构公开发布的最终归因结论。",
+            "另一 FT 报道质疑前沿实验室防护；Reuters 晚间更新补充 Anthropic 回应：相关评估出自 RAND，而 RAND 未获其系统访问权限。不能将评估直接当成完成内部系统实测。相关中国网络间谍指控一直遭北京否认；未取得公开、可复现的全面密码破解证据。"
+          ],
+          "whyImportant": "若被证实，AI 攻击能力将提高政府与企业安全支出、模型保护和部署审查的重要性，但匿名归因及外部评估的证据边界必须保留。",
+          "investmentImpact": "分析／观察：自动化攻击／数据外泄风险→身份、端点、云与模型安全预算→PANW、CRWD、NET、ZS 等需求，同时增加 AI 平台合规和防御成本。跟踪机构通报、漏洞／攻击指标、实际付费合同及实验室整改；不能把安全股上涨当成合同兑现，也不能把疑似 AI 辅助入侵等同破解所有加密。",
+          "tags": [
+            "AI安全",
+            "Artex",
+            "ANT",
+            "OpenAI",
+            "PANW",
+            "CRWD",
+            "NET",
+            "ZS",
+            "网络攻击",
+            "消息人士报道"
+          ],
+          "sources": [
+            {
+              "title": "Reuters 转述 NYT／FT｜未独立核实限定",
+              "url": "https://www.devdiscourse.com/article/international/4016862-china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports"
+            },
+            {
+              "title": "Reuters 晚间更新｜Anthropic 对评估访问权限的回应",
+              "url": "https://ca.finance.yahoo.com/news/china-linked-hackers-used-ai-010622715.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：油气结算下跌，供需与地缘风险继续分开定价",
+          "status": "原油与美国天然气为结算；未确认新的全面停火或安全通航",
+          "importance": "中",
+          "body": [
+            "12/4 布伦特结算 91.63 美元／桶，跌 1.31、约 1.4%；WTI 83.15，跌 1.21、约 1.43%。相较早报更低的盘中报价有所回升，但全日仍下跌；不要把盘中与结算混用。",
+            "NYMEX 2027 年 1 月天然气结算 3.584 美元／MMBtu，跌约 2.1%，本周仍涨约 2.7%。报道指温和天气及高产量压制价格、LNG 出口形成支撑；这是补上早报未能核实的完整合约结算，TTF／JKM 不补造报价。",
+            "早报伊朗对话与巴基斯坦调停表态不重播。本窗口未核实新的全面停火、解除封锁、确定减供或安全通航协议；美国库存旧报告亦不重复当成今天新数据。"
+          ],
+          "whyImportant": "能源走低有助缓和通胀边际压力，但也可能反映需求担忧，不能自动推出科技盈利改善或中东风险消失。",
+          "investmentImpact": "分析／观察：战争→货流／运保→油气→通胀→Fed／美债→高估值科技；就业转弱→需求预期→能源价格，则可能同时压低增长预期。继续看实际航运、设施运行、气温与 LNG 货流，区分现货、不同地区基准及期货合约。",
+          "tags": [
+            "中东",
+            "美伊",
+            "原油",
+            "天然气",
+            "Henry Hub",
+            "LNG",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/4 原油最终结算",
+              "url": "https://ca.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4994718"
+            },
+            {
+              "title": "WSJ｜1 月天然气结算及周度表现",
+              "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a"
+            },
+            {
+              "title": "Pipeline & Gas Journal 引述 Reuters｜天然气合约与日期核对",
+              "url": "https://www.pgjonline.com/news/2026/december/2-us-natural-gas-futures-slide-on-near-record-output-mild-weather-and-ample-storage"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控、robot-data efficiency、人工接管率／uptime、部件单位经济性或真实付费 deployment／design win 的可比实质改善。Figure 与 Physical Intelligence 官方页无窗口内新指标；旧部署转载、普通 demo 和模型宣传不凑数。"
+          ],
+          "whyImportant": "投资信号应来自可重复能力、真实可靠性和完整成本，而不是展示热度。",
+          "investmentImpact": "观察清单：未见任务成功率、跨本体损耗、精细操作、每任务数据、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购的新证据。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无证据支持本期上调机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Figure｜官方跟踪入口，非突破证据",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非突破证据",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-am",
       "date": "2026-12-04",
       "period": "am",
