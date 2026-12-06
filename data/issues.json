@@ -4,6 +4,160 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-06-am",
+      "date": "2026-12-06",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-06T07:58:00-08:00",
+      "summary": "早报｜覆盖 12/5 19:12–12/6 07:58 PST。隔夜新增集中于海湾航运风险：UKMTO 通报 Khor Fakkan 外海油轮遇袭；六国协调降温的官方披露未形成停火或安全航运保证。半导体新增报道聚焦 NVIDIA 供应链客户集中度，属于风险分析而非订单变化。AI 加密联合声明已在晚报覆盖，机器人暂无合格实质新增；不补造周末油气、美债或股票行情。",
+      "cards": [
+        {
+          "id": "2026-12-06-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：阿曼湾再有油轮遇袭通报，外交协调尚未转化为停火",
+          "status": "UKMTO 转述船方报告；六国会晤获官方披露；暂无已确认能源减供数字",
+          "importance": "高",
+          "body": [
+            "UKMTO 12/6 第 234 号通报称，船公司安全官报告，一艘锚泊油轮在阿联酋 Khor Fakkan 以东 13 海里遭不明弹体击中；船员均安全、未报告环境影响。这里报告的是遇袭，不是已证实沉没、袭击方身份或新增石油减供；不与此前 Fujairah 或伊朗所称多船事件合并计数。",
+            "卡塔尔通讯社 12/6 官方消息称，卡塔尔、伊朗及沙特、埃及、土耳其、巴基斯坦六方讨论协调降温。新增是本日官方披露的会晤内容，会议发生于 12/5；没有公布停火协议或航运恢复保证。",
+            "本窗口未核实可靠油气新成交／结算，亦未核实新增 CPI／PPI／PCE、就业／工资、Fed 决议／点阵图、美国赤字／发债方案或正式关税／监管变化。美债收益率／期限溢价、JGB／日元、美元、信用利差和净资金流不以旧值冒充隔夜变化；12/8–9 FOMC 属既定日程，加息／降息仍须区分预期与决议。"
+          ],
+          "whyImportant": "霍尔木兹外侧锚地亦面临安全事件，风险观察应覆盖海峡内外及运保条件；外交协调是事实，能源供应改善仍需实物流证据。周末暂无证据证明这已主导科技股交易。",
+          "investmentImpact": "分析／观察：战争→船舶安全、运费保险与实际货流→原油／天然气→通胀→美债与 Fed→高估值科技／半导体。另追踪财政／发债→期限溢价→长端利率，以及日本收益率／对冲后回报→潜在资金回流→全球风险资产流动性；以上是条件传导，并非本窗口已确认的价格或资金流变化。下次开市看油气价格缺口、美元、信用利差及设施运行；美国中期选举已结束，政策只按正式选后财政、贸易、关税及监管文件更新判断。",
+          "tags": [
+            "中东",
+            "UKMTO",
+            "Khor Fakkan",
+            "原油",
+            "天然气",
+            "通胀",
+            "美债",
+            "期限溢价",
+            "Fed",
+            "JGB",
+            "日元",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "UKMTO｜12/6 第 234 号遇袭通报，船方报告与人员状态",
+              "url": "https://www.ukmto.org/?gsid=56780bde-4f0d-4af6-a7c5-fe33b26f431b"
+            },
+            {
+              "title": "Arab News｜12/6 Khor Fakkan 油轮遇袭报道，交叉核对",
+              "url": "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
+            },
+            {
+              "title": "QNA｜12/6 官方披露六方部长级会晤内容",
+              "url": "https://qna.org.qa/en/news/news-details?date=6%2F12%2F2026&id=prime-minister-and-minister-of-foreign-affairs-takes-part-in-ministerial-meeting-on-margins-of-doha-forum"
+            },
+            {
+              "title": "Federal Reserve｜官方 FOMC 日程，仅核对既定安排",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-06-am-semi",
+          "category": "semi",
+          "title": "半导体：供应商对 NVIDIA 的集中度成为新报道焦点，尚非新订单变化",
+          "status": "12/6 新报道与分析；客户占比含第三方估计；暂无新订单裁决",
+          "importance": "中",
+          "body": [
+            "《金融时报》12/6 05:00 UTC（12/5 21:00 PST）新报道聚焦 TSMC、SK Hynix 对 NVIDIA 的客户集中风险。其中 NVIDIA 占 TSMC 2025 年收入约 19% 为 Bloomberg 估计，不能当作公司新披露；本篇未证明客户取消订单或当期需求转弱。"
+          ],
+          "whyImportant": "分析：NVDA 的合规或治理风险若影响出货，可能沿先进制程、先进封装和 HBM 采购传导；供应商承受的风险取决于客户结构、产能可替代性及合同约束。",
+          "investmentImpact": "分析／观察：区分 NVDA 市占率下降与全行业 AI 支出下降。前者可能将需求转向云厂商 ASIC，TSM、HBM 供应商及 AVGO／MRVL 的结果并不相同；后者才可能同时压低 GPU 与 ASIC 资本开支。看正式客户订单、HBM 分配、CoWoS 利用率和应收回款；不据报道主题调整盈利预测。NVDA 迟报、台湾出货复核及既有证词转载不重复算新增。",
+          "tags": [
+            "NVDA",
+            "TSM",
+            "SK Hynix",
+            "HBM",
+            "CoWoS",
+            "AVGO",
+            "MRVL",
+            "客户集中度",
+            "ASIC"
+          ],
+          "sources": [
+            {
+              "title": "Financial Times｜12/6 新报道；占比为估计，非新订单公告",
+              "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63"
+            },
+            {
+              "title": "NVIDIA｜官方财务报告跟踪入口，非本期新公告",
+              "url": "https://investor.nvidia.com/financial-info/financial-reports/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-06-am-ai",
+          "category": "ai",
+          "title": "AI / 科技：暂无窗口内合格商业化新增，加密声明不重播",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实上期之后足以改变 1–12 个月投资判断的新收入、重大付费订单、融资或正式监管决定。OpenAI、Anthropic 的 12/5 加密联合声明及 2027 年上半年迁移计划已在晚报完整覆盖，周日报导与周报转载不再计为突破。"
+          ],
+          "whyImportant": "研究能力、迁移计划与客户付费仍须分别验证；报道日期变新，不代表企业收入或模型能力又发生变化。",
+          "investmentImpact": "观察清单：MSFT、GOOGL、AMZN、Anthropic、OpenAI 的付费增长、推理成本、续约和云采购兑现；NET、PANW、CRWD、ZS 的加密迁移合同与新增收入。没有本期新证据支持上调订单或估值；不将市场对加密安全的担忧写成已证明的攻击。",
+          "tags": [
+            "AI商业化",
+            "OpenAI",
+            "Anthropic",
+            "MSFT",
+            "GOOGL",
+            "AMZN",
+            "网络安全",
+            "收入质量"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI｜官方新闻跟踪入口，非本期新公告",
+              "url": "https://openai.com/news/"
+            },
+            {
+              "title": "Anthropic｜官方新闻跟踪入口，非本期新公告",
+              "url": "https://www.anthropic.com/news"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-06-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实窗口内 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。招聘动向、产业园规划与普通 demo 不替代真实部署指标。"
+          ],
+          "whyImportant": "招聘与测试场景可能增加研究投入，但尚不能证明可靠性提高、每任务成本下降或商业订单兑现。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体性能损耗、每任务数据、精细操作表现、每百次人工接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本与付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Figure｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-pm",
       "date": "2026-12-05",
       "period": "pm",
