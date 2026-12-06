@@ -4,6 +4,145 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-05-pm",
+      "date": "2026-12-05",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-05T19:12:00-08:00",
+      "summary": "晚报｜覆盖 12/5 08:11–19:12 PST，承接本日早报。实质新增集中于 AI 安全与后量子加密：OpenAI、Anthropic 联合宣布将自身系统迁移提前至 2027 年上半年。该计划尚未完成，声明明确不影响 NIST 后量子标准、不构成公众即时威胁。宏观、半导体及机器人暂无窗口内合格实质新增，不重播早报袭击事件或周五行情。",
+      "cards": [
+        {
+          "id": "2026-12-05-pm-ai",
+          "category": "ai",
+          "title": "AI / 科技：OpenAI、Anthropic 将自身加密迁移提前至 2027 年上半年",
+          "status": "12/5 联合声明已发布；迁移为未来计划；漏洞方法未公开",
+          "importance": "高",
+          "body": [
+            "发生了什么：两家公司 12/5 称，在测试未发布模型时分别发现部分互联网加密的数学弱点，已报告美国政府；将自身系统迁移至后量子加密的时间从数年后提前至 2027 年上半年，关键系统更早。路透报道首发为当日 13:44 EST（10:44 PST），在早报截止之后。",
+            "限定：这是公司披露，并非公开可复现的全面破解证明。声明明确，发现不影响 NIST 后量子标准，不构成公众即时威胁，也与 Anthropic 近期格密码论文无关；两家公司已限制发现的访问权限、加强高能力模型安全，并继续增加防止模型协助开发加密攻击的措施。",
+            "相较上期新增：本期是两家实验室自己的具体迁移期限及防滥用措施；此前政府预警、行业迁移倡议不再重述。"
+          ],
+          "whyImportant": "加密迁移由长期风险准备进一步变成实验室自身的近期工程计划；但迁移期限不等于已完成改造，也不等于已经形成外部客户订单。",
+          "investmentImpact": "分析：模型能力／安全风险→企业加密资产盘点与迁移→安全、云及身份系统的潜在预算重分配。关注 NET、PANW、CRWD、ZS、MSFT、GOOGL 的可验证合同与新增收入；这些公司并非声明中确认的受益订单方。短期也可能增加 AI 实验室合规与安全成本，不能直接推导 NVDA 算力订单或科技估值上调。观察清单：产品交付、迁移覆盖率、独立技术验证和真实采购金额。",
+          "tags": [
+            "OpenAI",
+            "Anthropic",
+            "后量子加密",
+            "网络安全",
+            "NET",
+            "PANW",
+            "CRWD",
+            "ZS",
+            "MSFT",
+            "GOOGL"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic／OpenAI｜12/5 联合声明：迁移期限、风险限定与防滥用措施",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "title": "Reuters｜12/5 报道；首发时间 13:44 EST",
+              "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：暂无合格新增，保留能源与利率风险观察",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实早报之后足以改变投资判断的新美伊／中东军事或外交进展；早报已覆盖港口袭击与多哈调停表态，不因报道更新时间重播。未取得可靠油气新增成交／结算，不把周五原油与天然气价格写成周六行情。",
+            "未核实新增 CPI／PPI／PCE、就业／工资、Fed 决议／点阵图、美国财政赤字／发债方案或正式贸易、关税、监管变化；亦无可核实的美债收益率／期限溢价、JGB／日元、美元、信用利差与净资金流新增值。12/8–9 FOMC 及经济预测是既定日程，不是本期新政策；降息／加息讨论属于预期，不能写成决议。"
+          ],
+          "whyImportant": "周末信息空窗不能证明风险消失，也不能据此宣称宏观因素已主导当日科技交易。美国中期选举已结束，继续看正式选后政策及执行文件。",
+          "investmentImpact": "分析／观察清单：战争→实际能源货流／运保→油气→通胀→美债与 Fed→高估值科技／半导体；财政／发债→期限溢价→长端利率；日本收益率及对冲后回报→潜在资金回流→全球风险资产流动性。这些是条件传导，尚非本窗口已发生的资金流或价格变化；下一次开市结合美元、信用利差及资金流验证风险偏好。",
+          "tags": [
+            "中东",
+            "原油",
+            "天然气",
+            "通胀",
+            "Fed",
+            "美债",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "日元",
+            "美元",
+            "信用利差"
+          ],
+          "sources": [
+            {
+              "title": "Federal Reserve｜官方会议日程；仅核对 12/8–9 及经济预测安排",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-pm-semi",
+          "category": "semi",
+          "title": "半导体：暂无合格新增，等待文件、订单与出货证据",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实早报之后新的正式季度文件、出口裁决、重大设备／存储订单或公司资本开支变化。已覆盖事项及周五收盘不重复计为新闻；以下为官方跟踪入口。"
+          ],
+          "whyImportant": "缺少公司文件与订单增量，不能把周末评论转化为收入、处罚或订单取消假设。",
+          "investmentImpact": "观察清单：NVDA 正式季度文件与后续披露；TSM 设备安装和量产排程；MU、SNDK、SK Hynix 的价格、客户订单及资本开支。暂无本期证据支持调整盈利预测；AI 加密迁移计划也不足以证明 GPU 需求新增。",
+          "tags": [
+            "NVDA",
+            "TSM",
+            "MU",
+            "SNDK",
+            "SK Hynix",
+            "订单",
+            "CapEx"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA｜官方财务报告跟踪入口，非本期新公告",
+              "url": "https://investor.nvidia.com/financial-info/financial-reports/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实窗口内零样本泛化、跨本体迁移、触觉／力控精细操作、数据效率、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善；普通 demo 与旧研究转载不计突破。"
+          ],
+          "whyImportant": "展示能力需要进一步转化为留出任务表现、连续运行可靠性及可重复的客户回报，才足以影响产业盈利判断。",
+          "investmentImpact": "观察清单：zero-shot 成功率、cross-embodiment 性能损耗、每任务数据、精细操作成功率、每百次人工接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Figure｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-am",
       "date": "2026-12-05",
       "period": "am",
