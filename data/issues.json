@@ -4,6 +4,187 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-07-am",
+      "date": "2026-12-07",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-07T07:58:00-08:00",
+      "summary": "早报｜覆盖 12/6 19:05–12/7 07:58 PST。Tesla 与 SpaceX 终止潜在合并谈判，Meta 正式将 Muse 推向欧盟；今早 NVIDIA 与半导体指数继续承压，须把新行情与旧调查事实分开。原油较昨晚已核实的早盘快照转强，Fed 决议仍未发生。机器人暂无窗口内合格实质新增；今日转载的旧合同与长期租约不重新当成订单。",
+      "cards": [
+        {
+          "id": "2026-12-07-am-tsla",
+          "category": "ai",
+          "title": "科技：Tesla 与 SpaceX 终止潜在合并谈判，合并估值预期落空",
+          "status": "12/7 公司 8-K 已披露；谈判终止，不代表机器人项目取消",
+          "importance": "高",
+          "body": [
+            "Tesla 12/7 文件称，两家公司特别委员会未能就潜在业务合并条款达成一致，包括估值问题；因此终止讨论，Tesla 特别委员会解散、相关顾问聘用结束。新增是正式终止谈判，不是仅有媒体传闻，也不是某项已完成合并被撤销。"
+          ],
+          "whyImportant": "分析：原先可能计入股价的跨公司整合预期需要重新评估，Tesla 的估值应回到自身业务现金流、资本开支及独立执行能力。",
+          "investmentImpact": "分析／观察：合并预期消退→协同与资本配置假设重估→TSLA 风险溢价。潜在换股、稀释与整合成本的不确定性也减少，不能只按单向利空计算。看公司后续独立融资、算力采购与项目预算；本公告没有证明 Optimus 的可靠性、成本或付费部署改变，不据此修改机器人盈利预测。",
+          "tags": [
+            "TSLA",
+            "SpaceX",
+            "合并终止",
+            "估值",
+            "资本配置",
+            "Optimus"
+          ],
+          "sources": [
+            {
+              "title": "Tesla／SEC｜12/7 8-K：估值等条款未达成一致、终止讨论",
+              "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+            },
+            {
+              "title": "Tesla｜同份公司文件 PDF",
+              "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026077532/tsla-20261207-gen.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-am-meta",
+          "category": "ai",
+          "title": "AI：Meta 的 Muse 进入欧盟，Agent 商业化竞争扩展",
+          "status": "12/7 官方发布；功能为公司描述，收入转化尚待验证",
+          "importance": "高",
+          "body": [
+            "Meta 12/7 宣布，个人 AI Agent Muse 面向欧盟成年人开放，支持应用、网页与 WhatsApp；免费使用，并提供更多用量的可选订阅。公司称其可跨连接的应用和网站执行任务，发送邮件、购买等重要操作须用户批准；这不是无需监督的全自动代理。",
+            "本期新增是地域可用性及当地服务连接，不是首次发布 Muse；官方公告没有给出本次欧盟上线的付费人数、收入或独立验证的任务成功率。"
+          ],
+          "whyImportant": "分析：Agent 竞争从模型能力进一步转向本地服务覆盖、分发渠道和任务完成；免费入口能否转化为留存与付费，将决定新增推理成本是否有回报。",
+          "investmentImpact": "观察清单：META 的欧盟活跃／付费转化、每任务成本、成功率、权限与隐私执行，以及对 MSFT／OpenAI、GOOGL 等 Agent 产品的竞争影响。合作连接不等于已产生交易佣金或新增订单，暂无依据据此上调收入预测。",
+          "tags": [
+            "META",
+            "Muse",
+            "Agent",
+            "欧盟",
+            "订阅",
+            "WhatsApp",
+            "商业化",
+            "MSFT",
+            "GOOGL"
+          ],
+          "sources": [
+            {
+              "title": "Meta｜12/7 Muse 欧盟上线官方公告",
+              "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+            },
+            {
+              "title": "Meta 德国｜12/7 当地可用性、订阅与服务连接说明",
+              "url": "https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-am-semi",
+          "category": "semi",
+          "title": "半导体：今早 NVIDIA 与芯片指数继续下跌，新增是风险重定价",
+          "status": "12/7 盘中快照；既有调查与迟报没有重新计为事件",
+          "importance": "高",
+          "body": [
+            "路透 12/7 09:57 EST（06:57 PST）的盘中报道显示，NVIDIA 跌约 6.9%，费城半导体指数跌约 5%。这是本窗口新行情，不是收盘；迟报、内控问题与此前国会证词仍是既有背景，不代表今早又出现同等规模的新处罚或订单取消。"
+          ],
+          "whyImportant": "分析：监管与治理的不确定性正在体现为新的股价折价，但价格下跌本身不能证明收入或最终罚款已经变化。",
+          "investmentImpact": "观察清单：NVDA 正式季度文件、审计与内控进度、BIS 许可／客户尽调、订单交付和回款；TSM、HBM、服务器 ODM 的真实需求传导。区分 NVDA 特有风险、GPU 向 ASIC 的份额迁移与全行业资本开支下降；只有实际订单证据才支持修改盈利预测。",
+          "tags": [
+            "NVDA",
+            "SOX",
+            "TSM",
+            "HBM",
+            "ASIC",
+            "内控",
+            "出口管制",
+            "风险溢价"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/7 09:57 EST 美股盘中快照，非收盘",
+              "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油转强，Fed 决议前避免混淆报价与政策预期",
+          "status": "油价为盘中数据；FOMC 尚未决议；期限溢价与资金流未取得可比新值",
+          "importance": "高",
+          "body": [
+            "路透更新显示，12/7 14:13 UTC（06:13 PST）布伦特期货为 92.18 美元／桶，上涨 0.55 美元、0.60%；同篇列 WTI 为 83.31 美元／桶，上涨 0.16 美元、0.19%。这是今早盘中快照，较晚报所列重开早盘快照转强，并非结算或截稿即时价。天然气未取得可靠可比新报价。",
+            "美伊封锁与周末航运袭击继续影响供应风险判断；Fogas 行动已在晚报覆盖，本期不重播，也未据此编造减供数量。Fed 12/8–9 会议及经济预测尚未发生；市场对升降息的判断不等于决议，亦不将周五就业数据重复当成今早发布。",
+            "未核实本窗口新增 CPI／PPI／PCE、就业／工资、美国赤字／发债方案或正式关税调整；美债收益率／期限溢价、JGB／日元、美元、信用利差与净资金流未取得统一时点可比新值。Nasdaq 官方确认 23/5 交易已自 12/6 实施，本期是首个交易日的观察，非今早才宣布；更长交易时间不自动等于更深流动性。"
+          ],
+          "whyImportant": "分析：能源价格回升与 AI 公司风险同时存在，但当前证据不足以把芯片下跌全归因于宏观。观察重点是油价能否进一步影响通胀预期、利率和信用，而非只看军事标题。",
+          "investmentImpact": "条件链条：战争→实物流／运保→油气→通胀→美债与 Fed→高估值科技／半导体；财政／发债→期限溢价→长端利率；日本收益率与对冲后回报→潜在资金回流→全球风险资产流动性。以上尚非本窗口已确认的完整传导。看 FOMC／点阵图、债券拍卖承接、美元与信用利差；中期选举已结束，政策继续按正式选后财政、贸易、关税与监管文件更新。",
+          "tags": [
+            "原油",
+            "天然气",
+            "中东",
+            "Fed",
+            "通胀",
+            "美债",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "日元",
+            "信用利差",
+            "23/5"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/7 14:13 UTC 油价更新；盘中而非结算",
+              "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
+            },
+            {
+              "title": "Federal Reserve｜官方会议与经济预测日程",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+            },
+            {
+              "title": "Nasdaq｜23/5 官方信息页；用于核对实施状态",
+              "url": "https://www.nasdaq.com/23-5-trading"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实窗口内 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。Asylon／Agility 的美国空军合同原公告为 12/3，今日转载不计新订单；普通 demo 与愿景不计突破。"
+          ],
+          "whyImportant": "实际合同日期、持续运行表现和单位经济性比报道日期更有意义；公司资本结构事件也不能替代机器人技术与部署证据。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据、触觉精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Agility／Asylon｜12/3 原始合同公告，用于核对转载日期",
+              "url": "https://www.globenewswire.com/news-release/2026/12/03/3415273/0/en/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agility-s-humanoid-to-aircraft-inspections.html"
+            },
+            {
+              "title": "Figure｜官方跟踪入口，非本期新突破",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非本期新突破",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-pm",
       "date": "2026-12-06",
       "period": "pm",
