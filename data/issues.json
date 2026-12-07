@@ -4,6 +4,168 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-06-pm",
+      "date": "2026-12-06",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-06T19:05:00-08:00",
+      "summary": "晚报｜覆盖 12/6 07:58–19:05 PST。主要新增是美军称在阿曼湾击瘫试图突破对伊封锁的商船；周日晚油市已重开，但可核实早盘报价仅小幅波动，不能将军事事件直接等同油价持续上涨。芯片监管补充本窗口后续报道，明确所引访谈发生于周日早间；没有正式免责、撤职或出口管制权限转移。AI 商业化与机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-06-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美军称击瘫商船 Fogas，封锁执行风险仍在",
+          "status": "美军声明已发布；行动理由为美方说法；油价为注明时点的盘中快照",
+          "importance": "高",
+          "body": [
+            "本期新增：CENTCOM 12/6 称，美军飞机在警告船员后，以精确弹药使安哥拉旗商船 M/T Fogas 失去航行能力；理由是其从伊朗港口离开后多次规避美军、试图突破封锁。美方称未报告船员受伤。该事件在当日美东下午获报道，晚于早报截止；这是美方声明，不据此推算全球能源减供，也不与早报 Khor Fakkan 油轮事件合并计数。",
+            "市场已发生：路透亚洲周一早盘报道显示，12/7 00:24 UTC（12/6 16:24 PST），布伦特期货为 91.60 美元／桶、下跌 0.03 美元；报道同时列 WTI 为 83.10 美元／桶、下跌 0.05 美元。均为重开后的早盘快照，并非结算或截稿即时价；天然气没有取得可比新报价，不填旧值。",
+            "本窗口未核实新增 CPI／PPI／PCE、就业／工资、Fed 决议／点阵图、美国财政赤字／发债方案或正式关税变化；亦未取得可核实的美债收益率／期限溢价、JGB／日元、美元、信用利差及净资金流新增值。12/8–9 FOMC 与经济预测属既定日程，升降息讨论仍是预期，不能写成决议。"
+          ],
+          "whyImportant": "封锁仍包含实际武力执行，商业航运风险未因外交接触消失；但已核实的早盘油价没有同步大涨，说明军事新闻与市场定价需要分别观察。",
+          "investmentImpact": "分析／观察：战争→封锁、运保与实际能源货流→原油／天然气→通胀→美债与 Fed→高估值科技／半导体。财政／发债→期限溢价→长端利率、日本收益率／对冲后回报→潜在资金回流→全球流动性仍是条件链条，未获本窗口新资金流证明。看后续油气、长端利率、美元及信用利差能否共同验证风险偏好变化；美国中期选举已结束，继续按正式选后财政、贸易、关税与监管文件判断。",
+          "tags": [
+            "美伊",
+            "中东",
+            "CENTCOM",
+            "Fogas",
+            "原油",
+            "天然气",
+            "美债",
+            "Fed",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "日元"
+          ],
+          "sources": [
+            {
+              "title": "CENTCOM｜12/6 原始声明入口：商船 Fogas 与封锁执行",
+              "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669680/us-disables-commercial-tanker-attempting-to-violate-blockade-against-iran/"
+            },
+            {
+              "title": "Times of Israel｜12/6 22:06 以色列时间报道，载 CENTCOM 原帖",
+              "url": "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-struck-tanker-in-gulf-of-oman-that-tried-to-break-blockade-on-iran/"
+            },
+            {
+              "title": "Reuters｜亚洲周一早盘油价，00:24 UTC 快照",
+              "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
+            },
+            {
+              "title": "Federal Reserve｜官方会议日程，非本期新政策",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-06-pm-semi",
+          "category": "semi",
+          "title": "半导体：司法部长与国会立场分歧，尚无正式免责或管制权限调整",
+          "status": "本窗口后续报道；访谈为周日早间；政治提议尚未生效",
+          "importance": "中",
+          "body": [
+            "时间限定：本期补充早报未涵盖、于本窗口获后续报道的周日早间访谈，不将早间发言冒充午后新决定。司法部长 Todd Blanche 表示，按目前证据没有认定 NVIDIA／黄仁勋犯罪的依据，并称公司在配合调查；若出现新证据会重新评估。白宫 12/6 发布的访谈汇总同时重申，针对其他公司与个人的芯片出口调查继续。",
+            "CNN 当日下午报道汇总称，参议员 John Kennedy 提出，如解释不足，国会可考虑将商务部长的出口管制权限交给其他部门；Thom Tillis 要求 Lutnick 离任。以上是政治诉求，并非已通过法案、已撤职、正式免责或法院判决；不以任何一方表态替代调查结果。"
+          ],
+          "whyImportant": "分析：司法部门当前证据判断与国会监督压力可以并存。即使没有新的刑事指控，许可审查、客户尽调与监管权限争议仍可能影响出货确定性及风险溢价。",
+          "investmentImpact": "观察清单：NVDA 正式季度文件、BIS 许可／实体清单文件、调查与听证的实际后续、台湾供应链出货及客户回款；TSM、服务器 ODM 与 HBM 供应商需看真实订单传导。政治提议→正式立法／行政文件→合规执行→交付与收入，只有后续步骤兑现才调整现金流假设。未核实本期新禁运、取消订单或收入重述；供应商集中度与既有证词不重播。",
+          "tags": [
+            "NVDA",
+            "TSM",
+            "BIS",
+            "出口管制",
+            "Lutnick",
+            "国会监督",
+            "司法调查",
+            "供应链"
+          ],
+          "sources": [
+            {
+              "title": "ABC News｜12/6 This Week 原始访谈逐字稿；早间发言",
+              "url": "https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803"
+            },
+            {
+              "title": "White House｜12/6 官方访谈汇总：多项出口调查继续",
+              "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/"
+            },
+            {
+              "title": "CNN／KVIA｜12/6 下午后续报道，司法与议员立场须分别理解",
+              "url": "https://kvia.com/politics/cnn-us-politics/2026/12/06/blanche-says-there-is-no-evidence-huang-or-nvidia-broke-laws-as-lawmakers-continue-to-cast-doubts-over-the-company/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-06-pm-ai",
+          "category": "ai",
+          "title": "AI / 科技：暂无窗口内合格商业化新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实早报之后足以改变 1–12 个月投资判断的新收入、重大付费订单、融资或正式监管裁决。加密联合声明、旧模型研究及周报转载不重复计为新闻；未核实的“全球停发服务器”说法不写成公司公告。"
+          ],
+          "whyImportant": "新增报道数量不能替代商业证据；推理需求、云采购、资本开支和回款应分开验证。",
+          "investmentImpact": "观察清单：MSFT、GOOGL、AMZN、Anthropic 与 OpenAI 的付费增长、续约、推理成本和云采购兑现；NET、PANW、CRWD、ZS 的加密迁移合同。暂无本期新证据支持提高收入或估值假设，也不因单一租赁市场评论断言算力需求见顶。",
+          "tags": [
+            "AI商业化",
+            "MSFT",
+            "GOOGL",
+            "AMZN",
+            "Anthropic",
+            "OpenAI",
+            "网络安全",
+            "收入质量"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI｜官方新闻跟踪入口，非本期新公告",
+              "url": "https://openai.com/news/"
+            },
+            {
+              "title": "Anthropic｜官方新闻跟踪入口，非本期新公告",
+              "url": "https://www.anthropic.com/news"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-06-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实窗口内零样本泛化、跨本体迁移、触觉／力控精细操作、数据效率、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。BMW／Embotech 百万次厂内移车的本日转载可追溯至更早披露，不当作本窗口新部署；普通 demo 与愿景采访不计突破。"
+          ],
+          "whyImportant": "累计运行次数、系统可用率、人工接管与客户经济回报应同时核验；旧里程碑的转载不增加一次真实订单。",
+          "investmentImpact": "观察清单：zero-shot 留出任务成功率、cross-embodiment 损耗、每任务数据、触觉精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Embotech COO／AV International｜12/4 已发表的经验稿，用于核对转载时点",
+              "url": "https://www.autonomousvehicleinternational.com/opinion/one-million-vehicles-later.html"
+            },
+            {
+              "title": "Figure｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非本期突破证据",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-am",
       "date": "2026-12-06",
       "period": "am",
