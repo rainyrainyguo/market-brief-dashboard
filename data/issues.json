@@ -4,6 +4,154 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-07-pm",
+      "date": "2026-12-07",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-07T19:07:00-08:00",
+      "summary": "晚报｜覆盖 12/7 07:58–19:07 PST。新增重点是 Agent 上下文互通倡议与美股收盘：NVIDIA、Tesla 仍拖累大盘，但较早报盘中有所收窄。原油由早涨转跌、美元回落，说明科技风险偏好与利率／能源不能机械同向解释。Fed 决议尚未发生，机器人暂无合格实质新增。早报已讲的 Tesla／SpaceX 谈判终止与 Muse 欧盟上线不重新计为事件。",
+      "cards": [
+        {
+          "id": "2026-12-07-pm-ai",
+          "category": "ai",
+          "title": "AI：NVIDIA、Microsoft、OpenAI、Notion 推动 Agent 上下文互通",
+          "status": "12/7 公开信倡议已报道；非全面功能交付或新增收入公告",
+          "importance": "高",
+          "body": [
+            "路透 12/7 12:31 EST（09:31 PST）报道，NVIDIA、Microsoft、OpenAI 与 Notion 通过倡议信推动不同 Agent 之间共享数据及上下文，并承诺扩展对新旧互通标准的支持。信中同时保留边界：对话历史、记忆和个性化数据可以继续留在各自 Agent 或平台内，不是所有用户数据都会互通。",
+            "新增是跨厂商协作承诺，不代表产品已能无损迁移全部记忆、权限或工作流；也没有本期可验证的新增付费用户、订单或收入。"
+          ],
+          "whyImportant": "分析：企业采用 Agent 的成本不仅在模型调用，也在知识、指令与流程迁移。互通若真正落地，可能降低多供应商部署成本，同时削弱部分平台锁定。",
+          "investmentImpact": "分析／观察：上下文可移植→迁移与集成成本下降→企业多 Agent 使用扩大；但平台议价权和收入分配也可能变化。关注 MSFT、NVDA、OpenAI、Notion 及企业软件生态的实际兼容清单、权限隔离、迁移成功率和付费转化。不把公开信直接换算成 GPU 订单或软件收入增长；早报 Muse 欧盟上线不重播。",
+          "tags": [
+            "Agent",
+            "互操作",
+            "上下文",
+            "MSFT",
+            "NVDA",
+            "OpenAI",
+            "Notion",
+            "企业软件"
+          ],
+          "sources": [
+            {
+              "title": "Reuters／StreetInsider｜12/7 12:31 EST 报道，引用倡议信并列明隐私边界",
+              "url": "https://www.streetinsider.com/Reuters/Nvidia%2C%2BOpenAI%2C%2BMicrosoft%2Bto%2Bform%2Bconsortium%2Bto%2Bmake%2BAI%2Bagents%2Binteroperable%2C%2BBloomberg%2BNews%2Breports/27444163.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-pm-semi",
+          "category": "semi",
+          "title": "半导体 / 科技收盘：风险折价延续，较早报盘中有所收窄",
+          "status": "12/7 常规交易收盘；股价变化不等于新增处罚或订单变化",
+          "importance": "高",
+          "body": [
+            "12/7 收盘，标普 500 跌 1.02%、纳斯达克综合指数跌 1.49%；NVIDIA 跌 5.7%、Tesla 跌 10.4%，费城半导体指数跌近 4%。本期新增是收盘结果；NVIDIA 与芯片指数较早报列示的盘中跌幅有所收窄。",
+            "公司迟报、内控问题及 Tesla／SpaceX 谈判终止均已覆盖，不因收盘再算新事件。本窗口未核实新出口禁令、确定订单取消或正式财务重述；调查相关政治表态也不能替代法律结论。"
+          ],
+          "whyImportant": "分析：芯片与高估值公司承受的风险溢价仍高，但盘中和收盘不同，不能把早盘最差报价写成全天终值。",
+          "investmentImpact": "观察清单：NVDA 正式季度文件、审计／内控进展、BIS 许可和客户尽调、交付及回款；TSM、HBM、服务器 ODM 继续看真实订单。区分公司治理风险、GPU 向 ASIC 份额迁移及整体 AI 资本开支下降；估值倍数下修不自动等于盈利下修，只有现金流与订单证据才改变基本面预测。",
+          "tags": [
+            "NVDA",
+            "TSLA",
+            "SOX",
+            "TSM",
+            "HBM",
+            "ASIC",
+            "内控",
+            "估值",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/7 美股收盘更新，取代早报盘中快照",
+              "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油由涨转跌、美元回落，Fed 风险在预期差",
+          "status": "油价为结算；美元为报道时点；加息仍属市场预期而非决议",
+          "importance": "高",
+          "body": [
+            "12/7 原油结算：布伦特 89.89 美元／桶，下跌 1.74 美元、1.9%；WTI 81.59 美元／桶，下跌 1.56 美元、1.88%。这取代早报的上涨盘中快照；中东航运风险仍在，市场同时交易供应恢复与潜在过剩，不能将跌价解释为战争结束。",
+            "路透纽约时段更新列美元指数 104.66、下跌 0.27%，为报道时点而非官方结算。其报道指市场主要押注 Fed 本周加息 25 个基点，仍有更大加幅的尾部预期；12/8–9 FOMC、点阵图和声明尚未发布。此处为市场定价，不是 Fed 已经加息，也不是新发布的宏观数据。",
+            "本窗口未核实新增 CPI／PPI／PCE、就业／工资、美国财政赤字／发债方案或正式关税调整。美债收益率／期限溢价、JGB／日元、信用利差、净资金流及 Henry Hub／TTF／JKM 未取得统一基准、统一时点的可比新增值，不拼接旧值或异口径报价。"
+          ],
+          "whyImportant": "分析：股票下跌同时油价和美元走低，不符合单一“战争推高油价、利率压垮科技”的简单解释；公司风险、增长预期与政策预期差需要分开观察。",
+          "investmentImpact": "条件链条：战争→实际货流／运保→油气→通胀→美债与 Fed→科技／半导体估值；财政／发债→期限溢价→长端利率；日本收益率与对冲后回报→潜在资金回流→全球流动性。以上未被本窗口完整验证。观察 Fed 实际决定相对市场预期、点阵图、债券拍卖承接及信用利差；能源回落若持续可能缓和通胀压力，但不能据单日波动推断降息。中期选举已结束，政策只按正式选后财政、贸易、关税和监管文件更新。",
+          "tags": [
+            "原油",
+            "天然气",
+            "中东",
+            "美元",
+            "Fed",
+            "点阵图",
+            "美债",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "日元",
+            "信用利差"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/7 原油结算：由早盘上涨转跌",
+              "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/"
+            },
+            {
+              "title": "Reuters｜12/7 美元与市场加息预期，非政策决定",
+              "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/"
+            },
+            {
+              "title": "Federal Reserve｜官方 FOMC 与经济预测日程",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实窗口内 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。Amazon FAR-1 技术报告日期为 12/4，今日介绍不当作本窗口首次发布；普通 demo 与旧合同转载不计突破。"
+          ],
+          "whyImportant": "报告发布日期、部署口径和独立可靠性指标比转载日期更重要；模型能力描述不能直接替代长期生产表现或付费回报。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据、触觉精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Amazon FAR｜12/4 FAR-1 原始技术报告，用于核对日期，非本期新突破",
+              "url": "https://far.amazon/FAR_1_tech_report.pdf"
+            },
+            {
+              "title": "Figure｜官方跟踪入口，非本期新公告",
+              "url": "https://www.figure.ai/news"
+            },
+            {
+              "title": "Physical Intelligence｜官方跟踪入口，非本期新公告",
+              "url": "https://www.pi.website/blog"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-am",
       "date": "2026-12-07",
       "period": "am",
