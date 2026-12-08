@@ -4,6 +4,159 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-08-am",
+      "date": "2026-12-08",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-08T08:01:00-08:00",
+      "summary": "早报｜覆盖 12/7 19:07–12/8 08:01 PST。新增重点：Freedom Holding 称已下超过 4 亿美元 NVIDIA 芯片首单，但交付仍待美国许可；油价从亚洲时段下跌转为上涨，日本 30 年债拍卖提供新的长端融资价格。Burro 新采访披露累计部署与自主运行规模，尚不能据此推算可靠性或利润。Fed 决议未出，AI 互通倡议等旧闻不重播。",
+      "cards": [
+        {
+          "id": "2026-12-08-am-semi",
+          "category": "semi",
+          "title": "半导体：Freedom 称 NVIDIA 首单超过 4 亿美元，交付仍待许可",
+          "status": "12/8 公司记者会表述；订单非已交付收入",
+          "importance": "高",
+          "body": [
+            "路透 12/8 11:59 UTC（03:59 PST）报道，Freedom Holding 称已为哈萨克斯坦 Sovereign AI Hub 向 NVIDIA 下首笔超过 4 亿美元芯片订单，交付须取得美国许可。10 月签约是背景，本期新增为首单金额与许可状态；未核实许可已获批或货物已交付。"
+          ],
+          "whyImportant": "分析：主权 AI 需求出现更具体的采购金额，但出口许可仍是需求转化为交付的关口。",
+          "investmentImpact": "分析／观察：订单→许可→融资及机房准备→交付与回款→收入确认。对 NVDA 是潜在增量需求信号；在交付和付款条件明确前，不把订单全额计作本期收入，也不外推为全部国家许可放松。关注许可、交付期、融资和最终付费使用。",
+          "tags": [
+            "NVDA",
+            "Freedom Holding",
+            "主权AI",
+            "出口许可",
+            "订单转化"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/8 Freedom 记者会：首单与待批许可",
+              "url": "https://www.reuters.com/world/asia-pacific/kazakhstans-freedom-holding-says-chip-deal-with-nvidia-track-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-am-macro-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价盘中反转，战争风险仍在；Fed 尚未决议",
+          "status": "原油为 13:48 UTC 盘中报价；Fed 为官方日程",
+          "importance": "高",
+          "body": [
+            "路透最新更新：12/8 13:48 UTC（05:48 PST），布伦特 90.86 美元／桶、上涨 1.08%；WTI 82.43 美元／桶、上涨 1.03%。亚洲早盘下跌后转涨，报道将航运风险重新定价列为驱动；这是盘中快照，不能当作结算价，也不证明供应过剩已经消失。",
+            "Fed 官方日程列 12/8–9 两日会议，12/9 14:00 EST（11:00 PST）公布决定，14:30 EST 举行发布会。本期没有已公布的本次利率决定或新点阵图；上一期的加息押注仍是预期。",
+            "本窗口未核实可新增的 CPI／PPI／PCE、就业／工资、美国赤字／发债安排或正式财政、贸易、关税、监管变化。未取得一致时点可比的美债收益率／期限溢价、美元、信用利差、净资金流及 Henry Hub／TTF／JKM 新值。未核实新的美伊停火或美国军事政策决定，不把单方说法当作战况确认；中期选举已结束，追踪选后正式政策。"
+          ],
+          "whyImportant": "分析：能源反转增加通胀与利率路径的不确定性，但油价上涨本身不能证明美债收益率同步上升；科技估值需要同时核对利率与盈利。",
+          "investmentImpact": "条件链条：战争／航运受阻→货流、运保及油气价格→通胀→Fed 与美债收益率→科技／半导体估值。财政／发债→期限溢价→长端利率是另一条独立风险链。本期没有足够证据认定两条链已完整发生。观察实际航运与能源供应、Fed 相对预期的差异、点阵图、长债拍卖与信用利差；不据一次油价反弹调整长期通胀预测。",
+          "tags": [
+            "宏观",
+            "中东",
+            "原油",
+            "天然气",
+            "Fed",
+            "点阵图",
+            "美债",
+            "期限溢价",
+            "财政发债",
+            "美元",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/8 原油更新，13:48 UTC 报价",
+              "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+            },
+            {
+              "title": "Federal Reserve｜2026 年 12 月官方日程",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-am-macro-japan",
+          "category": "macro",
+          "title": "宏观 / 市场环境：日本 30 年债拍卖均价收益率 3.931%",
+          "status": "12/8 日本财务省正式拍卖结果；非二级市场涨跌幅",
+          "importance": "中",
+          "body": [
+            "日本财务省公布 12/8 第 92 期 30 年 JGB 拍卖：平均价格对应收益率 3.931%，最低中标价对应收益率 3.944%；竞争性投标 20,513 亿日元，中标 4,628 亿日元。按这两项计算投标倍数约 4.43 倍；不能与加入非竞争性分配后的口径混用。",
+            "这是新债融资价格与承接数量，不是日本政策利率，也不是收益率较上次上升的证明。本期未核实可比前次数据，不将本次拍卖判为意外强或弱，也没有确认日元干预或全球资金回流。"
+          ],
+          "whyImportant": "分析：日本超长期融资成本影响保险、养老金和财政利息负担；海外资产是否失去吸引力，还取决于汇率对冲成本和相对回报。",
+          "investmentImpact": "条件链条：日本收益率／对冲后相对回报提高→潜在资金回流→海外债券需求与全球风险资产流动性变化。仅凭一次拍卖无法确认资金已经回流。观察后续 JGB 曲线、日元、对冲成本及跨境证券流；对高估值科技，关注全球折现率与杠杆资金成本，而非机械推断抛售。",
+          "tags": [
+            "JGB",
+            "日本债务",
+            "30年债",
+            "日元",
+            "流动性",
+            "长端利率"
+          ],
+          "sources": [
+            {
+              "title": "日本财务省｜12/8 第 92 期 30 年 JGB 拍卖结果",
+              "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261208.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：Burro 披露累计部署与运行规模",
+          "status": "12/8 CEO 原始采访披露；累计口径，非本期新增销量",
+          "importance": "中",
+          "body": [
+            "AgFunderNews 12/8 对 Burro CEO 的采访称，累计部署超过 830 台机器人、覆盖 17 国，自主运行超过 100 万小时；约三分之二机队用于农业，其余用于工业。3,000 万美元 C 轮融资在 12/7 已有报道，本期取新增采访中的运营口径，不把融资再次算成今早新事件。",
+            "上述是公司自述的累计规模；未披露同口径人工接管率、uptime、付费台数、毛利或回本周期，也未提供 zero-shot、跨本体、触觉精细操作及数据效率的可比改善。"
+          ],
+          "whyImportant": "分析：累计现场运行比普通 demo 更接近部署证据，但总小时数不能替代每台连续可用性、失败恢复或客户回报。",
+          "investmentImpact": "分析／观察：户外运输机器人提供了具身 AI 商业化的另一条观察路径，但不能据融资或累计台数上调人形机器人供应链盈利。后续要求付费／复购、每百次接管、连续运行及恢复、单位服务成本，以及 actuator、hand、sensor、battery、reducer 的成本和寿命。NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 本窗口未核实符合上述门槛的其他实质新增。",
+          "tags": [
+            "Physical AI",
+            "Burro",
+            "真实部署",
+            "可靠性",
+            "数据效率",
+            "硬件经济性",
+            "付费验证"
+          ],
+          "sources": [
+            {
+              "title": "AgFunderNews｜12/8 Charlie Andersen 原始采访，累计运营披露",
+              "url": "https://agfundernews.com/burro-raises-30m-to-scale-swiss-army-knife-of-ag-robotics-a-great-robot-blends-into-the-background"
+            },
+            {
+              "title": "Axios｜12/7 融资报道，用于去重而非本期新事件",
+              "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/07/burro-robots-farming-catalyst"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-am-ai",
+          "category": "ai",
+          "title": "AI / 科技：暂无经核实、足以改变投资判断的其他新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实新的重大模型能力可比改善、付费商业化数据或大型平台资本开支变化。上一期的 Agent 上下文互通倡议与已报道产品上线不重复列为新事件；新闻转载时间不等于事件发生时间。"
+          ],
+          "whyImportant": "分析：合作倡议需要功能交付与付费转化支持，才能改变企业软件收入或算力需求判断。",
+          "investmentImpact": "观察清单：跨平台实际兼容、权限隔离、任务成功率、单位推理成本和付费留存；暂无本期新增证据支持据此调整平台或软件盈利预测。",
+          "tags": [
+            "AI",
+            "Agent",
+            "企业软件",
+            "付费转化",
+            "去重"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-pm",
       "date": "2026-12-07",
       "period": "pm",
