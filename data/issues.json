@@ -4,6 +4,179 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-08-pm",
+      "date": "2026-12-08",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-08T18:59:00-08:00",
+      "summary": "晚报｜覆盖 12/8 08:01–18:59 PST。最重要新增是美国司法部公布涉及 Megaspeed、NVIDIA 技术转运的替代起诉书；科技大盘收涨而 NVDA 仍跌，行业反弹不代表公司风险消失。OFAC 新制裁伊朗石油运输网络，原油收涨；10 年美债拍卖承接尚可，Fed 决议仍待明日。Anthropic 收紧密码分析用途，机器人暂无合格实质新增。早报订单、JGB 拍卖与 Burro 累计数据不重播。",
+      "cards": [
+        {
+          "id": "2026-12-08-pm-semi",
+          "category": "semi",
+          "title": "半导体：Megaspeed 转运案新增被告；科技反弹未带动 NVDA 收涨",
+          "status": "12/8 正式刑事指控，尚未定罪；行情为当日收盘",
+          "importance": "高",
+          "body": [
+            "美国司法部 12/8 公布替代起诉书，新增指控 Shuwei（Sam）Shao 与此前已被控的 Yih-Shyan Liaw、Ruei-Tsang Chang 等合谋，将集成 NVIDIA 技术的服务器转往中国，涉及 Megaspeed 及其客户。新增是起诉范围扩大，不是三人今天首次被控；起诉书仅为指控，未经定罪。该公告不能当作 NVIDIA 已被定罪、被罚或新出口禁令。",
+            "12/8 美股收盘：标普 500 涨 0.48%，纳指综合涨 0.84%，道指涨 0.63%；NVIDIA 跌 0.8%，为连续第五日下跌。本期新增为收盘与执法进展，不将早报 Freedom 订单重算为新消息。"
+          ],
+          "whyImportant": "分析：执法从调查报道推进到新增具体被告，客户最终用途、转售链与合规审查继续影响芯片交易可执行性；大盘科技反弹与单一公司的风险折价可以并存。",
+          "investmentImpact": "分析／观察：尽调及许可要求→订单可交付性、确认时点与回款→盈利质量及估值。关注 NVDA、服务器厂商的正式文件、客户集中度与渠道审查；没有实际取消、重述或处罚证据前，不把涉案规模直接扣减未来收入，也不认定美国扩大了法律禁售范围。",
+          "tags": [
+            "NVDA",
+            "Megaspeed",
+            "出口管制",
+            "刑事指控",
+            "客户尽调",
+            "风险溢价",
+            "科技收盘"
+          ],
+          "sources": [
+            {
+              "title": "美国司法部｜12/8 替代起诉书公告，含无罪推定说明",
+              "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+            },
+            {
+              "title": "Reuters｜12/8 美股收盘及 NVDA 表现",
+              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-pm-macro-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：OFAC 制裁伊朗运输网络，原油收涨",
+          "status": "制裁为正式政策行动；原油为结算；供应影响仍需验证",
+          "importance": "高",
+          "body": [
+            "美国财政部 OFAC 12/8 宣布制裁协助伊朗石油贸易的 Baranskyi 运输网络，并将两艘船识别为被冻结财产。制裁已经宣布；官方对封锁成效与伊朗剩余货流的描述属于美国政府说法，不替代独立船运数据。",
+            "12/8 原油结算：布伦特 90.75 美元／桶，上涨 0.86 美元、1.0%；WTI 82.29 美元／桶，上涨 0.70 美元、0.9%。此为早报盘中报价之后的新结算结果。路透将中东供应风险与经济需求担忧同时列为因素，不能认定制裁单独解释全部涨幅。"
+          ],
+          "whyImportant": "分析：运输制裁会增加可用运力、结算与保险的不确定性；对科技股更关键的是能源涨价能否持续传导至通胀与利率。",
+          "investmentImpact": "条件链条：战争／制裁→实际货流、运保成本→油气→通胀预期→Fed／美债收益率→高估值科技与半导体估值。本期未证实链条已完整发生。观察实际装运与供应恢复；Henry Hub、TTF、JKM 未核实一致时点新增报价，不用油价替代天然气价格，也不把制裁等同于已确认新军事行动。",
+          "tags": [
+            "中东",
+            "伊朗",
+            "OFAC",
+            "原油",
+            "天然气",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "美国财政部｜12/8 Operation Economic Outcast 运输网络制裁",
+              "url": "https://home.treasury.gov/news/press-releases/sb0706"
+            },
+            {
+              "title": "Reuters｜12/8 原油结算更新",
+              "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-pm-macro-rates",
+          "category": "macro",
+          "title": "宏观 / 市场环境：390 亿美元 10 年债拍卖获承接，Fed 决议尚未发生",
+          "status": "拍卖为已发生数据；政策路径与资金流推论仍属预期／分析",
+          "importance": "高",
+          "body": [
+            "美国财政部 12/8 10 年期国债续发行规模 390 亿美元，中标收益率 4.977%，投标倍数 2.64；竞争性中标中，间接投标者约占 73.4%（按官方金额计算）。这是拍卖结果，不是全天 10 年美债收盘收益率；间接投标者也不全是外国央行。",
+            "Fed 官方日程：12/9 11:00 PST 公布决定，11:30 PST 发布会。截至截稿，本次利率决定和新点阵图未出；加息／降息押注不能写成已经实施的政策。",
+            "本窗口未核实新的 CPI／PPI／PCE、就业／工资、美国财政赤字预测或发债规模调整。美债期限溢价、美元、信用利差、净资金流及 JGB／日元没有核实一致时点可比新增值。Fed 12/8 发布的 H.15 页面最后一列实际为 12/7，不能标成今日行情；早报 JGB 拍卖不重复。中期选举已结束，财政、贸易、关税与监管以选后正式文件为准。"
+          ],
+          "whyImportant": "分析：一次长债发行获得承接，说明本次供给没有出现明显认购缺口，但不足以证明财政融资压力或期限溢价长期下降。",
+          "investmentImpact": "条件链条：赤字／发债供给→投资者承接与期限溢价→长端利率→科技估值；日本收益率及对冲后回报→潜在资金回流→全球风险资产流动性。当前没有证据确认日本资金回流。观察 Fed 实际决定与点阵图相对预期、后续长债拍卖及信用利差；不把单次拍卖需求等同于科技股持续资金流入。",
+          "tags": [
+            "美债",
+            "10年债",
+            "拍卖",
+            "财政发债",
+            "期限溢价",
+            "Fed",
+            "点阵图",
+            "美元",
+            "信用利差",
+            "JGB",
+            "日元",
+            "流动性"
+          ],
+          "sources": [
+            {
+              "title": "美国财政部｜12/8 国债拍卖原始结果 PDF",
+              "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261208_2.pdf"
+            },
+            {
+              "title": "Federal Reserve｜12 月官方会议日程",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "title": "Federal Reserve｜12/8 H.15 发布页，注意观测日滞后",
+              "url": "https://www.federalreserve.gov/releases/h15/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-pm-ai",
+          "category": "ai",
+          "title": "AI / 科技：Anthropic 限制 Claude 用于研发破解通用密码的新方法",
+          "status": "12/8 官方用途政策与防护更新；非已破解加密的技术证明",
+          "importance": "中",
+          "body": [
+            "Anthropic 12/8 更新政策，禁止使用 Claude 开发破解广泛使用的密码体系的新方法或改进方法，并扩展相关防护，适用于全部客户，包括 Cyber Verification Program。公司预计影响 Opus 不足 0.006% 的会话；这是公司预测，非已审计的收入影响。",
+            "官方称正常加密集成与修复密码代码漏洞不在限制目标内，同时承认可能误拦部分数学研究和合规工作。本期新增是实际使用边界，不代表已公开证明可以破解银行或通信加密。"
+          ],
+          "whyImportant": "分析：模型商业可用范围受供应商政策与防护约束，企业安全产品的有效能力需要结合权限、误拦率和服务条款判断。",
+          "investmentImpact": "分析／观察：用途限制→可服务工作流与验证成本变化→客户采用及安全产品设计。关注 Anthropic 及其云分销、安全软件生态的误拦率、企业续约和可验证效果；不能从这一狭窄用途限制外推整体 AI 需求下降，也不能据此推算网络安全公司的新增收入。",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "密码分析",
+            "网络安全",
+            "用途政策",
+            "企业AI"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic｜12/8 密码分析用途政策与防护更新",
+              "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。",
+            "Amazon Austin 配送机器人消息的官方公告日期是 12/7，且为小规模、有人密切监督的测试；今日转载不算今晚新的付费部署或可靠性突破。早报 Burro 累计部署与自主运行数据也不重播。"
+          ],
+          "whyImportant": "分析：真实环境测试与累计小时数有参考价值，但需要付费口径、接管率、连续运行与成本数据才能支持盈利判断。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据、触觉精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本，以及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期新证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Amazon｜12/7 原始测试公告，用于核对日期与监督边界，非本期新突破",
+              "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-am",
       "date": "2026-12-08",
       "period": "am",
