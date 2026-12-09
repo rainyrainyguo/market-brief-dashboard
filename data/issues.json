@@ -4,6 +4,184 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-09-am",
+      "date": "2026-12-09",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-09T07:58:00-08:00",
+      "summary": "早报｜覆盖 12/8 18:59–12/9 07:58 PST。新增重点：ASML 警告拟议美国设备出口限制可能产生意外后果；Nscale 正式终止收购 Anyscale，改为推理服务合作。EIA 公布商业原油及成品油库存增加，但较早盘中油价仍受航运风险支撑。Fed 决议与点阵图尚未公布，日元走弱不等于干预已经发生。机器人暂无合格实质新增；昨晚起诉书、制裁与拍卖不重播。",
+      "cards": [
+        {
+          "id": "2026-12-09-am-semi",
+          "category": "semi",
+          "title": "半导体：ASML 回应拟议美国限制，DUV 与盟国设备销售面临政策风险",
+          "status": "公司回应已发生；法案仍待审议，非已生效出口禁令",
+          "importance": "高",
+          "body": [
+            "路透 12/9 13:20 UTC（05:20 PST）报道，ASML 对美国国会拟议限制表达“意外后果”担忧。相关 MATCH 条款可能影响仍可合法对华销售的部分 DUV 设备；公司表示，影响取决于政府协调、最终范围、生效日期及实施指引。",
+            "众院规则委员会列 H.R.11244 于 12/9 12:00 EST（09:00 PST）审议；原始法案包含芯片安全机制、出口许可与半导体设备管制协调条款。文本 12/8 已发布，本期新增重点是 ASML 回应；不能把公布文本写成两院通过或总统签署。"
+          ],
+          "whyImportant": "分析：风险从先进 GPU 延伸到设备销售、服务及盟国规则协调，影响的不只是单笔芯片订单。",
+          "investmentImpact": "分析／观察：立法→盟国协调与实施细则→可售／可服务设备范围→收入、客户资本开支与估值。重点看 ASML、AMAT、LRCX、KLAC 及日本设备商的中国敞口、售后许可与订单转化；在最终条文和执行范围确定前，不量化收入损失。NVDA 昨晚转运案已覆盖，不重复当作今晨新处罚。",
+          "tags": [
+            "ASML",
+            "DUV",
+            "MATCH",
+            "NDAA",
+            "出口管制",
+            "AMAT",
+            "LRCX",
+            "KLAC"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/9 ASML 对拟议限制的公司回应",
+              "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/"
+            },
+            {
+              "title": "美国众院规则委员会｜H.R.11244 审议日程与文本",
+              "url": "https://rules.house.gov/bill/119/NDAA-FY-27"
+            },
+            {
+              "title": "GovInfo｜H.R.11244 提出版本，非已生效法律",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-am-ai",
+          "category": "ai",
+          "title": "AI / 科技：Nscale 终止 Anyscale 收购，改为推理服务合作",
+          "status": "12/9 双方正式公告；服务将推出，非已验证商业成果",
+          "importance": "高",
+          "body": [
+            "Nscale 与 Anyscale 12/9 正式宣布，双方同意终止 7/30 公布的收购协议，转为战略合作；拟通过 OpenRouter 提供由 Anyscale 软件与 Nscale 基础设施支持的推理服务。双方维持独立，现有客户合同与支持不变，Anyscale 继续服务其他基础设施客户。",
+            "这是交易结构的实质变化。公告未披露新增付费订单、服务收入、利用率或推理成本改善，也未说明终止原因；不能仅凭交易终止认定破产、GPU 订单取消或整体 AI 需求下降。"
+          ],
+          "whyImportant": "分析：AI 云的软件与算力整合从股权收购转为合作，收益分配、执行和客户迁移成本需要重新观察。",
+          "investmentImpact": "分析／观察：合作模式→软件调度与算力利用率→推理单位成本、毛利和回款。关注 Nscale、Anyscale、OpenRouter 及 NVDA／服务器链的实际付费使用、合同责任与资本开支；不能把计划推出服务当作已经产生收入，也不把旧收购金额计作新增算力投资。",
+          "tags": [
+            "Nscale",
+            "Anyscale",
+            "OpenRouter",
+            "推理",
+            "AI云",
+            "并购终止",
+            "NVDA"
+          ],
+          "sources": [
+            {
+              "title": "Nscale｜12/9 双方终止收购、转为合作的正式公告",
+              "url": "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-am-macro-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：EIA 确认库存增加，供应数据与航运风险拉扯",
+          "status": "EIA 为官方周度数据；油价为数据发布前的盘中快照",
+          "importance": "高",
+          "body": [
+            "EIA 最新周报（截至 12/4 当周）：美国商业原油库存（不含 SPR）增加 240 万桶至 4.246 亿桶；汽油增加 440 万桶，馏分油增加 590 万桶。商业原油仍较五年同期均值低 1%。这是官方结果，不能用较早 API 估计替代。",
+            "路透 12/9 14:10 UTC（06:10 PST）报价：布伦特 91.10 美元／桶、涨 0.4%，WTI 82.95 美元／桶、涨 0.8%，受霍尔木兹航运风险支撑。该快照早于 07:30 PST 的 EIA 发布，不能写成市场对库存结果的反应，也不是收盘结算。昨晚 OFAC 制裁不重播。"
+          ],
+          "whyImportant": "分析：商业库存积累与地缘供给风险并存，油价不能只用战争或只用过剩解释；周度库存变化也不等于全球供需长期趋势。",
+          "investmentImpact": "条件链条：战争／航运→货流与运保→油气→通胀→美债与 Fed→科技／半导体估值。新增库存可能缓冲紧张程度，但不证明航运风险解除；观察 EIA 发布后的价格、实际货流与后续库存。Henry Hub／TTF／JKM 未核实可比新增值，不用原油替代天然气判断；未核实本窗口新的美伊停火或美国军事政策决定。",
+          "tags": [
+            "EIA",
+            "原油库存",
+            "汽油",
+            "馏分油",
+            "中东",
+            "霍尔木兹",
+            "天然气",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "EIA｜官方周报摘要，截至 12/4 当周",
+              "url": "https://ir.eia.gov/wpsr/summary.txt"
+            },
+            {
+              "title": "EIA｜周度石油报告与发布入口",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/"
+            },
+            {
+              "title": "Reuters｜12/9 14:10 UTC 油价，非 EIA 后行情",
+              "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-am-macro-rates",
+          "category": "macro",
+          "title": "宏观 / 市场环境：Fed 决议前，点阵图与日元是风险观察重点",
+          "status": "利率概率为市场定价；汇率为报道时点；Fed 尚未决议",
+          "importance": "高",
+          "body": [
+            "路透 12/9 更新列美元指数约 104.7、基本持平，美元兑日元 161.24、日元下跌约 0.3%；为报道时点，非统一收盘。其援引 FedWatch 列加息 25 基点约 95%、50 基点约 5%的市场概率；这些不是 Fed 决定，也不保证最终结果。",
+            "官方日程：今日 11:00 PST 公布 Fed 决议，11:30 PST 发布会；11 月美国 CPI 与实际工资在 12/10 05:30 PST 发布。截至截稿，本次新点阵图与 CPI 尚未公布。",
+            "本窗口未核实新增美国 PPI／PCE、就业／名义工资、赤字预测、发债规模或正式关税变化；美债收益率／期限溢价、JGB、信用利差与净资金流未取得统一时点可比新增值。昨晚 10 年债拍卖不重播；日元越过整数位不证明已经干预。中期选举已结束，按选后正式政策与立法进展更新。"
+          ],
+          "whyImportant": "分析：若利率调整已被充分预期，市场反应更依赖未来路径、通胀判断与政策预期差；日元变化还关系到对冲和杠杆交易成本。",
+          "investmentImpact": "条件链条：Fed／CPI 预期差→美元、实际利率及美债→高估值科技折现率；财政／发债→期限溢价→长端利率；日本收益率与对冲后回报→潜在资金回流→全球流动性。本窗口未证实资金回流。观察点阵图、声明、实际收益率与信用利差的同步变化；不把汇率单点或市场概率直接外推为科技股资金流。",
+          "tags": [
+            "Fed",
+            "点阵图",
+            "CPI",
+            "工资",
+            "美元",
+            "日元",
+            "JGB",
+            "美债",
+            "期限溢价",
+            "财政发债",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/9 美元、日元与市场利率概率，非决议",
+              "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/"
+            },
+            {
+              "title": "Federal Reserve｜12 月官方日程",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "title": "BLS｜12 月官方数据日程，时间为 EST",
+              "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善；不以平台发布、普通 demo、招聘或市场规模预测填充突破。"
+          ],
+          "whyImportant": "分析：技术路线与产品名称需要可比成功率、可靠性、成本和付费回报支持，才能改变未来盈利判断。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据、精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-pm",
       "date": "2026-12-08",
       "period": "pm",
