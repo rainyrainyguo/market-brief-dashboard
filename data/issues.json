@@ -4,6 +4,211 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-09-pm",
+      "date": "2026-12-09",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-09T18:58:00-08:00",
+      "summary": "晚报｜覆盖 12/9 07:58–18:58 PST。Fed 正式加息 25 基点，2027 年利率预测中值上调至 4.6%；美股尾盘回升、长债收益率回落，不能把政策加息与市场利率机械等同。NVIDIA 已提交 10-Q，披露潜在罚款与 1,180 亿美元最大担保敞口；Broadcom AI 收入强劲，Adobe 则给出偏慢的 ARR 增长指引。原油转跌、美国拨款分歧仍在，机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-09-pm-macro-fed",
+          "category": "macro",
+          "title": "宏观 / 市场环境：Fed 加息落地，2027 年点阵图更高；市场未单向下跌",
+          "status": "加息为正式决定；点阵图为官员预测；行情分收盘与报道截面",
+          "importance": "高",
+          "body": [
+            "Fed 12/9 以 12–0 通过加息 25 基点，目标区间升至 4.00%–4.25%。2027 年末利率预测中值为 4.6%，高于 9 月的 4.1%；2027 年核心 PCE 预测为 2.7%，高于此前 2.5%。这些是政策路径与通胀预测，不是已经实现的 2027 年利率或 PCE 数据。",
+            "12/9 收盘标普 500 涨 0.01%、纳指综合涨 0.16%、道指跌 0.01%。路透决议后更新列 2 年美债约 4.80%、下降 2 基点，10 年约 4.96%、下降 5 基点，美元指数约 104.6、跌 0.1%；债汇为报道截面，非统一官方结算。",
+            "11 月 CPI 与实际工资仍待 12/10 05:30 PST 公布。本窗口没有新公布的美国 CPI／PPI／PCE 实际值或就业数据；点阵图不能替代数据。期限溢价、信用利差、净资金流、JGB／日元未核实统一时点可比新增值，不拼接旧报价。"
+          ],
+          "whyImportant": "分析：25 基点加息此前已被高度预期；新增风险是未来政策路径更高。股票尾盘回升、长债收益率回落说明市场同时定价预期差与增长风险，不能仅凭政策利率上升推断长债或科技股必然同向。",
+          "investmentImpact": "分析／观察：利率路径与 CPI 预期差→实际收益率／美元→科技折现率与盈利预期。关注高估值科技、半导体在明早 CPI 后的实际利率和信用利差反应。日本收益率及对冲后回报→潜在资金回流→全球流动性仍是条件链，本期未证实回流；收益率曲线变化也不能直接当作期限溢价变化。",
+          "tags": [
+            "Fed",
+            "加息",
+            "点阵图",
+            "CPI",
+            "PCE预测",
+            "美债",
+            "美元",
+            "期限溢价",
+            "信用利差",
+            "JGB",
+            "日元",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Federal Reserve｜12/9 正式 FOMC 声明",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "title": "Federal Reserve｜12 月 SEP，与 9 月预测对比",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+            },
+            {
+              "title": "Reuters｜12/9 美股最终收盘",
+              "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/"
+            },
+            {
+              "title": "Reuters｜决议后债券、美元市场反应截面",
+              "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/"
+            },
+            {
+              "title": "BLS｜12 月官方发布日程",
+              "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-pm-semi-nvda",
+          "category": "semi",
+          "title": "半导体：NVIDIA 已提交 10-Q，潜在罚款与客户担保值得分别计价",
+          "status": "12/9 SEC 正式文件；潜在损失不等于已支付或已裁定罚款",
+          "importance": "高",
+          "body": [
+            "NVIDIA 12/9 提交截至 10/25 财季的 10-Q。公司称正在审查涉及一名客户的台湾受控产品交付，相关罚款和处罚具有合理可能性且可能重大，但目前无法估计损失或区间；这不是已确定罚款金额。",
+            "文件列截至 10/25 担保最大总敞口 1,180 亿美元，包括 SB Energy 信用支持 1,050 亿美元。公司称截至文件披露尚未因担保付款；最大敞口不是当季费用或已发生损失。公司同时称已识别的内控重大缺陷未导致已发布历史报表或本季报表错报，但整改尚需验证。"
+          ],
+          "whyImportant": "分析：提交文件解决了这次迟报的不确定性，却没有消除出口合规、治理和客户融资风险。担保使芯片销售商也承受部分下游基础设施信用风险。",
+          "investmentImpact": "分析／观察：客户融资与项目运营→违约／担保触发→现金流及风险溢价。对 NVDA 分开看经营盈利、或有损失、担保期限及对手方，不把 1,180 亿美元全部扣减利润或当作已确认债务。关注许可、罚款估计、回款与内控整改；昨晚新增被告起诉书不重播，文件提交也不代表调查结案。",
+          "tags": [
+            "NVDA",
+            "10-Q",
+            "出口合规",
+            "台湾交付",
+            "担保敞口",
+            "SB Energy",
+            "内控",
+            "AI融资"
+          ],
+          "sources": [
+            {
+              "title": "SEC｜NVIDIA 12/9 10-Q，Note 10 及内控披露",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-pm-semi-avgo",
+          "category": "semi",
+          "title": "半导体：Broadcom AI 收入兑现，下一季仍指引增长",
+          "status": "12/9 盘后公司财报；已实现业绩与下一季指引分列",
+          "importance": "高",
+          "body": [
+            "Broadcom FY2026 Q4 营收 354 亿美元、同比增 97%；AI 半导体收入 223 亿美元、同比增 245%。GAAP EPS 为 3.22 美元、非 GAAP EPS 为 3.91 美元；自由现金流 133 亿美元，约为收入的 38%。",
+            "公司指引 FY2027 Q1 总营收约 387 亿美元，AI 半导体收入约 260 亿美元；上述是管理层预测，尚未实现。不能把 AI 半导体全部视作定制 ASIC，也不能直接换算成 NVIDIA 的市场份额损失。"
+          ],
+          "whyImportant": "分析：实际 AI 收入与现金流比合作公告更能支持算力需求判断；下一季仍增长的指引提供了未来数月的可检验基准。",
+          "investmentImpact": "分析／观察：AI 芯片与网络需求→交付及收入→毛利、现金流和估值。对 AVGO、TSM、先进封装及网络供应链偏正面，但估值还取决于增长持续性、客户集中度与资本投入。关注后续指引兑现、收入构成及现金转化；不据公司指引认定整个 AI 产业链风险解除。",
+          "tags": [
+            "AVGO",
+            "AI半导体",
+            "ASIC",
+            "网络",
+            "TSM",
+            "现金流",
+            "财报",
+            "业绩指引"
+          ],
+          "sources": [
+            {
+              "title": "Broadcom｜12/9 16:15 EST 公司原始财报新闻稿",
+              "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-pm-ai-adbe",
+          "category": "ai",
+          "title": "AI / 科技：Adobe AI 收入增长，整体 ARR 指引却明显放慢",
+          "status": "12/9 公司财报；AI 收入为全年口径，未来增长为指引",
+          "importance": "高",
+          "body": [
+            "Adobe FY2026 Q4 营收 68.7 亿美元、同比增 11%；年末 ARR 为 281 亿美元、同比增 9.5%。全年 AI-first 收入超过 4.5 亿美元、同比超过三倍；该口径包括 AI 原生产品订阅、额度计划与企业许可收入，不等于所有含 AI 功能产品的收入。",
+            "公司预计 FY2027 年末 ARR 增长约 3%，Creativity 订阅收入同比大致持平；这是新指引，非已发生收入下降。AI-first 的快速增长与整体 ARR 放缓可以同时存在，不能只看小体量高增速。"
+          ],
+          "whyImportant": "分析：生成式 AI 的使用和商业化进展，需要与核心创意订阅的留存、价格和增长一起判断。",
+          "investmentImpact": "分析／观察：AI 付费转化与传统订阅变化→净新增 ARR／收入组合→利润及估值。对 ADBE 重点看约 3% ARR 指引能否改善、Creativity 是否恢复增长，以及 AI 收入是否抵消核心业务压力；不能由本季营收增长认定 AI 竞争已无影响，也不把指引直接当作未来结果。",
+          "tags": [
+            "ADBE",
+            "AI商业化",
+            "AI-first",
+            "ARR",
+            "Creativity",
+            "订阅",
+            "业绩指引"
+          ],
+          "sources": [
+            {
+              "title": "Adobe｜12/9 原始财报 PDF，含 ARR 与 FY2027 指引",
+              "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-pm-macro-energy-fiscal",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油收跌，拨款法案仍未跨过两院关口",
+          "status": "原油为结算；众院通过不等于拨款已完成立法",
+          "importance": "中",
+          "body": [
+            "12/9 布伦特结算 89.70 美元／桶、跌 1.05 美元（1.16%）；WTI 82.01 美元／桶、跌 0.28 美元（0.34%）。这是早报 EIA 库存发布之后的新结算结果；库存数据本身不重复列作新事件，跌价也不证明霍尔木兹航运风险消失。",
+            "美国众院以 344–74 通过拟将拨款延长至 2027/3/19 的方案，但参院未能推进自己的竞争方案。12/11 周五现有拨款到期风险尚未解除；未核实最终两院通过并签署，不写成已避免停摆。",
+            "本窗口未核实新的美国财政赤字预测、发债规模调整、已生效芯片禁令或关税变化；早报 ASML 回应与拟议条款不重播。Henry Hub／TTF／JKM 未取得可比新增值，未核实新的美伊停火决定。中期选举已结束，追踪选后拨款与正式政策。"
+          ],
+          "whyImportant": "分析：能源价格回落可能缓和通胀压力，而拨款分歧增加政策与数据发布的不确定性；停摆风险和债务违约风险需要区分。",
+          "investmentImpact": "条件链条：战争／货流→油气→通胀→利率→科技估值；财政／发债供给→期限溢价→长端利率。拨款程序并未直接证明发债压力下降。观察实际航运、能源持续性、参院行动和最终签署；不将单日油价下跌直接外推为 Fed 转向降息。",
+          "tags": [
+            "原油",
+            "天然气",
+            "中东",
+            "霍尔木兹",
+            "财政",
+            "政府拨款",
+            "停摆风险",
+            "期限溢价",
+            "政策"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/9 原油结算更新",
+              "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/"
+            },
+            {
+              "title": "Reuters｜众院通过拨款方案、参院竞争方案受阻",
+              "url": "https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-09-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。普通演示与未披露成功率、接管率或客户回报的能力主张不计突破。"
+          ],
+          "whyImportant": "分析：从演示走向可投资的生产能力，需要可靠性与付费回报证据，而不是只看模型名称或融资。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据、精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-am",
       "date": "2026-12-09",
       "period": "am",
