@@ -4,6 +4,206 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-10-am",
+      "date": "2026-12-10",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-10T08:07:00-08:00",
+      "summary": "早报｜覆盖 12/9 18:58–12/10 08:07 PST。CPI 总体环比下降，但核心与住房仍上涨，市场没有因此确认 Fed 转向。台积电 11 月营收同比强增、环比回落；SK hynix 考虑马来西亚后段厂，尚非确定新增晶圆产能。今早 neocloud 股价反应显示 Nscale 项目融资消息向同行传导，相关施工声明补充注明原始日期。油价盘中回升；机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-10-am-macro-cpi",
+          "category": "macro",
+          "title": "宏观 / 市场环境：CPI 环比下降，核心通胀仍未归零；就业信号分化",
+          "status": "12/10 官方数据已公布；利率判断为分析，行情为盘中截面",
+          "importance": "高",
+          "body": [
+            "BLS 11 月 CPI：总指数季调环比 -0.1%、同比 +3.7%；核心环比 +0.2%、同比 +2.9%。汽油环比 -8.6%，是总指数下降的主要因素；住房环比仍涨 0.4%。总 CPI 下降不等于所有价格下降，也不等于核心 PCE 已回到 Fed 目标。",
+            "实际平均时薪环比 +0.3%、同比 -0.7%；名义平均时薪环比 +0.2%。劳工部公布截至 12/5 当周初请失业金 19.3 万、增加 1.2 万，但四周均值降至 19.175 万。单周初请增加不能直接当作就业崩塌。",
+            "路透 09:12 EST（06:12 PST）数据后更新列 2 年美债约 4.83%、上升 4 基点，10 年约 4.97%、上升 3 基点，美元指数约 105.1、上涨 0.5%；为报道截面，非收盘。本窗口未核实新的美国 PPI／PCE 实际值或新的 Fed 决定；昨晚加息与点阵图不重播。"
+          ],
+          "whyImportant": "分析：能源下跌降低当月总通胀，但住房与核心价格仍上涨。名义工资、实际购买力与就业周度波动需要分开，不能据一项数据推断降息。",
+          "investmentImpact": "分析／观察：核心通胀与就业→Fed 路径预期→实际收益率／美元→高估值科技和半导体估值。数据后债券收益率与美元未明显释放宽松信号；这不证明全部股价变化由 CPI 造成。关注后续核心 PCE、工资、信用利差与盈利预期，不把单月汽油跌价外推成持续通缩。",
+          "tags": [
+            "CPI",
+            "核心通胀",
+            "工资",
+            "初请失业金",
+            "Fed",
+            "美债",
+            "美元",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "BLS｜12/10 11 月 CPI 原始发布",
+              "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+            },
+            {
+              "title": "BLS｜12/10 11 月实际工资原始发布",
+              "url": "https://www.bls.gov/news.release/realer.nr0.htm"
+            },
+            {
+              "title": "美国劳工部｜12/10 周度失业金报告",
+              "url": "https://www.dol.gov/ui/data.pdf"
+            },
+            {
+              "title": "Reuters／Investing.com｜12/10 09:12 EST 数据后债汇截面",
+              "url": "https://www.investing.com/news/economy-news/soft-inflation-report-does-little-to-reduce-inflation-concerns-5079646"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-am-ai-neocloud",
+          "category": "ai",
+          "title": "AI / 科技：Nscale 施工融资消息向同行传导，关注订单能否变成算力交付",
+          "status": "今早市场反应为新增；公司施工声明补充核实，非今早首次宣布",
+          "importance": "高",
+          "body": [
+            "路透 12/10 更新报道，CoreWeave、Nebius、Iren 报道时点下跌约 3%–4%，Nscale 股东 Aker 跌约 5%，市场重新关注 AI 数据中心融资风险；这些是盘中价格，非收盘，也不能把全部跌幅归因于一家公司。",
+            "日期校验：Nscale 关于 Monarch Compute Campus 分阶段缩减施工的声明，12/9 下午已被当地媒体直接刊载，早于本期起点，昨晚简报未收录，现补充说明。公司称融资尚未全部落实，预计融资于 2027 Q1 完成后复工；不是立即全场停工，复工时间是预期。"
+          ],
+          "whyImportant": "分析：与 Anyscale 终止收购不同，施工暂停直接涉及算力项目履约时点。融资是否到位，会影响设备采购、交付、上线与下游可用算力。",
+          "investmentImpact": "分析／观察：融资延迟→施工／电力和 GPU 部署延期→收入确认与回款延后→neocloud 及供应链风险溢价。重点看 CRWV、NBIS、IREN、NVDA、Anthropic 相关敞口与融资条款；未核实 Anthropic 合同已取消或 NVIDIA 已签署新担保，不把计划项目金额等同于已发生损失。",
+          "tags": [
+            "Nscale",
+            "Monarch",
+            "Anthropic",
+            "CRWV",
+            "NBIS",
+            "IREN",
+            "NVDA",
+            "AI融资",
+            "交付风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/10 更新，Nscale 融资及同行盘中反应",
+              "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+            },
+            {
+              "title": "WSAZ｜12/9 17:45 EST 原始采访及公司声明，用于核对事件日期",
+              "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-am-semi-tsmc",
+          "category": "semi",
+          "title": "半导体：台积电 11 月营收同比增长 63.5%，环比回落 4.3%",
+          "status": "12/10 公司月度营收；非完整季度财报或盈利指引",
+          "importance": "高",
+          "body": [
+            "台积电公布 11 月合并营收约新台币 5,619.1 亿元，同比 +63.5%、环比 -4.3%。这是新增月度经营数据；同月同比与前月环比的基期不同，不能将环比下降直接等同于 AI 需求反转。"
+          ],
+          "whyImportant": "分析：强劲同比支持整体代工需求仍高，但单月总营收不能拆出 AI、手机或其他终端的贡献，也没有提供毛利与现金流全貌。",
+          "investmentImpact": "分析／观察：订单与产能利用→晶圆交付及营收→季度利润。对 TSM、先进封装和设备链有经营验证价值；观察 12 月营收、季度指引兑现、汇率及产品组合，不从单月增速直接上调整个 AI 产业链盈利，也不将环比回落写成客户取消订单。",
+          "tags": [
+            "TSM",
+            "台积电",
+            "月营收",
+            "晶圆代工",
+            "先进封装",
+            "AI需求"
+          ],
+          "sources": [
+            {
+              "title": "TSMC｜12/10 11 月月营收正式公告",
+              "url": "https://pr.tsmc.com/english/news/3361"
+            },
+            {
+              "title": "SEC｜TSMC 12/10 月营收公告",
+              "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-am-semi-memory",
+          "category": "semi",
+          "title": "半导体：SK hynix 考虑马来西亚后段厂，尚非确定扩产规模",
+          "status": "12/10 公司回应：考虑中；地点、投资额与规模未披露",
+          "importance": "中",
+          "body": [
+            "SK hynix 向路透表示，正考虑在马来西亚建设芯片后段处理设施，以改善生产效率并应对需求及供应链变化；尚未决定具体地点，也未披露投资额或厂区规模。公司口径不能升级为已经批准、已开工或开始量产。"
+          ],
+          "whyImportant": "分析：后段处理布局影响封装测试能力与地域分散，但不能等同于新增 DRAM／NAND 晶圆前段产能，更不能据此认定 HBM 立即供给过剩。",
+          "investmentImpact": "分析／观察：正式资本开支→建设、认证与良率→有效封测供给→成本及利润。对 SK hynix、MU、SNDK 及存储封测链，关注产品类型、客户认证、投产日程和前段晶圆投入；在参数未公布前，不据此下调存储价格或 2027 年盈利预测。",
+          "tags": [
+            "SK hynix",
+            "马来西亚",
+            "后段处理",
+            "封装测试",
+            "HBM",
+            "DRAM",
+            "NAND",
+            "MU",
+            "SNDK"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/10 SK hynix 公司回应及未定事项",
+              "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-considers-chip-back-end-processing-facility-malaysia-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-am-macro-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价盘中回升，地缘与供给压力仍相互制约",
+          "status": "12/10 13:45 UTC 盘中报价；战争、财政与流动性传导为条件分析",
+          "importance": "中",
+          "body": [
+            "路透 12/10 13:45 UTC（05:45 PST）列布伦特 90.38 美元／桶、涨 0.76%，WTI 82.68 美元／桶、涨 0.82%。报道指中东油轮袭击担忧支撑价格，而较多供给与美元走强限制涨幅；这是盘中快照，不取代昨晚结算，也不代表市场确认长期短缺。",
+            "本窗口未核实新的美伊停火、美国军事政策决定、美国财政赤字预测或发债规模调整；昨晚两院拨款分歧不重新当作新事件。Henry Hub／TTF／JKM、期限溢价、信用利差、净资金流及 JGB／日元未取得一致时点可比新增值；不据政策传闻认定已生效。中期选举已结束，继续按选后正式文件追踪财政、贸易、关税和监管。"
+          ],
+          "whyImportant": "分析：能源反弹说明当月 CPI 的汽油回落不能无条件延伸至未来。战争风险溢价与实际供需仍须分开核对。",
+          "investmentImpact": "条件链条：战争／航运→货流及运保→油气→通胀→美债／Fed→科技估值；赤字／发债→期限溢价→长端利率；日本收益率与对冲后回报→潜在资金回流→全球风险资产流动性。本窗口未完整验证这些链条。观察实际货流、后续债券拍卖及信用利差，不把油价单日上涨当作全球流动性收紧的证明。",
+          "tags": [
+            "中东",
+            "原油",
+            "天然气",
+            "通胀",
+            "财政发债",
+            "期限溢价",
+            "JGB",
+            "日元",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/10 13:45 UTC 原油盘中报价与驱动",
+              "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。航展与普通演示、旧研究重述不计生产突破。"
+          ],
+          "whyImportant": "分析：演示可用性不等于长期可靠性或客户付费回报；部署判断需要可比数据。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据、精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本与付费／复购。持续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-pm",
       "date": "2026-12-09",
       "period": "pm",
