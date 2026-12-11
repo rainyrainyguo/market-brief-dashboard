@@ -4,6 +4,174 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-10-pm",
+      "date": "2026-12-10",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-10T19:03:00-08:00",
+      "summary": "晚报｜覆盖 12/10 08:07–19:03 PST。美股收盘普跌，半导体与 neocloud 承压，美债却获避险买盘；美元走强。NVIDIA 提出向区域云交付完整系统并保留所有权的新合规模型，可能改变资金占用与交付安排，仍属公司方案。布伦特与 WTI 结算分化；30 年美债拍卖完成，参院拨款方案仍待表决。机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-10-pm-macro-close",
+          "category": "macro",
+          "title": "宏观 / 市场环境：股市避险升级，美债收益率回落，美元走强",
+          "status": "12/10 美股收盘；债汇为路透晚间报道截面，驱动判断为分析",
+          "importance": "高",
+          "body": [
+            "标普 500 收跌 2.91% 至 7,046.57，纳指跌 3.03% 至 23,334.34，道指跌 3.13% 至 49,148.59；费城半导体指数跌 4.7%，VIX 升至 26.23。新增是收盘风险结果，早报 CPI 与昨日 Fed 决定不重播。",
+            "路透晚间截面：2 年美债收益率 4.763%、下降 1.7 基点，10 年 4.919%、下降 1.8 基点；美元指数 105.71、涨 1.07%，美元／日元 161.59。债券在早段收益率上行后转获避险买盘，不沿用早报盘中值。"
+          ],
+          "whyImportant": "分析：本轮抛售同时涉及利率路径、AI 融资与公司风险，不能仅用 CPI 或单一新闻解释。股票跌而美债涨，说明增长与风险溢价担忧也在交易，不能机械写成“鹰派→长端收益率必涨”。",
+          "investmentImpact": "分析／观察：美元走强与股票风险溢价上升，可能抵消无风险利率回落对科技估值的支持。关注盈利下修、企业融资成本、信用利差及赎回压力；本窗口未核实新的 PPI／PCE、就业／工资正式数据或 Fed 决定，不将市场加息押注当作政策已实施。",
+          "tags": [
+            "风险偏好",
+            "美股收盘",
+            "SOX",
+            "VIX",
+            "美债",
+            "Fed预期",
+            "美元",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/10 美股收盘与行业表现",
+              "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+            },
+            {
+              "title": "Reuters／Euronext｜12/10 晚间全球股债汇更新",
+              "url": "https://live.euronext.com/en/financial-news/stocks-sell-ai-shares-bonds-get-safe-haven-bid"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-pm-semi-nvidia",
+          "category": "semi",
+          "title": "半导体：NVIDIA 拟保留区域云系统所有权，交付与资本模式值得重估",
+          "status": "12/10 黄仁勋准备陈述中的公司计划；非已生效新法规",
+          "importance": "高",
+          "body": [
+            "黄仁勋 12/10 准备陈述提出：面向区域云服务商交付完整集成系统，由 NVIDIA 在整个使用寿命内保留所有权；配合定期实地检查、Fleet Intelligence 核验 GPU 身份与位置，并要求披露终端用户、取得必要商务部许可。",
+            "陈述称拟立即与美国政府协调，仅在该框架下向区域云提供 Vera Rubin。适用对象是区域云，不应扩大为所有大型云客户；没有披露定价、租赁会计分类或收入确认细则。NVDA 当日收跌 5.5%，不能把全部跌幅归因于这一个方案。"
+          ],
+          "whyImportant": "分析：所有权、使用权与终端审查安排，可能改变区域云采购、转售及融资抵押的可行性。公司希望减少转移风险，但方案能否执行、监管是否认可仍需后续文件。",
+          "investmentImpact": "分析／观察：合规审查→交付与客户准入→资金占用／现金回收→利润与估值。若 NVIDIA 持有更多系统资产，资产负债表、折旧和收入时点可能改变，但尚不能确认具体会计结果。追踪正式合同、客户范围、价格与资本承担；对 NVDA 及区域云，订单金额需结合融资和实际可交付条件判断。",
+          "tags": [
+            "NVDA",
+            "Vera Rubin",
+            "区域云",
+            "出口管制",
+            "系统所有权",
+            "资金占用",
+            "收入确认"
+          ],
+          "sources": [
+            {
+              "title": "黄仁勋｜12/10 准备陈述原文，区域云框架见第 2 页",
+              "url": "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf"
+            },
+            {
+              "title": "Reuters｜12/10 美股收盘及 NVIDIA 表现",
+              "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-pm-ai-financing",
+          "category": "ai",
+          "title": "AI / 科技：融资与项目交付风险扩散，收盘表现出现分化",
+          "status": "收盘价格为新增；Nscale 施工声明属于早报已核实旧进展",
+          "importance": "高",
+          "body": [
+            "CoreWeave 收跌 6.4%、Nebius 跌 9.9%、Caterpillar 跌 7.8%；Broadcom 逆市涨约 2%。新增是最终价格与风险扩散，不把 Nscale 分阶段缩减施工重新当作下午新公告，也不重播昨日 Broadcom 财报。"
+          ],
+          "whyImportant": "分析：neocloud、GPU 与数据中心电力设备受到不同程度重估；Broadcom 的相反表现提醒，不能将全部 AI 供应链视为同一种融资风险。股价变化本身不证明订单已取消。",
+          "investmentImpact": "分析／观察：融资条件→工程与电力进度→GPU 上线→收入、回款及信用风险。关注 CRWV、NBIS、NVDA、CAT 的客户融资、预付款、担保和现金流；评估估值时区分有资金保障的交付与待融资项目，不由同行跌幅直接推导某家公司发生违约。",
+          "tags": [
+            "CRWV",
+            "NBIS",
+            "CAT",
+            "AVGO",
+            "AI融资",
+            "数据中心",
+            "现金流",
+            "订单兑现"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/10 收盘，neocloud、设备与 Broadcom 的表现",
+              "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-pm-macro-energy-fiscal",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油结算分化，长债拍卖完成，拨款仍待参院表决",
+          "status": "原油结算与拍卖已发生；参院程序安排不等于法案通过",
+          "importance": "中",
+          "body": [
+            "布伦特结算 90.18 美元／桶、涨 0.5%；WTI 81.91 美元／桶、跌 0.12%。中东油轮袭击担忧与供给／美元压力并存，不能写成油价全面上涨或确认长期断供。本窗口未核实新的美伊停火或正式军事政策决定。",
+            "财政部 30 年期国债续发行拍卖规模 220 亿美元，最高中标收益率 5.300%，投标倍数 2.57。这是拍卖结果，不是二级市场收盘收益率；仅凭这些数字不能断言需求崩塌或期限溢价已经上升。",
+            "参院转向讨论较窄的众院拨款方案，拟把拨款延至 3 月 19 日，并安排周五程序表决；截至截点未核实参院通过及总统签署。停摆风险未确认解除，谈判变化不等于赤字或发债规模已经下降。",
+            "Henry Hub／TTF／JKM、JGB 收益率、期限溢价、信用利差及净资金流，未取得本窗口一致时点可比新增值；日元变动不证明日本资金已回流。中期选举已经结束，继续按选后正式文件追踪贸易、关税与监管，本窗口未核实需要调整判断的新措施。"
+          ],
+          "whyImportant": "分析：供给和航运风险、财政供给与避险需求会共同影响利率，不宜把单一拍卖、原油基准或汇率变动串成已经发生的完整宏观因果链。",
+          "investmentImpact": "条件链条／观察：战争→货流及运保→油气→通胀→Fed／美债→科技估值；赤字／发债→期限溢价→长端利率；日本收益率及对冲后回报→潜在资金回流→全球风险资产流动性。重点看实际航运、天然气基准、后续发债、拨款表决与日本资金流证据；这些链条本期未全部得到验证。",
+          "tags": [
+            "中东",
+            "原油",
+            "天然气",
+            "美债拍卖",
+            "财政拨款",
+            "期限溢价",
+            "JGB",
+            "日元",
+            "信用利差",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/10 原油结算与中东航运风险",
+              "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/"
+            },
+            {
+              "title": "美国财政部｜12/10 30 年期续发行拍卖结果",
+              "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261210_3.pdf"
+            },
+            {
+              "title": "Reuters｜12/10 参院拨款谈判与周五程序安排",
+              "url": "https://www.reuters.com/legal/government/divided-us-congress-lurches-toward-weekend-government-shutdown-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。窗口外公告、普通演示及旧研究不补作本期新突破。"
+          ],
+          "whyImportant": "分析：机器人投资需要持续生产可靠性与客户经济回报证据；单次成功演示不能推导量产收入或复购。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据量、精细操作、每百次接管、连续运行／恢复、actuator／hand／sensor／battery／reducer 成本及付费／复购。继续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-am",
       "date": "2026-12-10",
       "period": "am",
