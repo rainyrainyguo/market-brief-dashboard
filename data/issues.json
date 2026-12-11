@@ -4,6 +4,190 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-11-am",
+      "date": "2026-12-11",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-11T08:01:00-08:00",
+      "summary": "早报｜覆盖 12/10 19:03–12/11 08:01 PST。原油盘中跌逾 5%，市场交易地缘风险缓和预期，尚非停火或航运恢复。美股早盘芯片与 neocloud 分化；新公布周度资金流显示美股基金流出，但科技基金仍获净流入。OpenAI、Anthropic 已回复欧盟 AI Office 问询，审查尚未结束。Serve 与 T-Mobile 的多年合作及测试延迟指标构成本期机器人新增信号。",
+      "cards": [
+        {
+          "id": "2026-12-11-am-macro-oil",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油跌逾 5%，和平预期不等于战争已经结束",
+          "status": "12/11 12:25 UTC 盘中报价；12/10 政治事件补充核对日期，非今早新投票",
+          "importance": "高",
+          "body": [
+            "路透 12/11 12:25 UTC（04:25 PST）：布伦特 84.87 美元／桶、跌 5.9%，WTI 77.29 美元／桶、跌 5.6%；均为盘中，非结算。报道将地缘风险溢价回落与众院限制对伊战争的决议、以色列更换总理联系起来。",
+            "补充日期校验：众院书记官记录显示 H. Con. Res. 126 于 12/10 17:38 EST（14:38 PST）以 213–208 通过，早于本期起点、昨晚未收录；以色列议会批准 Eisenkot 政府也发生于 12/10。此处补充解释今早价格变化，不将旧投票算作新事件，也不据此认定美军已撤出、停火已生效或霍尔木兹货流正常。"
+          ],
+          "whyImportant": "分析：能源风险溢价回落可能减轻未来通胀压力，但油价也受需求预期影响。若跌价伴随增长担忧，其对科技盈利与估值的作用可能相反。",
+          "investmentImpact": "条件链条／观察：地缘缓和→运保及油价→通胀预期→Fed／美债→科技估值；若实际航运受损或冲突再升级，链条可能逆转。跟踪正式军事决定、实际出口和航运。Henry Hub／TTF／JKM 未取得本窗口一致时点可比新值，不把原油跌幅套用到天然气。",
+          "tags": [
+            "中东",
+            "伊朗",
+            "原油",
+            "战争权力决议",
+            "地缘风险溢价",
+            "天然气",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/11 12:25 UTC 原油盘中与政治背景",
+              "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+            },
+            {
+              "title": "美国众院书记官｜12/10 第 354 次点名表决，核对原始事件时间",
+              "url": "https://clerk.house.gov/Votes/2026354"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-am-semi-ai",
+          "category": "semi",
+          "title": "半导体 / AI：芯片局部反弹，neocloud 未同步修复",
+          "status": "12/11 09:53 EST（06:53 PST）报道中的美股早盘截面；非收盘",
+          "importance": "高",
+          "body": [
+            "路透早盘更新：MU、AVGO 各涨近 4%，NVDA 跌约 0.2%；CRWV、IREN、NBIS 从盘前上涨转为下跌约 5%–7%，DELL 跌 7.2%。同期标普约涨 0.01%、纳指涨 0.17%，并非整个 AI 链同步反弹。",
+            "新增是今早市场分化。昨晚已讲过的 NVIDIA 区域云所有权方案、Nscale 施工融资延迟和 Broadcom 财报不重新算新闻；本窗口未核实这些消息已有新的正式合同、融资落地或监管批准。"
+          ],
+          "whyImportant": "分析：芯片价格反弹与云项目融资压力可以同时存在，说明市场在区分产品需求、客户信用与资本开支执行风险。短线股价不能独立验证订单质量或利润上修。",
+          "investmentImpact": "分析／观察：客户融资与预付款→工程／电力进度→设备交付→收入与回款。对 NVDA、MU、AVGO、DELL 及 neocloud，关注有资金保障的订单、现金回收和客户集中度；不由盘中反弹推断 AI 融资风险已经解除，也不由同行下跌认定违约已发生。",
+          "tags": [
+            "NVDA",
+            "MU",
+            "AVGO",
+            "DELL",
+            "CRWV",
+            "IREN",
+            "NBIS",
+            "AI融资",
+            "订单兑现"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/11 09:53 EST 早盘股价及产业链分化",
+              "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-am-macro-flows",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美股基金流出，科技仍获流入；日元与利率需分时点观察",
+          "status": "周度资金流为今日新报道、统计截至 12/9；行情为已注明时点快照，政策预期非决定",
+          "importance": "高",
+          "body": [
+            "今日公布的 LSEG Lipper 周度统计：截至 12/9，全球股票基金净流出 73.1 亿美元，其中美国股票基金流出 209.2 亿美元；科技行业基金仍净流入 6.3 亿美元，货币市场基金流入 335.6 亿美元。全球总额与美国分项不可相加，亦非昨夜单日资金流。",
+            "路透 12/11 04:51 EST（01:51 PST）更新：10 年美债盘中最低约 4.87%，美元指数约 105.1；为早段截面，非此刻报价或收盘。日本银行日表列 12/11 17:00 JST（00:00 PST）美元／日元 161.23–25，是官方固定时点数据，不能与其他时点直接计算日涨跌。",
+            "路透最新调查预计日本 11 月核心 CPI 同比 2.6%，高于 10 月的 2.2%；这是经济学家预测，实际数据计划 12/18 日本时间公布。BLS 官网确认美国 11 月 PPI 定于 12/15 08:30 EST（05:30 PST）发布，不能把第三方日历误写为今天已经公布。",
+            "参院拨款截至截点仍未核实最终通过及总统签署；延长至 3/19 的方案与程序安排昨晚已讲，不重复计作新政策。本窗口未核实新的美国财政赤字／发债规模调整、CPI／PCE／就业／工资实际数据或 Fed 决定；期限溢价、信用利差、JGB 收益率与日本跨境净资金流没有可比新增值。中期选举已结束，继续追踪选后正式财政、贸易、关税与监管文件。"
+          ],
+          "whyImportant": "分析：美股基金外流与科技基金流入并存，不能概括为所有资金都在退出科技。债券避险买盘、通胀预期与日本政策路径各有时点，不能从日元或单次长债行情直接推断全球流动性。",
+          "investmentImpact": "条件链条／观察：赎回及现金配置→风险承接与估值；赤字／发债→期限溢价→长端利率；日本通胀／收益率及对冲后回报→潜在资金回流→全球风险资产流动性。尚无证据证明日本资金已大规模回流。关注 PPI 实际值、拨款最终表决、信用利差和基金流持续性；市场加息预期不等于新的 Fed 决定。",
+          "tags": [
+            "资金流",
+            "货币市场基金",
+            "美债",
+            "美元",
+            "日元",
+            "JGB",
+            "日本CPI预期",
+            "PPI日程",
+            "财政发债",
+            "期限溢价",
+            "信用利差"
+          ],
+          "sources": [
+            {
+              "title": "Reuters／LSEG Lipper｜12/11 发布、截至 12/9 的周度资金流",
+              "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/"
+            },
+            {
+              "title": "Reuters／MarketScreener｜12/11 04:51 EST 股债汇早段截面",
+              "url": "https://www.marketscreener.com/news/stocks-slide-as-ai-fears-linger-boosting-us-bonds-ce7850d8df81f026"
+            },
+            {
+              "title": "日本银行｜12/11 外汇日表",
+              "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261211.pdf"
+            },
+            {
+              "title": "Reuters／AOL｜12/11 日本核心 CPI 调查，非实际数据",
+              "url": "https://www.aol.com/articles/japan-core-inflation-seen-above-033754000.html"
+            },
+            {
+              "title": "BLS｜PPI 官方发布日程",
+              "url": "https://www.bls.gov/ppi/"
+            },
+            {
+              "title": "Reuters｜12/11 参院拨款待表决状态",
+              "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-am-ai-eu",
+          "category": "ai",
+          "title": "AI / 科技：OpenAI、Anthropic 已回复欧盟问询，审查尚未结束",
+          "status": "12/11 欧委会发言人确认收到回复；非批准、结案或处罚决定",
+          "importance": "中",
+          "body": [
+            "欧委会发言人 Thomas Regnier 12/11 表示，OpenAI 与 Anthropic 已提交对欧盟 AI Office 信息请求的回复，AI Office 正在评估。新增是监管流程推进，不代表产品已经获批，也没有本期已核实的罚款金额或业务禁令。"
+          ],
+          "whyImportant": "分析：回复问询与完成合规审查是不同节点。监管最终如何要求整改，才决定部署节奏与合规成本的实际变化。",
+          "investmentImpact": "分析／观察：监管评估→潜在整改／产品部署安排→企业客户采用与成本→盈利及风险溢价。关注后续正式决定和适用范围；对模型公司及云合作伙伴，目前不足以据此上调或下调收入，也不把正在评估当作欧洲业务受限已发生。",
+          "tags": [
+            "OpenAI",
+            "Anthropic",
+            "欧盟AI Office",
+            "监管问询",
+            "合规成本",
+            "企业AI"
+          ],
+          "sources": [
+            {
+              "title": "Reuters／StreetInsider｜12/11 06:44 EST 欧委会发言人原话报道",
+              "url": "https://new.streetinsider.com/Reuters/Anthropic%2C%2BOpenAI%2Bfiled%2Breplies%2Bto%2BEUs%2Bquestions%2C%2BCommission%2Bspokesperson%2Bsays/27464791.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：Serve 与 T-Mobile 签多年合作，先覆盖 1,700 台",
+          "status": "12/11 08:00 EST（05:00 PST）公司公告；联网规模为计划，延迟指标为公司测试",
+          "importance": "中",
+          "body": [
+            "Serve 与 T-Mobile 宣布多年合作，计划先将 1,700 台配送机器人连接至 T-Mobile 网络，并共同开发、验证远程运营、虚拟监督和网络感知导航。它是具体车队连接合作，未披露合同金额，不能写成新增 1,700 台付费配送订单或全部已经联网。",
+            "公司称，同一 AI 模型、同一 GPU 的比较测试中，边缘计算相对云数据中心使视觉感知延迟降低 45%，准确率不变。公告没有给出绝对延迟、测试样本量或长期 uptime；减少人工干预仍是开发目标，未公布接管率改善或单次配送成本下降。"
+          ],
+          "whyImportant": "分析：具体车队范围与可对照测试，比普通机器人演示更接近部署判断，但通信／感知延迟改善不自动等于自主任务成功率、运营可靠性或经济回报改善。",
+          "investmentImpact": "分析／观察：连接质量及延迟→远程恢复／监督效率→每名运营员可管理机器人数量→单位配送成本。重点跟踪 SERV、TMUS 后续实际联网数量、每百次任务接管、断网恢复、连续运行、每单成本与付费复购。此公告不证明 zero-shot／cross-embodiment、触觉精细操作、数据效率或 actuator／hand／sensor／battery／reducer 成本取得突破；NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 暂无本窗口合格新增指标。",
+          "tags": [
+            "Physical AI",
+            "SERV",
+            "TMUS",
+            "1,700台连接计划",
+            "边缘AI",
+            "视觉感知延迟",
+            "人工接管率",
+            "uptime",
+            "单位经济性"
+          ],
+          "sources": [
+            {
+              "title": "Serve Robotics｜12/11 08:00 EST 多年合作及测试条件原始公告",
+              "url": "https://www.globenewswire.com/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-pm",
       "date": "2026-12-10",
       "period": "pm",
