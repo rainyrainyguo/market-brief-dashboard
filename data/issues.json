@@ -4,6 +4,137 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-12-am",
+      "date": "2026-12-12",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-12T08:06:00-08:00",
+      "summary": "早报｜覆盖 12/11 18:58–12/12 08:06 PST。周末新增以芯片终端合规网络和数据中心投资尽调为主；区分新披露的既往交易与今天新增订单。拨款继续跟踪官方生效确认，不重播周五收盘与已有 Fed 表态。机器人未发现本窗口合格新增，窗口外论文、产品活动和旧部署不补作新闻。",
+      "cards": [
+        {
+          "id": "2026-12-12-am-macro-status",
+          "category": "macro",
+          "title": "宏观 / 市场环境：拨款已有签署报道，官方核实边界仍需保留",
+          "status": "12/12 媒体称已签署；截至截点未取得独立官方签署确认",
+          "importance": "高",
+          "body": [
+            "《华盛顿邮报》12/12 称拨款已签署。当前可读取的白宫 Briefings & Statements 列表，最新签署公告仍为 12/10，未见 H.R.1520 对应公告；Congress.gov 直接页面未能读取。因此将签署列为媒体报道，不把官网列表未更新反推为总统尚未签署，也不据截止时间已过就认定政府已启动停摆。",
+            "昨晚已核实的参院通过、拨款期限与版权局任命条款不重复计作新进展。本期没有核实版权局负责人已经更换、训练版权诉讼已经结案或新增 AI 免责规则实施。",
+            "周六不把周五收盘重新包装成新行情。本窗口未取得原油／Henry Hub／TTF／JKM、美债收益率／期限溢价、JGB／日元、美元、信用利差及净资金流的一致时点可比新值；未核实新的 CPI／PPI／PCE、就业／工资数据或 Fed 加息／降息决定。未核实新的美伊停火、军事政策或霍尔木兹货流恢复决定。"
+          ],
+          "whyImportant": "分析：媒体报道、正式签署记录和实际政府运作状态是不同证据。核实存在时间差时，不宜把短期财政事件风险已解除或已失控当作确定事实；签署本身也不能证明赤字或发债压力下降。",
+          "investmentImpact": "条件链条／观察：财政拨款生效→政府项目及数据发布连续性→短期风险偏好；赤字／发债→期限溢价→长端利率；战争→油气→通胀→美债→科技估值；日本收益率及对冲后回报→潜在资金回流→全球流动性。本窗口未完整验证这些链条。关注签署公告、实际机构运作、航运及信用利差。中期选举已结束，继续以选后正式财政、贸易、关税和监管文件评估高估值科技风险。",
+          "tags": [
+            "拨款签署核实",
+            "财政",
+            "发债",
+            "期限溢价",
+            "中东",
+            "油气",
+            "Fed",
+            "JGB",
+            "日元",
+            "信用利差",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Washington Post｜12/12 签署报道；仅据此标注媒体口径",
+              "url": "https://www.washingtonpost.com/business/2026/12/12/congress-leaves-bigger-budget-fights-2027/"
+            },
+            {
+              "title": "白宫｜本期读取的 Briefings & Statements 公告列表",
+              "url": "https://www.whitehouse.gov/briefings-statements/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-am-semi-compliance",
+          "category": "semi",
+          "title": "半导体：路透新披露 Megaspeed 关联网络，终端审查风险仍未厘清",
+          "status": "12/12 原创调查；历史事实的新披露，含知情人说法，非司法定论",
+          "importance": "高",
+          "body": [
+            "路透根据公司记录、内部消息及知情人采访称，Alice Huang 在 Megaspeed 所述离职日期之后，仍通过上海关联企业参与业务数月；调查识别至少 45 家与她及其家属有关联的中国投资企业与数据中心运营商。关联关系不等于这些企业全部违法。",
+            "路透未能确定她当前仍控制哪些关联企业；NVIDIA、Megaspeed 和上海相关企业未回复该报道的置评请求。新增是业务关联与实际控制线索，不是本期新增出口禁令、已确认罚款或 NVIDIA 合同取消。"
+          ],
+          "whyImportant": "分析：正式股东、职位和实际业务控制可能不同，增加识别最终用户、设备流向及关联交易的难度。对合规框架有效性的判断，需要实际执行与可审计证据，不能仅依赖名义组织结构。",
+          "investmentImpact": "分析／观察：终端及控制关系审查→客户准入／交付时间→收入兑现和法律成本→风险溢价。关注 NVDA、相关服务器／区域云客户后续正式监管文件与可核实合同影响；不把关联企业数量换算为违法订单、收入损失或监管处罚，也不重复将既有系统所有权方案当作新政策。",
+          "tags": [
+            "NVDA",
+            "Megaspeed",
+            "出口合规",
+            "终端用户",
+            "实际控制",
+            "数据中心",
+            "交付风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/12 Alice Huang、Megaspeed 与上海关联业务原创调查",
+              "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-am-ai-skyvault",
+          "category": "ai",
+          "title": "AI / 科技：SoftBank 退出 SkyVault 的报道，把合规尽调带入数据中心投资",
+          "status": "本窗口 WSJ 新披露既往交易；知情人报道，Reuters 尚未独立核实",
+          "importance": "中",
+          "body": [
+            "《华尔街日报》本窗口报道，SoftBank 买入数据中心企业 SkyVault 后，因担忧其与前 Megaspeed 高管 Alice Huang 的潜在联系而很快卖出；路透转述时明确尚未独立核实。不能把报道的新披露日期当成交易刚在今天完成。",
+            "未取得交易金额、确定亏损、项目取消量或新融资条款的可核实数字，也不能由潜在联系直接认定 SkyVault 违法。"
+          ],
+          "whyImportant": "分析：数据中心投资风险除了电力、建设和客户需求，还包括合作方身份、实际控制、监管及声誉风险。尽调结果可能改变资本是否愿意继续参与。",
+          "investmentImpact": "分析／观察：合作方尽调→投资／融资可得性→项目建设与设备采购→回款和估值。关注 SoftBank 及 AI 数据中心链正式披露的敞口与合同变化；目前不足以推断 SoftBank 全面退出 AI，或把一项既往交易等同于整个产业融资冻结。",
+          "tags": [
+            "SoftBank",
+            "SkyVault",
+            "数据中心",
+            "合规尽调",
+            "AI融资",
+            "声誉风险",
+            "报道待核实"
+          ],
+          "sources": [
+            {
+              "title": "WSJ｜本窗口首次披露 SoftBank 与 SkyVault 交易背景",
+              "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e"
+            },
+            {
+              "title": "Reuters｜12/12 转述 WSJ 并注明未独立核实",
+              "url": "https://www.reuters.com/business/media-telecom/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-2026-12-12/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无本窗口合格新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。检索到的近期论文、活动和部署汇总，原始发布早于本期或缺乏新增经营指标，不按转载日期计作新突破。"
+          ],
+          "whyImportant": "分析：论文实验成功率、单次付费演示、车队合作和持续商业运营的证据层级不同；可扩张的投资逻辑仍需可靠性与客户经济回报。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据、触觉／力控精细操作、每百次接管、连续运行及恢复、actuator／hand／sensor／battery／reducer 成本与付费复购。继续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-pm",
       "date": "2026-12-11",
       "period": "pm",
