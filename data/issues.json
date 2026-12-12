@@ -4,6 +4,190 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-11-pm",
+      "date": "2026-12-11",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-11T18:58:00-08:00",
+      "summary": "晚报｜覆盖 12/11 08:01–18:58 PST。油价结算下跌约 6%，美债收益率回落，但 Fed 官员仍支持继续加息；这不是政策转向。参院以 82–14 通过临时拨款法案并送交总统，版权局任命条款可能影响 AI 监管环境，签署尚未核实。半导体收盘反弹，neocloud 继续下跌，融资风险未同步修复。机器人没有超出早报的新合格指标。",
+      "cards": [
+        {
+          "id": "2026-12-11-pm-macro-fed",
+          "category": "macro",
+          "title": "宏观 / 市场环境：长债收益率回落，Fed 官员仍偏鹰",
+          "status": "12/11 官员新表态与晚间行情；概率为市场定价，非新利率决定",
+          "importance": "高",
+          "body": [
+            "Waller 今日解释，他支持本周加息 25 基点而非要求更大幅度，是因为预测已传递 2027 年再加息两至三次的偏鹰信号；Cook 今日表示仍需两至三次加息。新增是会后官员的解释与倾向，不是今天再次加息，也不是保证的政策路径。",
+            "路透晚间列 CME FedWatch：1 月至少加息 25 基点的概率 80.4%，上一交易日为 75.8%。同期报道中 10 年美债收益率下行 4.8 基点至 4.881%；美元指数跌 0.19% 至 105.49，美元／日元 161.38。均为报道截面，不与早报不同时间报价直接计算涨跌。",
+            "本窗口未核实新的 CPI／PPI／PCE、就业／工资实际数据。期限溢价、信用利差、JGB 收益率及日本跨境资金流未取得可比新增值；早报周度基金流不重复当作下午资金流。"
+          ],
+          "whyImportant": "分析：油价回落和债券避险需求可以压低长端收益率，同时市场仍上调短端加息概率。长债上涨不能自动解释为 Fed 即将降息，也不能仅凭名义收益率变动推断期限溢价下降。",
+          "investmentImpact": "分析／观察：服务通胀及工资→Fed 路径→实际利率／美元→科技估值；盈利和融资风险溢价仍可能抵消长端回落的支持。日本收益率及对冲后回报→潜在资金回流→全球流动性，这条链尚无新资金流证据验证。观察后续官方通胀数据、实际收益率、信用利差及日本政策，不把单日反弹当作流动性全面转松。",
+          "tags": [
+            "Fed",
+            "Waller",
+            "Cook",
+            "加息预期",
+            "美债",
+            "美元",
+            "日元",
+            "JGB",
+            "期限溢价",
+            "信用利差",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters／Investing.com｜12/11 Waller 会后政策解释",
+              "url": "https://www.investing.com/news/economy-news/feds-waller-says-he-supported-quarterpoint-hike-with-projections-sending-the-right-hawkish-signal-5082601"
+            },
+            {
+              "title": "Reuters／MarketScreener｜12/11 15:46 EST Cook 政策表态",
+              "url": "https://www.marketscreener.com/news/fed-s-cook-says-central-bank-has-more-rate-hikes-ahead-of-it-ce7850d9d888f421"
+            },
+            {
+              "title": "Reuters｜12/11 晚间 FedWatch 与债汇截面",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-pm-ai-funding-copyright",
+          "category": "ai",
+          "title": "AI / 科技与财政：参院通过临时拨款，版权局任命条款进入待签署阶段",
+          "status": "参院最终通过 82–14 并送交总统；截至截点未核实签署生效",
+          "importance": "高",
+          "body": [
+            "参院 12/11 晚以 82–14 通过 H.R.1520 并送交总统；这比早报的待表决状态前进一步。法案将多项联邦拨款延至 2027 年 3 月 19 日，另含军事建设／退伍军人事务与立法部门全年拨款。最终通过与较早的 85–14 结束辩论程序票不同。",
+            "政府原拨款截止时点为美东 12/12 00:01（太平洋时间 12/11 21:01）。截至本期截点，已核实的是送交总统，未核实签署，因此不宣称停摆风险已最终消除。",
+            "原始文本第 211 节纳入 H.R.10204；其中版权局负责人拟改由总统任命、参院确认。新增是随拨款法案获参院最终通过，并非版权局已更换负责人。该人事条款本身也不等于 AI 训练获得普遍免责或现有侵权诉讼结案。"
+          ],
+          "whyImportant": "分析：拨款降低近期政府运作中断的概率；版权机构任命权变化则可能影响未来指导意见和政策取向。前者是短期事件风险，后者可能影响模型公司的长期训练、授权和诉讼成本，尚须观察生效及后续执行。",
+          "investmentImpact": "分析／观察：签署／拨款→政府项目与数据发布连续性→短期风险偏好；机构任命→版权政策取向→训练授权及法律成本→模型公司和内容公司的估值。可能受影响者包括 OpenAI、Anthropic、云合作伙伴及出版／媒体版权方，方向和金额未定。中期选举已结束，按选后正式文件追踪财政、贸易、关税和监管。延长拨款不等于赤字减少或发债压力解除；赤字／发债→期限溢价→长端利率仍需另行验证。",
+          "tags": [
+            "参院拨款",
+            "H.R.1520",
+            "82–14",
+            "待签署",
+            "版权局",
+            "AI训练",
+            "OpenAI",
+            "Anthropic",
+            "财政发债",
+            "政策风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/11 参院最终通过并送交总统",
+              "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/"
+            },
+            {
+              "title": "Reuters｜拨款期限为美东 12/12 00:01，报道 12/11 20:59 EST",
+              "url": "https://www.marketscreener.com/news/us-senate-passes-stopgap-bill-to-avert-weekend-government-shutdown-ce7850d9db8afe21"
+            },
+            {
+              "title": "AP｜临时拨款与全年拨款范围",
+              "url": "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74"
+            },
+            {
+              "title": "GovInfo｜H.R.1520 众院修正案原文，第 211 节",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/pdf/BILLS-119hr1520eah.pdf"
+            },
+            {
+              "title": "GovInfo｜H.R.10204 纳入条款原文，版权局任命见第 15–16 页",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10204eh/pdf/BILLS-119hr10204eh.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-pm-semi-close",
+          "category": "semi",
+          "title": "半导体 / AI：SOX 反弹 4.2%，neocloud 收盘仍承压",
+          "status": "12/11 美股收盘；涨跌为市场结果，非经营指引",
+          "importance": "高",
+          "body": [
+            "标普收涨 0.28% 至 7,066.17，纳指涨 1.09% 至 23,587.96，道指跌 0.31% 至 48,993.88。SOX 收涨 4.2%，NVDA 涨 1.4%；IREN 跌 12%、CRWV 跌 7%、NBIS 跌 6.6%。新增是收盘结果，取代早报盘中快照。",
+            "芯片与 neocloud 的分化延续，但不能据股价变化认定订单取消、融资已经违约或需求全面反转。Nscale 施工、NVIDIA 区域云系统所有权及 Broadcom 财报没有本期已核实的进一步合同／融资进展，不重播旧事件。"
+          ],
+          "whyImportant": "分析：算力需求预期与项目融资可行性正在被分开定价。供应商反弹并未使高融资依赖的云项目同步恢复，市场仍要求交付与现金流证据。",
+          "investmentImpact": "分析／观察：客户融资及担保→工程、电力与 GPU 交付→上线收入→回款。对 NVDA、MU、AVGO 及 CRWV／IREN／NBIS，重点核对有资金保障的订单、客户集中度、资本承担与现金回收；不因单日 SOX 反弹上调整个 AI 链盈利预测，也不把 neocloud 跌幅当作已发生信用损失。",
+          "tags": [
+            "SOX",
+            "NVDA",
+            "MU",
+            "AVGO",
+            "CRWV",
+            "IREN",
+            "NBIS",
+            "AI融资",
+            "交付风险",
+            "现金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/11 美股收盘、半导体及 neocloud 表现",
+              "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-pm-macro-oil",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油结算下跌约 6%，需求与地缘风险需分开",
+          "status": "12/11 结算价为新增；早报已解释的政治事件不重复计作新消息",
+          "importance": "中",
+          "body": [
+            "布伦特结算 84.77 美元／桶、跌 6%；WTI 77.20 美元／桶、跌 5.75%。这些是结算，替换早报的盘中值。路透收盘报道同时提到库存上升、美国经济放缓担忧与中东风险溢价回落，不能把跌价全部归为和平预期。",
+            "未核实本窗口有美伊正式停火、美军已经撤出或霍尔木兹货流恢复的新决定；众院反战决议与以色列政府更替已在早报核对日期，不再列作新事件。Henry Hub／TTF／JKM 未取得本窗口一致基准和时点的新值，不把油价跌幅套用到天然气。"
+          ],
+          "whyImportant": "分析：供给风险溢价下降与需求变弱都能压低油价，但对股票盈利含义不同。能源成本缓解可以支持部分行业利润，需求放缓却可能压低收入。",
+          "investmentImpact": "条件链条／观察：战争及航运→货流／运保→油气→通胀→美债／Fed→科技估值；若跌价反映增长走弱，还需加入盈利下修和信用利差。关注真实出口、运保、库存、天然气分区基准与核心服务通胀；本期官员表态并不支持直接从油价下跌推断降息。",
+          "tags": [
+            "原油结算",
+            "布伦特",
+            "WTI",
+            "伊朗",
+            "航运",
+            "天然气",
+            "需求风险",
+            "通胀",
+            "Fed"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/11 原油结算及库存、增长和地缘因素",
+              "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无超出早报的合格新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。Serve／T-Mobile 合作与测试指标早报已完整说明，未核实进一步实际联网或运营指标，不重复计数；普通演示与旧研究不补作新突破。"
+          ],
+          "whyImportant": "分析：合作公告、测试中的延迟改善和实际运营回报属于不同证据层级；投资判断仍需要生产可靠性、人工成本及客户付费数据。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据量、精细操作、每百次接管、连续运行与恢复、actuator／hand／sensor／battery／reducer 成本及付费复购。继续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-am",
       "date": "2026-12-11",
       "period": "am",
