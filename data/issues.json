@@ -4,6 +4,163 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-12-pm",
+      "date": "2026-12-12",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-12T19:05:00-08:00",
+      "summary": "晚报｜覆盖 12/12 08:06–19:05 PST。白宫已正式确认 H.R.1520 于 12/12 签署，早报的官方核实疑点解除；短期拨款风险下降，不等于赤字或发债压力消失。G20 前贸易消息仍以拟签协议与谈判表态为主，未确认新的中美安排或对墨新增关税。英国拟推动 AI 治理磋商，尚非生效规则。半导体经营与机器人指标暂无合格实质新增，不重播周五行情。",
+      "cards": [
+        {
+          "id": "2026-12-12-pm-macro-funding",
+          "category": "macro",
+          "title": "宏观 / 市场环境：白宫正式确认拨款法案签署，核实疑点解除",
+          "status": "12/12 白宫正式签署公告；已发生政策变化",
+          "importance": "高",
+          "body": [
+            "白宫正式公告确认，特朗普于星期六 12 月 12 日签署 H.R.1520：为立法部门、军事建设及退伍军人事务提供 FY2027 全年拨款，其他联邦机构临时拨款延至 2027 年 3 月 19 日。新增是取得官方签署确认，更新早报“尚未取得独立官方确认”的状态；签署日期以白宫的 12/12 为准。",
+            "参院票数、法案既有内容与版权局任命条款此前已说明，不再重播。本窗口未核实版权局负责人已更换、新的 AI 训练免责规则或版权诉讼结果；法案生效不能替代这些后续事实。",
+            "周末未取得原油／Henry Hub／TTF／JKM、美债收益率／期限溢价、JGB／日元、美元、信用利差与净资金流的一致时点可比新值；未核实新的 CPI／PPI／PCE、就业／工资实际数据或 Fed 决定。未核实新的美伊停火、正式军事政策或霍尔木兹货流恢复决定；周五行情与官员表态不重新计作本期消息。"
+          ],
+          "whyImportant": "分析：签署确认降低近期政府运作中断的事件风险，但大部分机构仍需在下一拨款期限前重新谈判。短期运作连续性改善，不等于长期财政可持续性改善。",
+          "investmentImpact": "条件链条／观察：拨款生效→政府项目及数据发布连续性→短期风险偏好；赤字／发债→期限溢价→长端利率；战争→油气→通胀→美债→科技估值；日本收益率及对冲后回报→潜在资金回流→全球流动性。后面三条链本窗口没有完整新增证据验证。关注后续预算、发债、航运与信用利差；中期选举已结束，继续按选后正式财政、贸易及监管文件判断高估值科技风险。",
+          "tags": [
+            "拨款已签署",
+            "H.R.1520",
+            "3月19日",
+            "财政发债",
+            "期限溢价",
+            "中东",
+            "油气",
+            "Fed",
+            "JGB",
+            "日元",
+            "信用利差"
+          ],
+          "sources": [
+            {
+              "title": "白宫｜12/12 H.R.1520 签署生效正式公告",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-pm-macro-trade",
+          "category": "macro",
+          "title": "宏观 / 市场环境：G20 贸易预告增加，拟签协议与新增关税须分开",
+          "status": "12/12 美方计划与谈判表态；协议尚待签署，未确认新增关税税率",
+          "importance": "高",
+          "body": [
+            "美国官员 12/12 表示，特朗普拟在随后 G20 峰会期间与越南签署贸易协议；与印度的谈判可能宣布实质性完成。美方同时预计此次中美元首会晤不会宣布新的中美安排。这些分别是计划和预期，不是已签文本、已生效税率或出口管制放松。",
+            "路透周六更新称，美墨峰会期间达成临时贸易协议的可能性不高，墨方反对美方对其产业政策的解释。日期校验：USTR 原始 301 调查认定日期是 12/11，不能把它当作今天新增认定；官方明确拟于以后提出应对措施，尚未公布本轮新增关税税率。"
+          ],
+          "whyImportant": "分析：贸易谈判进度可能影响供应链成本与风险溢价，但签署、具体产品清单、原产地规则和生效日期决定实际经营影响。单国谈判进展不能外推为全球贸易全面缓和。",
+          "investmentImpact": "条件分析／观察：关税及原产地规则→跨境零部件／整机成本→需求和毛利→科技估值；若推高通胀，还会经 Fed 与美债传导。对电子组装、服务器、汽车及相关芯片链，先核对最终文本、税则、豁免和执行日期，再评估公司敞口。对 NVDA、AMD、TSM、ASML 等，不将越南贸易预告解释为对华芯片限制已取消。",
+          "tags": [
+            "G20",
+            "越南",
+            "印度",
+            "中美贸易",
+            "墨西哥",
+            "301调查",
+            "关税预期",
+            "原产地规则",
+            "电子供应链"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/12 美越拟签、印度谈判及中美会晤预期",
+              "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/"
+            },
+            {
+              "title": "Reuters｜12/12 更新，美墨谈判与墨方回应",
+              "url": "https://www.reuters.com/business/autos-transportation/us-calls-mexicos-manufacturing-practices-unreasonable-actionable-under-trade-2026-12-12/"
+            },
+            {
+              "title": "USTR｜原始日期 12/11：301 可采取行动认定，措施以后提出",
+              "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-pm-ai-governance",
+          "category": "ai",
+          "title": "AI / 科技：英国拟借 G20 推动治理磋商，尚非新的强制规则",
+          "status": "12/13 00:02 UTC（12/12 16:02 PST）路透报道；未来议程与政策意向",
+          "importance": "中",
+          "body": [
+            "英国首相发言人表示，将利用迈阿密 G20 推进 AI 治理讨论，并为英国接任主席国后推动下一年的共识争取支持。目标包括保持人类对 AI 的控制；本期新增是峰会磋商方向，不是英国或 G20 已通过全球 AI 管制协议。",
+            "英国已有安全标准草案属于此前进展，不重新计作本期发布；未核实本窗口有新的强制评测门槛、模型部署禁令或全球统一执行日期。"
+          ],
+          "whyImportant": "分析：国际治理磋商可能影响未来评测、披露及部署要求，但自愿草案、政治共识和具有约束力的法律处于不同阶段。",
+          "investmentImpact": "条件分析／观察：后续明确规则→评测／披露和合规成本→模型上线及企业采用节奏→盈利与风险溢价。关注 OpenAI、Anthropic、Google／Gemini、Meta 及云合作伙伴的实际适用范围；在文本和执行机制未定前，不据峰会议程直接调整收入或认定监管成本已经上升。",
+          "tags": [
+            "G20",
+            "AI治理",
+            "英国",
+            "政策意向",
+            "模型评测",
+            "合规成本",
+            "企业AI"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/13 00:02 UTC 英国 G20 AI 议程及发言人表态",
+              "url": "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-12-pm-semi",
+          "category": "semi",
+          "title": "半导体：暂无本窗口合格经营新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实足以改变经营判断的新订单、量产、资本开支、合同取消或出口许可决定。早报已讲的 Megaspeed 关联网络与 SoftBank／SkyVault 报道没有核实到进一步正式处罚、可量化损失或融资落地；周五股价、既有财报及旧研究不重播。"
+          ],
+          "whyImportant": "分析：媒体调查、法律风险与实际订单／现金流变化需要分别验证。没有经营新增时，不把重复报道升级成盈利修正依据。",
+          "investmentImpact": "观察清单：NVDA／AMD 的客户准入、交付及回款；TSM 的营收与产能；MU／SK hynix／SNDK 的定价、库存、资本开支与有效供给；AVGO 的客户资金保障和订单兑现。暂无本期证据支持上调或下调整个半导体行业盈利预测。",
+          "tags": [
+            "半导体",
+            "NVDA",
+            "AMD",
+            "TSM",
+            "MU",
+            "SK hynix",
+            "SNDK",
+            "AVGO",
+            "订单兑现"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-12-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无本窗口合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的本窗口新增可比改善。开源技能库、招聘、活动和普通演示，没有新增成功率、可靠性或经济性证据时不计投资突破；旧公告转载不补作新消息。"
+          ],
+          "whyImportant": "分析：代码可用和动作可演示，不等于在真实场景长期可靠运行或产生客户回报；部署判断需要任务、人工与成本的共同证据。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据量、精细操作、每百次接管、连续运行及恢复、actuator／hand／sensor／battery／reducer 成本和付费复购。继续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-am",
       "date": "2026-12-12",
       "period": "am",
