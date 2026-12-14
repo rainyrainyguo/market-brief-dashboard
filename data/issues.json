@@ -4,6 +4,184 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-13-pm",
+      "date": "2026-12-13",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-13T19:05:00-08:00",
+      "summary": "晚报｜覆盖 12/13 08:07–19:05 PST。宏观风险优先：美军否认早报所述五艘油轮触雷说法；特朗普称可能否决限制对伊行动的国防法案，尚非已否决或新进攻命令。油价亚洲开市小幅回升，日本短观走强，但日本央行加息仍是预期。Greer 重申敏感芯片管制立场，Kashkari 对 AI 的乐观看法属于官员判断。机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-13-pm-macro-war",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美军否认触雷说法，特朗普释放国防法案否决信号",
+          "status": "12/13 双方公开表态；船舶事件仍有争议，否决与进攻尚未发生",
+          "importance": "高",
+          "body": [
+            "本期新增核实：CENTCOM 否认伊方关于五艘商船触雷的说法，称国际认可航道没有船舶触雷、主要通行路线已清雷且仍保持畅通。声明在 12/13 的报道中可核对；这更新早报只有伊方说法的状态，但双方陈述不能替代船东、海事机构和实际货流的独立证据。",
+            "特朗普 12/13 在 Doral 对记者表示，若国防授权法案包含限制对伊战争资金使用的条款，他可能否决，并保留进攻选项。路透发布于 12/14 02:12 UTC（12/13 18:12 PST）。这是新的政策风险表态；尚非已行使否决权、限制已生效或新增军事行动已执行。国防授权也不等于实际拨款、支出或即时发债。",
+            "已发生价格：12/14 01:10 UTC（12/13 17:10 PST），Brent 85.42 美元／桶，上涨 0.8%；WTI 77.71 美元／桶，上涨 0.7%。这是亚洲开市快照，非收盘价，也不能仅凭同期变动认定由触雷声明造成。本窗口未取得可比的新 Henry Hub／TTF／JKM 报价。"
+          ],
+          "whyImportant": "分析：美军否认削弱了将五艘损失直接计入供应缺口的依据，但总统与国会围绕战争权限的分歧仍在，不能据上周政治进展认定战争风险已解除。油价小幅反弹也不足以证明持续性供应冲击。",
+          "investmentImpact": "条件链条／观察：冲突升级→航运／保险与油气成本→通胀→Fed 预期及美债收益率→科技／半导体估值和风险偏好。若油价持续上升且信用利差走阔，高估值板块压力更大；若航运得到独立确认且能源溢价回落，压力可能减轻。继续核对船名、船东与海事通报、通行量、沙特能源设施运行、国防法案最终文本及总统正式行动。",
+          "tags": [
+            "美伊战争",
+            "霍尔木兹争议",
+            "CENTCOM否认",
+            "否决意向",
+            "国防授权",
+            "原油",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Shafaq｜12/13 23:02 UTC 报道并嵌入 CENTCOM 否认声明",
+              "url": "https://www.shafaq.com/en/World/CENTCOM-rejects-IRGC-claim-over-five-mined-vessels"
+            },
+            {
+              "title": "Reuters｜特朗普可能否决限制对伊行动的国防法案",
+              "url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/"
+            },
+            {
+              "title": "Reuters｜亚洲开市油价，报价时点 12/14 01:10 UTC",
+              "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-pm-macro-japan",
+          "category": "macro",
+          "title": "宏观 / 市场环境：日本短观走强，关注加息预期与全球资金成本",
+          "status": "12/14 日本已发布调查；BOJ 加息仍待决定，行情为亚洲早盘快照",
+          "importance": "高",
+          "body": [
+            "日本央行 12/14 08:50 JST（12/13 15:50 PST）发布短观：大型制造业景气 DI 从 24 升至 27，超过路透调查预期 26；大型非制造业从 35 升至 36。制造业企业对下一季度的预测降至 23，显示当前景气改善与前景转弱可以同时存在。",
+            "市场及经济学家预期 BOJ 本周五加息 25bp 至 1.5%，这不是已经发生的政策变化。路透亚洲早盘快照：美元指数 105.49、美元／日元 161.39；另一市场综述列美国 10 年期收益率 4.903%、标普期货上涨 0.5%、纳指期货上涨 0.3%。上述为不同快照，不能拼成同一时点因果关系，也不是美股现货收盘。",
+            "本窗口未核实新的美国 CPI／PPI／PCE、就业／工资实际发布、Fed 决定或点阵图变化；未取得可比的新期限溢价、财政赤字／发债安排、日本政府债务规模／JGB 收益率、信用利差及净资金流数据。观察日历沿用早报，不把未发布数据或既有发债计划计作新事实。"
+          ],
+          "whyImportant": "分析：更强的企业景气支持继续正常化的理由，但较弱的前景预测提示紧缩与成本压力；短观不是机器人订单，也不能单独证明日元套利交易已平仓。",
+          "investmentImpact": "条件链条／观察：BOJ 预期及 JGB 收益率／对冲后回报→日本资金配置与潜在回流→全球债券和风险资产流动性；日元升值还可能影响日本设备与零部件出口利润。美国财政赤字／发债压力→期限溢价→长端利率→高估值科技折现率，仍需发行、需求及期限溢价证据验证。观察 BOJ 实际决议、JGB 曲线、日元、跨境资金与美债；不把整个 10 年期收益率视为期限溢价。",
+          "tags": [
+            "日本短观",
+            "BOJ加息预期",
+            "JGB",
+            "日元",
+            "全球流动性",
+            "美债",
+            "美元",
+            "期限溢价",
+            "财政发债",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "BOJ｜12 月短观官方摘要；当前值与企业预测",
+              "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+            },
+            {
+              "title": "Reuters｜短观与 BOJ 加息预期",
+              "url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/"
+            },
+            {
+              "title": "Reuters｜美元及日元亚洲早盘快照",
+              "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/"
+            },
+            {
+              "title": "Reuters｜美债收益率与股指期货亚洲早盘快照",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-pm-semi",
+          "category": "semi",
+          "title": "半导体：Greer 重申敏感芯片管制，贸易缓和不等于技术放行",
+          "status": "12/13 ABC 访谈原文核实；政策立场，未核实本期新增生效规则",
+          "importance": "高",
+          "body": [
+            "ABC 12/13 公开的 This Week 访谈原文中，Greer 明确将非敏感商品贸易合作，与先进芯片的间接销售、走私及远程访问管制分开；即使存在中方反制风险，美方仍以国家安全为由维持管制立场。他同时表示关税会继续定向使用并作调整。新增是这一公开政策立场的原文核实，不是今天新颁布整套芯片规则。",
+            "本窗口未核实美越协议已正式签署、美国对越最终税率已定或对华先进芯片许可已放开。也未核实 NVDA／Megaspeed 出现新增正式处罚、量化合同损失，或半导体重要新订单、量产及资本开支变化。"
+          ],
+          "whyImportant": "分析：一般贸易谈判与敏感技术管制可能沿不同轨道推进。峰会气氛改善不能直接用于上调受限芯片的可服务市场；官员指控或辩护也不是调查结论。",
+          "investmentImpact": "条件分析／观察：远程算力和客户准入限制→数据中心可服务客户／GPU 利用率→订单、回款及融资成本。对 NVDA、AMD 和相关云／服务器链，关注正式许可范围与执行；对 TSM、ASML 及设备链，按实际受限产品与客户敞口判断。中期选举已结束，继续跟踪新国会监督及选后贸易／监管文本；MU／SK hynix／SNDK 的定价和有效供给、AVGO 的订单兑现仍是经营观察项。",
+          "tags": [
+            "芯片出口管制",
+            "远程算力",
+            "Greer",
+            "NVDA",
+            "AMD",
+            "TSM",
+            "ASML",
+            "选后政策",
+            "贸易与安全"
+          ],
+          "sources": [
+            {
+              "title": "ABC｜12/13 This Week 访谈原文：Greer 的出口管制与关税立场",
+              "url": "https://abcnews.com/Politics/week-transcript-12-13-26-rep-jamie-raskin/story?id=138876731"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-pm-ai",
+          "category": "ai",
+          "title": "AI / 科技：Kashkari 对 AI 保持乐观，但不构成估值或融资背书",
+          "status": "12/13 访谈观点；不是 FOMC 新决定或公司经营数据",
+          "importance": "中",
+          "body": [
+            "Kashkari 周日认为 AI 并非全面泡沫，但承认短期错投风险。这是官员判断，不是对个股价格、数据中心债务安全或回报率的认证。",
+            "本窗口未核实足以改变盈利判断的模型商业部署、客户合同或财务指引新增；普通访谈观点与旧融资／建设报道不重复计为订单。"
+          ],
+          "whyImportant": "分析：技术具有长期生产率价值，与某些资本开支项目可能回报不足并不矛盾。对行业有信心，也不能替代对融资来源和现金流的核验。",
+          "investmentImpact": "分析／观察：乐观表态可能影响情绪，持续估值仍需付费采用、续费、推理单位成本、资本开支回报、建设进度与融资条款支撑。关注 Google／Gemini、OpenAI、Anthropic、Meta 及云合作伙伴；不将该观点解释为 Fed 将为 AI 股下跌降息或兜底。",
+          "tags": [
+            "AI",
+            "Kashkari观点",
+            "生产率",
+            "资本开支回报",
+            "融资风险",
+            "估值"
+          ],
+          "sources": [
+            {
+              "title": "CBS｜12/13 Kashkari 访谈原文",
+              "url": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/"
+            },
+            {
+              "title": "Reuters｜12/13 Kashkari 对 AI 泡沫与短期错投的判断",
+              "url": "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无本窗口合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "未核实本窗口 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、human intervention rate／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。展会预告、普通演示、旧研究与部署数据库刷新不计作新订单或可靠性突破。"
+          ],
+          "whyImportant": "分析：实验成功、出货和付费持续使用是不同证据；没有任务、人工接管及成本指标时，不能据演示或计划推导客户回报。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据量、精细操作成功率、每百次接管、连续运行与恢复、actuator／hand／sensor／battery／reducer 成本、付费部署与复购。覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持机器人盈利预测调整。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "接管率",
+            "uptime",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-am",
       "date": "2026-12-13",
       "period": "am",
