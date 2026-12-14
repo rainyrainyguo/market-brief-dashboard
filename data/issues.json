@@ -4,6 +4,225 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-14-am",
+      "date": "2026-12-14",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-14T08:09:00-08:00",
+      "summary": "早报｜覆盖 12/13 19:05–12/14 08:09 PST。宏观优先：Petronet 披露 2027 年卡塔尔 LNG 交付量较合同削减三分之一，科威特再现袭击说法；油价、美元和利率预期仍约束科技估值。中方回应量子与半导体出口管制，具体反制未定。NVDA 入股印度算力企业；ClickHouse 完成融资，Anthropic 面临解禁。机器人无本窗口合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-14-am-macro-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：LNG 合同供给缺口延至 2027 年，科威特再现袭击说法",
+          "status": "12/14 公司供给披露及冲突方声明；未来交付计划，不等于已实现货流",
+          "importance": "高",
+          "body": [
+            "按路透对 Petronet 12/14 交易所公告的报道，QatarEnergy 的 2027 年交付安排较年度合同量削减三分之一：原约 750 万吨，对应约 500 万吨；原因是生产设施受损，不可抗力仍持续。Petronet 尚难估计具体财务影响。这是供给安排的新披露，不是今天新发生的设施损坏。",
+            "另一篇路透报道所称明年对部分客户“增供”，是相对今年严重受扰的交付水平；减供三分之一则相对合同量，基期不同。其他客户增供安排部分来自匿名知情人士，QatarEnergy 未回应，不能据此认定全球 LNG 供应减少三分之一或全面恢复。",
+            "伊方 12/14 称打击了科威特 Ali Al Salem 基地的美军无人机通信中心；科威特军方称正在应对敌对无人机威胁。设施毁伤未取得独立确认。14:17 UTC（06:17 PST）油价快照：Brent 85.48 美元／桶，涨 0.8%；WTI 78.03 美元／桶，涨 1.1%，均非收盘价。"
+          ],
+          "whyImportant": "分析：可量化的明年合同缺口，比单纯冲突表态更接近企业采购与能源成本。相对今年改善仍可能低于正常合同量；补购需求、运输与保险费用可能让能源风险延续至下一年度。",
+          "investmentImpact": "条件链条／观察：战争及设施／航运受损→LNG 替代采购、油气与电力成本→通胀和 Fed 预期→美债收益率→高估值科技／半导体折现率；能源成本也可能直接影响数据中心和制造毛利。不能由油价上涨直接断定所有环节已兑现。关注实际装船、合同恢复、Henry Hub／TTF／JKM 可比报价及电力采购；本窗口未取得统一时点的新天然气价格。昨晚的五艘触雷争议与总统否决意向不重复计作新增。",
+          "tags": [
+            "卡塔尔LNG",
+            "Petronet",
+            "2027合同量",
+            "不可抗力",
+            "科威特",
+            "毁伤待核实",
+            "原油",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/14 Petronet：2027 年合同 LNG 供应削减三分之一",
+              "url": "https://www.reuters.com/business/energy/qatarenergy-cut-gas-supply-petronet-by-third-2027-2026-12-14/"
+            },
+            {
+              "title": "Reuters｜部分客户明年增供预期；匿名消息与合同基期须区分",
+              "url": "https://www.reuters.com/world/middle-east/qatar-tells-some-asian-european-buyers-that-lng-flows-will-increase-2027-sources-2026-12-14/"
+            },
+            {
+              "title": "Reuters｜伊方称袭击科威特基地；科军方称应对无人机威胁",
+              "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/"
+            },
+            {
+              "title": "Reuters｜12/14 14:17 UTC 油价快照",
+              "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-am-macro-rates",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美元走强、科技股反弹，利率与流动性仍是约束",
+          "status": "12/14 盘中行情；Fed 加息概率属于市场定价，非新政策决定",
+          "importance": "高",
+          "body": [
+            "路透 10:17 ET（07:17 PST）快照：标普 500 涨 0.66%、纳指涨 1.07%、SOX 涨约 1.5%。另一外汇快照显示美元指数 105.78、涨约 0.3%，美元／日元约 161.9。行情来自不同快照，不能拼成同一时点因果关系，也不是收盘表现。",
+            "MarketWatch 14:22 UTC（06:22 PST）报道美国 10 年期收益率约 4.87%、下行约 3bp，2 年期约 4.75%。路透上午报道引述 CME 的 1 月加息概率约 85%；这与其他时点概率不可直接混比，不是 Fed 已决定加息。油价、短端政策预期与长端收益率方向并非必然同步。",
+            "本窗口未核实新的美国 CPI／PPI／PCE、就业／工资实际发布或点阵图变化；未取得一致时点可比的 JGB 新值、期限溢价、信用利差、净资金流及新财政／发债压力数据。昨晚已发布的日本短观与 BOJ 加息预期不重播；PPI 等待发布，不用预测替代实际值。"
+          ],
+          "whyImportant": "分析：股票修复可以与强美元、较高的政策利率预期并存。单日反弹不足以证明 AI 融资风险消失；长端利率还受增长、通胀与国债供求共同影响。",
+          "investmentImpact": "条件链条／观察：美国赤字及发债→国债需求与期限溢价→长端利率→科技估值；日本政府债务、JGB 收益率及对冲后回报→潜在资金回流→全球风险资产流动性。日元此刻走弱不能证明资金已经回流或套利已经平仓。继续核对美债拍卖、期限溢价、JGB 曲线、日元、信用利差与跨境资金；中期选举已结束，按选后正式财政、关税与监管文件调整风险判断。",
+          "tags": [
+            "盘中反弹",
+            "美元",
+            "日元",
+            "美债",
+            "Fed市场定价",
+            "JGB",
+            "全球流动性",
+            "期限溢价",
+            "财政发债",
+            "信用利差"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/14 10:17 ET 美股与芯片股盘中快照",
+              "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+            },
+            {
+              "title": "Reuters｜12/14 美元与日元快照",
+              "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/"
+            },
+            {
+              "title": "MarketWatch｜12/14 14:22 UTC 美债收益率快照",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-last-week-oracle-results-on-tap/card/treasury-yields-edge-lower-after-last-week-s-drops-0ugKuROstywziETIwQmg"
+            },
+            {
+              "title": "Reuters｜上午 CME 加息概率快照；属于市场定价",
+              "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-am-semi-controls",
+          "category": "semi",
+          "title": "半导体：中国回应量子与半导体出口管制，尚未公布具体反制",
+          "status": "12/14 商务部正式回应；美国规则发布于 12/11，反制措施未落地",
+          "importance": "高",
+          "body": [
+            "中国商务部 12/14 21:00 北京时间（05:00 PST）表示，将评估美国对量子、半导体四类相关物项新增出口管制的影响，并采取必要措施维护权益。本期新增是中方正式回应；美方规则发布日为 12/11，不能写成今天新颁布。",
+            "截至截稿，该回应未列出新的反制产品清单、税率或执行日期。一般贸易谈判进展也不等于先进芯片或量子技术许可放开；未核实美越协议签署与最终美国对越税率的新落地文本。"
+          ],
+          "whyImportant": "分析：G20 期间贸易合作与技术安全限制可能并行；“必要措施”的政策信号会影响风险溢价，但不等于已经发生可量化的订单损失。",
+          "investmentImpact": "条件分析／观察：许可及后续反制范围→受限产品、客户与交付→收入／毛利和供应链替代。对 NVDA、AMD、TSM、ASML 及相关设备／软件企业，按正式物项、豁免与客户敞口判断；不把四类物项回应泛化为全部 GPU 禁运。关注 BIS 文本、商务部后续措施与公司披露，暂无依据直接调整全行业盈利。",
+          "tags": [
+            "中国商务部",
+            "量子",
+            "半导体出口管制",
+            "反制意向",
+            "G20",
+            "NVDA",
+            "AMD",
+            "TSM",
+            "ASML"
+          ],
+          "sources": [
+            {
+              "title": "中国商务部｜12/14 21:00 正式答记者问；美方规则日期为 12/11",
+              "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_918a14a120f246fd8a63bbf8f20200df.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-am-semi-nvda",
+          "category": "semi",
+          "title": "半导体 / 算力：NVDA 入股印度 LTN Compute，融资支持与销售须分开",
+          "status": "12/14 L&T 披露，按路透报道核实；股权投资已披露，非等额芯片收入",
+          "importance": "高",
+          "body": [
+            "L&T 12/14 披露，NVIDIA 投资约 21.9 亿印度卢比（约 2,400 万美元），取得印度 AI 基础设施企业 LTN Compute 14.04% 股权；L&T 全资子公司 Vyoma.AI 保留 85.96%，并拥有委任多数董事及管理层的权利。LTN 经营数据中心、高性能计算和云容量。",
+            "新增是股权投资及持股安排；不能把投资金额直接记成 GPU 订单、收入或回款，也不能把此前已披露的 GPU 项目重新计作新订单。"
+          ],
+          "whyImportant": "分析：这为 NVDA 参与区域算力生态提供了新的具体案例，但属于少数股权投资；合作方融资、设备采购和终端付费需求仍需分别核验。",
+          "investmentImpact": "分析／观察：股权资本→当地建设及融资能力→潜在 GPU 部署与服务收入，后两步尚需执行证据。对 NVDA 而言该笔金额规模有限，不足以证明整个 neocloud 融资环境恢复；关注 LTN 后续资本开支、许可、投产、客户合同与现金回款。",
+          "tags": [
+            "NVDA",
+            "L&T",
+            "LTN Compute",
+            "印度算力",
+            "少数股权",
+            "资本支持",
+            "订单兑现"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/14 NVIDIA 投资 LTN Compute，持股 14.04%",
+              "url": "https://www.reuters.com/world/india/nvidia-invests-219-bln-rupees-indias-lt-unit-ltn-compute-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-am-ai-capital",
+          "category": "ai",
+          "title": "AI / 科技：ClickHouse 融资升值，Anthropic 面临评级与解禁的双向力量",
+          "status": "12/14 公司融资公告与市场报道；私募估值、分析师观点及未来可售股份须区分",
+          "importance": "高",
+          "body": [
+            "ClickHouse 12/14 宣布完成 5 亿美元 E 轮融资，由 Goldman Sachs Alternatives 的成长股权团队领投，估值 250 亿美元，较今年 1 月的 150 亿美元约升 67%。资金拟用于产品研发和市场拓展；这不是新增营收，也不能直接套用为上市软件股估值倍数。",
+            "Anthropic 静默期结束后，多家券商启动偏积极覆盖；路透同时指出，至 12/15 最多约 3.03 亿股、占总股本 2.2%，将具备出售资格。分析师评级属于观点；解禁是可售资格，不等于持有人已经卖出。"
+          ],
+          "whyImportant": "分析：AI 数据基础设施仍能吸引股权资本，但资金是否进入、公司是否盈利与股票流通供给是不同变量。私人融资估值上涨也不能抵消上市公司短期筹码供给风险。",
+          "investmentImpact": "分析／观察：对 SNOW、DDOG、MDB 及云数据平台，关注查询需求、净留存、单位成本和竞争，而非仅参照 ClickHouse 融资价格；对 Anthropic，关注解禁后实际成交、持有人出售披露、企业采用及算力交付。评级上调与股价反弹不能替代自由现金流验证。",
+          "tags": [
+            "ClickHouse",
+            "5亿美元融资",
+            "250亿美元估值",
+            "数据基础设施",
+            "Anthropic",
+            "解禁",
+            "评级观点",
+            "资本与现金流"
+          ],
+          "sources": [
+            {
+              "title": "ClickHouse｜12/14 E 轮融资及估值官方公告",
+              "url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e"
+            },
+            {
+              "title": "Reuters｜Anthropic 券商覆盖与 12/15 可售股份安排",
+              "url": "https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无本窗口合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。",
+            "时间核对：LG 工业机器人 VLA 的 UL 3115 认证原始公告为 12/13 21:30 ET（18:30 PST），早于上期截稿；12/14 美国版转载不计新突破。认证涉及软件及开发运营流程，不等于硬件整体获证，也未给出本窗口新增接管率、uptime 或付费部署指标。"
+          ],
+          "whyImportant": "分析：安全认证具有部署价值，但必须区分认证范围、真实运行指标与商业合同；原始公告、后续转载和新增进展也应分别计时。",
+          "investmentImpact": "观察清单：留出任务成功率、跨本体损耗、每任务数据量、精细操作、每百次人工接管、连续运行及恢复、actuator／hand／sensor／battery／reducer 成本、付费复购。覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期证据支持调整机器人盈利预测。",
+          "tags": [
+            "Physical AI",
+            "无实质新增",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "LG 原始公告｜12/13 21:30 ET；仅用于日期与认证范围核对，非本期新消息",
+              "url": "https://www.prnewswire.com/news-releases/lg-electronics-earns-worlds-first-ul-3115-certification-for-robot-ai-software-302966217.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-pm",
       "date": "2026-12-13",
       "period": "pm",
