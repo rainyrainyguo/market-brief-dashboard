@@ -4,6 +4,183 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-14-pm",
+      "date": "2026-12-14",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-14T19:01:00-08:00",
+      "summary": "晚报｜覆盖 12/14 08:09–19:01 PST。Oracle 云增长与现金消耗并存；Cloudflare 新签七年逾 86 亿美元 AI 协议。美股早盘反弹最终逆转。美越已签联合声明，最终协议及税率仍有待完成；参议员要求收紧 NVIDIA 出口许可，尚非已执行命令。机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-14-pm-oracle",
+          "category": "ai",
+          "title": "Oracle：云增长强劲，RPO 环比下降与现金消耗更值得跟踪",
+          "status": "12/14 盘后已发布财报；指引为公司预期",
+          "importance": "高",
+          "body": [
+            "FY27 Q2 收入 221 亿美元、同比增长 38%；IaaS 收入 100 亿美元、增长 146%；调整后 EPS 2.04 美元。RPO 为 6,380 亿美元，上季为 6,640 亿美元，本季新增云基础设施合同 420 亿美元。路透报道，部分合同因远程芯片访问规则被移除，不能把 RPO 净下降全部解释为需求取消。",
+            "季度自由现金流为负 244 亿美元，公司解释为提前交付容量带来的资本开支前移；全年资本开支指引仍为 900亿–950 亿美元。公司预计 FY27 下半年自由现金流约负 50 亿美元，Q3 美元收入增长 36%–40%。"
+          ],
+          "whyImportant": "分析：收入、合同积压与现金回报没有同步改善；新合同可抵消部分移除，但不等于建设现金已经收回。",
+          "investmentImpact": "观察：ORCL 的预付款、供应商融资、合同可执行性和交付回款；对 NVDA、AVGO、MU 及数据中心链，订单金额不能替代客户融资质量。出口限制→合同移除／交付变化→现金流及资本开支→上游盈利与估值。",
+          "tags": [
+            "ORCL",
+            "RPO",
+            "自由现金流",
+            "资本开支",
+            "出口管制"
+          ],
+          "sources": [
+            {
+              "title": "Oracle｜12/14 财报原始公告",
+              "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+            },
+            {
+              "title": "Reuters｜RPO 变化与合同移除原因",
+              "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-pm-net",
+          "category": "ai",
+          "title": "Cloudflare：七年逾 86 亿美元合同，CPU 算力受益于 agent 工作流",
+          "status": "12/14 公司正式公告；部署和回报仍属未来计划",
+          "importance": "高",
+          "body": [
+            "NET 宣布与未具名美国 AI 公司签订七年逾 86 亿美元协议，包括 79 亿美元 CPU 算力合同及逾 7.5 亿美元云服务承诺。公司预计新增资本开支约 23 亿美元，拟以现有资金支持；计划 FY27 Q2 末交付约 45% 算力，年底全部部署。"
+          ],
+          "whyImportant": "分析：这是 agent 工作流对通用计算需求的具体合同信号，不只是 GPU 训练需求；客户身份未披露，不能猜测为某家模型公司。",
+          "investmentImpact": "观察：合同总额分七年兑现，不是当期收入。关注 NET 客户集中度、CPU 采购、利用率、交付与毛利；也为 CPU、网络和服务供应链提供需求线索，但未确认具体供应商 design win。",
+          "tags": [
+            "NET",
+            "CPU",
+            "AI agents",
+            "长期合同",
+            "资本开支"
+          ],
+          "sources": [
+            {
+              "title": "Cloudflare｜12/14 协议与资本开支原始公告",
+              "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-pm-market",
+          "category": "macro",
+          "title": "宏观 / 市场环境：早盘反弹逆转，科技和芯片收跌",
+          "status": "12/14 已收盘；不再沿用早报盘中涨幅",
+          "importance": "高",
+          "body": [
+            "标普收跌 1.15% 至 6,984.58，纳指跌 1.18% 至 23,308.75；SOX 跌约 3.1%，NVDA 跌约 3.1%。Brent 2 月合约结算 84.78 美元／桶，仅涨 0.01 美元；早盘油价涨幅没有完整保留。",
+            "本窗口未核实新的美国 CPI／PPI／PCE、就业／工资实际值、Fed 决定或点阵图变化。未取得统一时点可比的天然气、美债期限溢价、JGB／日元、信用利差和净资金流新值；早报已讲的战争声明、LNG 合同缺口及加息概率不重播。"
+          ],
+          "whyImportant": "分析：芯片跌幅显著大于大盘，说明今早反弹不足以确认风险偏好修复；不能把全部跌幅单独归因于战争或某一条政策。",
+          "investmentImpact": "条件链：战争→油气／通胀→美债→科技估值；财政赤字／发债→期限溢价→长端利率；日本债务／JGB 收益率与对冲后回报→潜在资金回流→全球流动性。上述机制仍需独立数据验证。观察 PPI 实际发布、发债需求、美元、信用利差及 AI 客户融资。",
+          "tags": [
+            "收盘逆转",
+            "SOX",
+            "NVDA",
+            "原油",
+            "Fed",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "流动性"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/14 美股收盘",
+              "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+            },
+            {
+              "title": "新华社／NAMPA｜Brent 结算",
+              "url": "https://www.nampa.org/text/23090562"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-pm-trade",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美越联合声明已签，最终税率仍未确定",
+          "status": "12/14 已签联合声明；最终协议签署、生效程序仍待完成",
+          "importance": "高",
+          "body": [
+            "白宫确认双方签署宣布贸易谈判实质性完成的联合声明，并称协议最终完成后越南将取消实质上所有美国工业及农业出口关税、消除数字贸易障碍并加强出口管制合作。路透核对的文本仍要求双方履行内部程序，准备最终协议签署及生效；美国对越商品最终税率未明确。"
+          ],
+          "whyImportant": "分析：相比早报的拟签状态，这是正式进展；但联合声明不等于所有税则已生效，更不等于双向零关税。",
+          "investmentImpact": "观察：电子、服务器及汽车供应链的最终税则、原产地和执行日期。一般贸易合作不能外推为先进芯片放行；中期选举已结束，按选后具体财政、贸易及监管文件判断估值影响。",
+          "tags": [
+            "美越",
+            "G20",
+            "联合声明",
+            "关税未定",
+            "供应链"
+          ],
+          "sources": [
+            {
+              "title": "白宫｜12/14 官方说明",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+            },
+            {
+              "title": "Reuters｜签署层级与税率限定",
+              "url": "https://www.reuters.com/world/trump-vietnamese-president-lam-sign-trade-agreement-2026-12-14/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-pm-controls",
+          "category": "semi",
+          "title": "半导体：参议员要求暂停相关出口许可，尚非 BIS 已执行",
+          "status": "12/14 正式国会信函；诉求不是生效行政命令",
+          "importance": "高",
+          "body": [
+            "参议员致 Lutnick 的 12/14 信函，要求立即撤销或暂停对中国及部分东南亚中间商的 NVIDIA 芯片／服务器出口许可，扩大实体清单行动，并在新增许可前实施独立现场最终用户验证。信函要求其在 12/17 作证前书面承诺；本窗口未核实 BIS 已逐项执行。"
+          ],
+          "whyImportant": "分析：相较早报中方回应，本期新增是美方立法监督的具体行政诉求；信中援引的指控不能写成已经裁定的违法事实。",
+          "investmentImpact": "观察：NVDA、服务器与区域云的许可、交付、最终用户审核及回款。政策压力→审批时间／可服务客户→订单兑现和融资成本；暂不把国会要求直接折算成确定收入损失。",
+          "tags": [
+            "NVDA",
+            "国会监督",
+            "出口许可",
+            "最终用户",
+            "BIS"
+          ],
+          "sources": [
+            {
+              "title": "美国参议院｜12/14 致商务部长信函原文",
+              "url": "https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。不以展会预告、普通演示或旧公告转载凑数。"
+          ],
+          "whyImportant": "分析：能演示、能出货与客户长期付费运行不同；需要可靠性、人工成本和经济性共同证据。",
+          "investmentImpact": "观察：留出任务成功率、跨本体损耗、数据量、每百次接管、连续运行与恢复，actuator／hand／sensor／battery／reducer 成本及复购。覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期盈利预测调整依据。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-am",
       "date": "2026-12-14",
       "period": "am",
