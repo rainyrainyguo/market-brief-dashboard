@@ -4,6 +4,188 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-15-am",
+      "date": "2026-12-15",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-15T08:08:00-08:00",
+      "summary": "早报｜覆盖 12/14 19:01–12/15 08:08 PST。PPI 总体回落但服务和底层价格仍强；NVIDIA 暂停部分对华出货为知情人报道。美股早盘分化，Oracle／Cloudflare 财报与合同消息仅更新行情，不重复旧正文。LNG 船受损获进一步确认；Tesla 欧盟辅助驾驶准入扩大；机器人新增付费数据服务信号，尚无自主可靠性突破证据。",
+      "cards": [
+        {
+          "id": "2026-12-15-am-ppi",
+          "category": "macro",
+          "title": "宏观 / 市场环境：PPI 环比下降，服务通胀仍黏",
+          "status": "12/15 05:30 PST 官方数据；加息概率与 PCE 推算属于预期",
+          "importance": "高",
+          "body": [
+            "11 月最终需求 PPI 环比 −0.1%、同比 +5.7%；10 月环比修订为 +0.1%。商品价格 −1.4%、服务 +0.5%；剔除食品、能源及贸易服务的指标环比 +0.4%、同比 +4.9%。电路组件、板卡、模块及调制解调器价格环比 +31.2%，这是该细分项目，不是所有芯片价格。",
+            "路透调查预期总体环比 −0.2%，实际降幅较小；报道援引 CME 的 1 月加息概率约 85%。这不是本期新加息决定；PPI 也不是 PCE 实际值。"
+          ],
+          "whyImportant": "分析：能源降价掩盖服务与部分生产投入价格压力，单看负的总体月率不足以确认通胀回到目标。",
+          "investmentImpact": "条件链：油气缓和→总体通胀下降；服务／投入成本黏性→政策维持偏紧→贴现率约束高估值科技。观察 PCE 正式值、工资及收益率反应；不能把板卡涨价直接当成 MU／SNDK 全线提价或利润同比例增长。",
+          "tags": [
+            "PPI",
+            "Fed 加息预期",
+            "PCE 待公布",
+            "科技估值",
+            "投入成本"
+          ],
+          "sources": [
+            {
+              "title": "BLS｜11 月 PPI 原始发布",
+              "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
+            },
+            {
+              "title": "Reuters｜预期差与利率定价",
+              "url": "https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-am-nvda",
+          "category": "semi",
+          "title": "半导体：NVIDIA 据报暂停部分获准对华销售芯片的出货",
+          "status": "12/15 路透援引两名知情人；尚非公司正式确认或新增全面禁令",
+          "importance": "高",
+          "body": [
+            "路透称 NVIDIA 已通知中国客户暂停部分符合美国出口规则的 AI 芯片交付，并取消原定 12 月 RTX Pro 5500 小规模出货。暂停原因和期限未披露，公司未立即回应。",
+            "相较昨晚参议员要求收紧许可，本期新增是据报已发生的商业交付动作；不能把两者合并写成 BIS 已实施全面禁售。"
+          ],
+          "whyImportant": "分析：即使产品具备销售资格，合规审查和公司风险控制仍可能阻断收入兑现。",
+          "investmentImpact": "观察：NVDA 交付与回款、暂停持续时间和 12/17 商务部长听证。监管压力→交付延后／客户替代→收入和库存风险；未获金额与期限前不估算确定损失，也不认定市场指控已获司法证实。",
+          "tags": [
+            "NVDA",
+            "对华出货",
+            "出口管制",
+            "知情人报道"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜暂停出货独家报道",
+              "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-am-market",
+          "category": "macro",
+          "title": "宏观 / 市场环境：AI 反弹有分化，不能当成全面风险修复",
+          "status": "12/15 07:07 PST 美股盘中快照；不是收盘",
+          "importance": "高",
+          "body": [
+            "标普 −0.09%、纳指 +0.38%；ORCL +9.4%、NET +5.2%、MU +3%、AVGO +1.5%，NVDA −1%。Oracle 财报和 Cloudflare 合同已在昨晚解释，本期只补充交易反应。",
+            "本窗口未核实新的 CPI／PCE、就业／工资、Fed 决定／点阵图或财政赤字／发债政策变化；也未取得同一时点可比的美债期限溢价、JGB、美元、信用利差及净资金流新值。"
+          ],
+          "whyImportant": "分析：个股利好与出口风险同时定价；盘中科技反弹不代表融资压力和估值约束已经消失。",
+          "investmentImpact": "观察：美债实际收益率及拍卖需求、信用利差、客户融资和反弹广度。财政／发债→期限溢价→长端利率；日本债务／JGB 与对冲后回报→潜在资金回流→全球流动性，均为待数据验证的条件链。中期选举已结束，选后财政、贸易、关税及监管须以生效文件跟踪，谈判安排不当成落地政策。",
+          "tags": [
+            "盘中",
+            "ORCL",
+            "NET",
+            "MU",
+            "AVGO",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/15 早盘行情",
+              "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-am-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：LNG 船受损获确认，油价仍回落",
+          "status": "12/14 事件于本窗口进一步确认；油价为 12/15 05:37 PST 快照",
+          "importance": "高",
+          "body": [
+            "Nakilat 确认 Al Kharsaah 在 12/14 通过霍尔木兹海峡时遭不明物体击中，船舶受损、无人受伤，损害及环境影响待评估。UKMTO 报告出港 LNG 船机舱起火；袭击者未获确认。",
+            "路透 13:37 UTC 报价：Brent 84.09 美元／桶、跌 0.81%，WTI 77.03 美元、跌 0.63%。供给过剩属于市场预期，不能据油价下跌认定战争已降级；未核实本窗口可比天然气基准新价。"
+          ],
+          "whyImportant": "分析：实物运输风险与原油需求／库存预期可以反向定价；LNG 船受损也不等于已确认全球天然气断供。",
+          "investmentImpact": "条件链：战争／航运受阻→油气、运费和保险→通胀／企业成本→美债与科技估值。观察船舶修复、实际货流、天然气基准和战争风险溢价；不把伊方单方面战果声明当独立确认。",
+          "tags": [
+            "中东",
+            "霍尔木兹",
+            "LNG",
+            "原油",
+            "通胀风险"
+          ],
+          "sources": [
+            {
+              "title": "Nakilat｜船舶受损原始声明",
+              "url": "https://nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"
+            },
+            {
+              "title": "UKMTO｜245-26 原始警报",
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_245-26.pdf?rev=887299c27d3e464c8bb74de7364520bc"
+            },
+            {
+              "title": "Reuters｜油价及市场预期",
+              "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-am-tesla",
+          "category": "ai",
+          "title": "AI / 科技：Tesla 辅助驾驶获欧盟范围准入",
+          "status": "12/15 RDW 正式确认；驾驶员仍须监督并承担责任",
+          "importance": "中",
+          "body": [
+            "荷兰 RDW 确认 Tesla Assisted Driving（原 FSD Supervised）的型式批准从 12/15 起在全部欧盟成员国有效，此前仅荷兰及另十国接受。监管说明要求驾驶员持续注意路况、随时立即接管。",
+            "这是监管覆盖范围扩大，不是无人驾驶／无人出租车批准，也没有证明机器人接管率或安全可靠性本期改善。"
+          ],
+          "whyImportant": "分析：扩大潜在可售区域，为软件收入与车辆竞争力提供机会，但批准不等于用户已经付费。",
+          "investmentImpact": "观察：TSLA 实际 OTA 覆盖、订阅／购买转化、软件毛利和事故数据。监管准入→可服务市场→付费渗透→现金流；不直接外推至 Optimus 或无人 robotaxi 估值兑现。",
+          "tags": [
+            "TSLA",
+            "TAD",
+            "欧盟准入",
+            "辅助驾驶",
+            "商业转化"
+          ],
+          "sources": [
+            {
+              "title": "RDW｜欧盟型式批准范围及责任说明",
+              "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：真实任务与接管数据服务出现商业信号",
+          "status": "12/15 06:00 PST 公司新闻稿；营收与盈利为未经独立审计的公司说法",
+          "importance": "中",
+          "body": [
+            "Aktoria 宣布完成 Accel 领投的 600 万美元种子融资，采集真实设施中的机械臂、移动操作机器人及人形机器人遥操作与人工接管数据。公司称已盈利、每周合同收入为六位数美元；未披露具名客户、到账收入或审计资料。",
+            "本期有数据服务商业需求信号，但没有披露 zero-shot、cross-embodiment、触觉／力控精细操作、单位训练数据收益、接管率／uptime 的新增可比改善；亦无可核实的 actuator、hand、sensor、battery、reducer 成本突破。"
+          ],
+          "whyImportant": "分析：失败与恢复数据可能成为后训练和部署保障的付费环节；依赖人工接管的数据业务增长不能当成自主能力提升。",
+          "investmentImpact": "观察：每百次接管、恢复耗时、连续运行、每有效小时数据成本、具名付费复购与毛利。对 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence，暂无本期已确认直接 design win 或盈利预测调整依据。",
+          "tags": [
+            "机器人数据",
+            "人工接管",
+            "付费服务",
+            "公司自报",
+            "可靠性待验证"
+          ],
+          "sources": [
+            {
+              "title": "Aktoria｜融资与运营披露原始新闻稿",
+              "url": "https://www.einpresswire.com/article/962597332/aktoria-robotics-raises-6-million-seed-led-by-accel-to-collect-the-robot-data-that-s-hardest-to-get"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-pm",
       "date": "2026-12-14",
       "period": "pm",
