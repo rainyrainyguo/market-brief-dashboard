@@ -4,6 +4,219 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-15-pm",
+      "date": "2026-12-15",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-15T19:04:00-08:00",
+      "summary": "晚报｜覆盖 12/15 08:08–19:04 PST。Williams 新讲话偏紧；美股及芯片早盘反弹逆转，并传导至亚洲早盘。美债收益率下降与股票下跌并存，不是全面金融条件放松。原油结算创新低后因 API 库存消息小幅反弹；中美贸易休战延期仍待确认。AI 独立评估为政策建议，机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-15-pm-fed",
+          "category": "macro",
+          "title": "宏观 / 市场环境：Williams 称明年可能还需收紧政策",
+          "status": "12/15 10:15 PST 官方讲话；个人预测，不是新 FOMC 决定",
+          "importance": "高",
+          "body": [
+            "Williams 判断底层通胀未朝理想方向发展，AI 投资相关供需失衡已成为持续价格驱动；预计 2027 年通胀约 2.5%、2028 年约 2.25%，到 2029 年才回到 2%，并以明年进一步收紧政策为预测前提。他同时认为工资增长与 2% 目标相容。",
+            "本期新增是下午官员表态；早报已列的 PPI 不重复发布。未核实窗口内新的 CPI／PCE、就业／工资数据、Fed 利率决定或点阵图。"
+          ],
+          "whyImportant": "分析：AI 支出既支持增长，也可能推高设备与服务成本，不能只通过盈利增长一条路径给科技股估值。",
+          "investmentImpact": "条件链：AI／关税／战争供给冲击→价格黏性→偏紧政策→贴现率与客户融资成本。观察 PCE、实际利率和企业回款；官员预测不等于未来必然加息或已确定的通胀实际值。",
+          "tags": [
+            "Williams",
+            "Fed",
+            "AI 通胀",
+            "工资",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "纽约联储｜12/15 讲话原文",
+              "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-pm-stocks",
+          "category": "semi",
+          "title": "AI / 半导体：早盘反弹逆转，亚洲卖压延续",
+          "status": "12/15 美股收盘；亚洲为 12/15 晚间对应当地 12/16 早盘",
+          "importance": "高",
+          "body": [
+            "标普收跌 1.30% 至 6,893.46，纳指跌 0.87% 至 23,106.43；SOX 曾涨 2.7%，最终跌 0.5%。ORCL 涨 9.9%，未能带动板块普涨。收盘报道援引的 1 月至少加息 25bp 概率为 82.7%，属于市场定价。",
+            "截至路透 12/16 02:07 UTC（12/15 18:07 PST）报道截面，日经与韩国 KOSPI 均跌逾 2%、台湾指数跌约 3%；都是亚洲盘中值。NVIDIA 暂停对华出货和 Oracle／NET 公告早报已讲，本期不重播为新公司事件。"
+          ],
+          "whyImportant": "分析：个别合同和财报利好尚不足以修复板块广度；芯片冲高回落比单一龙头上涨更能提示短期风险偏好脆弱。",
+          "investmentImpact": "观察：NVDA 许可／回款、MU／SNDK 后续实际订单和价格、AI 客户融资及反弹广度。行情下跌不直接证明订单取消；也不把盘中涨幅或分析师目标价视为盈利预测已兑现。",
+          "tags": [
+            "收盘",
+            "SOX",
+            "ORCL",
+            "NVDA",
+            "MU",
+            "SNDK",
+            "亚洲盘中",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/15 收盘",
+              "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+            },
+            {
+              "title": "Reuters｜12/16 亚洲早盘",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-pm-rates",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美债收益率下行，不能等同风险偏好回升",
+          "status": "12/15 路透晚间债汇截面；资金回流机制为条件分析",
+          "importance": "高",
+          "body": [
+            "2 年美债收益率降约 4.66bp 至 4.689%，10 年降约 2.18bp 至 4.837%；2–10 年利差约 15bp。美元兑日元日内触及 162，报道最后为 161.775；不能将不同时点报价拼成同步交易信号。",
+            "本窗口未核实新的美国财政赤字／发债政策、期限溢价、JGB 政策决定、信用利差或净资金流数据。BOJ 加息仍是待决预期，非本期已执行。"
+          ],
+          "whyImportant": "分析：股票与收益率同跌可以反映避险或增长担忧；名义长债收益率下降也不能证明期限溢价下降。",
+          "investmentImpact": "条件链：财政赤字／发债→期限溢价→长端利率；日本债务／JGB 收益率及对冲后回报→潜在资金回流→全球流动性。观察拍卖需求、实际利率、JGB 与信用利差，不能只凭日元或美债单日波动认定资金已经回流。",
+          "tags": [
+            "美债",
+            "收益率曲线",
+            "日元",
+            "JGB",
+            "财政发债",
+            "期限溢价",
+            "信用利差"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜债汇行情与时点",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价结算创新低，库存消息后小幅反弹",
+          "status": "12/15 结算已发生；API 为行业统计转述，非 EIA 正式库存",
+          "importance": "高",
+          "body": [
+            "Brent 收 83.17 美元／桶、WTI 收 76.08 美元，均跌约 1.9%，为约四个月低点。路透援引官员称 Basra 附近装油船遭无人机袭击；不重播早报已确认的 LNG 船事件。",
+            "12/15 17:34 PST 的新交易时段，Brent 83.58、WTI 76.34，小幅回升；知情人援引 API 称截至 12/11 当周原油库存减少 143 万桶。EIA 正式数据仍待发布。美国 NYMEX 1 月天然气结算 3.911 美元／MMBtu、跌 0.028 美元；该报价不能替代欧洲 TTF 或亚洲 LNG。"
+          ],
+          "whyImportant": "分析：需求及库存预期压过部分战争风险溢价，但短线反弹也说明价格并非单向交易；油跌不等于战争或运输风险消失。",
+          "investmentImpact": "条件链：战争／航运→油气、保险及运费→通胀→美债→科技估值；需求转弱则还会压企业收入。观察实际货流、EIA 库存与区域天然气价格，不将供给过剩预期写成已经发生的全球断供解除。",
+          "tags": [
+            "原油",
+            "天然气",
+            "中东",
+            "API",
+            "EIA 待公布",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜原油结算及 Basra 消息",
+              "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+            },
+            {
+              "title": "Reuters｜API 与新交易时段",
+              "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+            },
+            {
+              "title": "Energy Intelligence｜天然气结算",
+              "url": "https://www.energyintel.com/000001a2-7ac7-d5db-a3b6-fac7c22a0000"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-pm-trade",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美方倾向短期延长对华休战，尚无生效延期",
+          "status": "12/15 USTR 接受采访；谈判意向，不是签署或执行文件",
+          "importance": "高",
+          "body": [
+            "Greer 表示，希望在现有安排 1/10 到期前短期延长中美关税休战，并称稀土及关键矿物流量的价值和速度仍未达到美方期望。截至截点，未核实最终延期文本、生效日期或新增税率。"
+          ],
+          "whyImportant": "分析：短期延期可以降低眼前关税尾部风险，却保留后续谈判和供应链执行的不确定性。",
+          "investmentImpact": "观察：芯片、服务器、电机及磁材的最终税则、出口许可与实际货流；一般贸易缓和不自动恢复 NVIDIA 出货。中期选举已结束，按选后已生效财政、贸易和监管文件判断估值变化，不将会晤气氛当作制度改变。",
+          "tags": [
+            "中美",
+            "关税休战",
+            "稀土",
+            "关键矿物",
+            "政策预期"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Greer 采访及限定",
+              "url": "https://www.reuters.com/world/china/us-trade-chief-eyes-short-term-china-truce-extension-ahead-trump-xi-dinner-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-pm-evaluators",
+          "category": "ai",
+          "title": "AI / 科技：Anthropic 主张立法要求驻场独立评估",
+          "status": "12/15 官方文章；未标明具体时分，不能断言首次发布在早报之后；属于政策建议",
+          "importance": "中",
+          "body": [
+            "Anthropic 发布七项立法原则，主张在 2027 年推动对前沿 AI 公司实施驻场独立评估，给予接近内部安全人员的访问权、独立公开报告，并允许政府依风险证据采取行动。公司此前已引入 METR 的安排是背景，并非本期新部署。",
+            "这些是公司的立法主张，不是国会已通过的法律、监管处罚或本期新增模型能力。"
+          ],
+          "whyImportant": "分析：潜在监管方向从外部测评分数延伸到内部模型、算力和记录访问，可能改变前沿模型的合规成本及发布流程。",
+          "investmentImpact": "条件链：评估要求→安全投入与发布节奏→收入兑现／利润率；若增强客户信任，也可能支持企业采购。观察正式法案、适用门槛、评估机构供给和执行日期，暂不计算确定盈利影响。",
+          "tags": [
+            "Anthropic",
+            "独立评估",
+            "监管建议",
+            "合规成本",
+            "发布时间限定"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic｜七项政策原则原文",
+              "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比进展。早报 Aktoria 披露不重复；BFL 收购 mimic 的原始公告为 12/10，不能因今日转载当作新交易。",
+            "试点合作没有可靠性、付费或单位成本证据时，不据此上调产业判断。"
+          ],
+          "whyImportant": "分析：演示、试点与可持续付费生产之间仍需要任务成功率、人工投入和经济性的共同证据。",
+          "investmentImpact": "观察：留出任务成功率、跨本体损耗、每有效小时数据成本、每百次接管、恢复耗时、uptime，以及 actuator／hand／sensor／battery／reducer 成本与复购。覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期盈利预测调整依据。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "BFL｜用于核对旧公告日期，非本期新消息",
+              "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-am",
       "date": "2026-12-15",
       "period": "am",
