@@ -4,6 +4,250 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-16-am",
+      "date": "2026-12-16",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-16T08:05:00-08:00",
+      "summary": "早报｜覆盖 12/15 19:04–12/16 08:05 PST。Micron／Apple 与 ST／AWS 新协议、Jabil 上调指引支持产业需求；OpenAI 扩大授信据报遇阻，提示订单与融资风险并存。零售控制组强、PMI 放缓，不能简化为单一降息信号。中方披露芯片合作意向，尚无出口许可放宽文件；油价反弹。机器人暂无合格实质新增。",
+      "cards": [
+        {
+          "id": "2026-12-16-am-credit",
+          "category": "ai",
+          "title": "AI / 科技：OpenAI 扩大授信据报遇阻，关注客户融资质量",
+          "status": "12/16 07:12 PST 路透新披露近期磋商；知情人报道，非违约或全部融资失败",
+          "importance": "高",
+          "body": [
+            "路透援引两名知情人称，OpenAI 寻求扩大约 52 亿美元、尚未动用的循环授信，部分银行不愿增加敞口；公司未评论。报道援引 LSEG：ORCL 与 SoftBank 五年 CDS 近期分别约 373bp、605bp；这不是全市场信用利差，也不是违约概率。",
+            "融资磋商发生于近几周，本期新增是披露；未核实已签新增额度或供应商订单取消。"
+          ],
+          "whyImportant": "分析：AI 客户需求可以很强，但银行承担建设周期和盈利不确定性的意愿可能下降。",
+          "investmentImpact": "融资趋紧→客户预付款／建设进度→ORCL、数据中心及 NVDA／存储订单兑现→盈利与估值。观察实际授信、客户现金流、回款及 CDS；银行犹豫不能直接推导为 OpenAI 现金耗尽。",
+          "tags": [
+            "OpenAI",
+            "ORCL",
+            "SoftBank",
+            "循环授信",
+            "CDS",
+            "融资风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜授信磋商与信用成本",
+              "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-am-micron",
+          "category": "semi",
+          "title": "半导体：Micron／Apple 约 85 亿美元承诺，2028 年起投产",
+          "status": "12/16 06:15 PST 公司公告；协议已宣布，生产与收入在未来",
+          "importance": "高",
+          "body": [
+            "双方宣布约 85 亿美元直接财务承诺，涉及采购 Micron 弗吉尼亚 Manassas 工厂的存储产品，为 Apple 自研 5G 调制解调器开发 1α 工艺 LPDDR5X。预计 2028 年开始生产、延续至 2030 年以后；Micron 拟新增逾 10 亿美元扩产投资。"
+          ],
+          "whyImportant": "分析：这是消费端低功耗 DRAM 与美国本土制造的具体客户承诺，不是 HBM 订单，也不是当期收入。",
+          "investmentImpact": "对 MU：提升长期订单能见度，但需看产能、良率、资本回报和收入分期。不能把 85 亿美元一次计入年度营收，或外推为 SNDK／NAND、全部 DRAM 定价已改善；2028 年供给也不代表眼前短缺立即解除。",
+          "tags": [
+            "MU",
+            "AAPL",
+            "LPDDR5X",
+            "美国制造",
+            "2028 投产",
+            "资本开支"
+          ],
+          "sources": [
+            {
+              "title": "Micron｜带发布时间的公告",
+              "url": "https://micron.gcs-web.com/node/51276/pdf"
+            },
+            {
+              "title": "Apple｜协议与扩产原文",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-am-stm",
+          "category": "semi",
+          "title": "半导体：ST 获 AWS 多年数十亿美元激光器合作",
+          "status": "12/15 22:15 PST 公司正式公告；认股权证分期归属，非已全部持股",
+          "importance": "高",
+          "body": [
+            "ST 宣布与 AWS 新增多年、数十亿美元商业合作，供应 AI 数据中心光互连用 InP 连续波激光器。向 AWS 发行最多 1,360 万股认股权证，归属主要与采购付款挂钩；行权期七年，初始行权价 40.7966 美元。"
+          ],
+          "whyImportant": "分析：AI 投资正扩展至光互连关键器件；这是一家明确客户的商业承诺，不只是技术演示。",
+          "investmentImpact": "观察 STM 激光器产能、量产良率、收入及毛利兑现，同时计入潜在摊薄。客户采购→器件交付→现金回报；不把合同总额当当期收入，也不把潜在 AWS 股权当已行权持股。",
+          "tags": [
+            "STM",
+            "AWS",
+            "InP 激光器",
+            "光互连",
+            "认股权证",
+            "潜在摊薄"
+          ],
+          "sources": [
+            {
+              "title": "ST｜协议与认股权证原文",
+              "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-am-jabil",
+          "category": "ai",
+          "title": "AI / 科技：Jabil 上调全年指引，需求证据进一步落到制造端",
+          "status": "12/16 盘前财报；季度为未经审计结果，全年为公司预测",
+          "importance": "高",
+          "body": [
+            "FY27 Q1 收入约 125 亿美元，GAAP EPS 3.88 美元、core EPS 4.96 美元。全年指引上调至收入 504 亿美元、core 营业利润率 6.5%、core EPS 22.25 美元、调整后自由现金流逾 18 亿美元；预计 AI 相关收入 276 亿美元、同比增 92%。"
+          ],
+          "whyImportant": "分析：制造端收入和利润指引提供了比框架合同更接近经营兑现的需求证据，但预测仍需交付实现。",
+          "investmentImpact": "观察 JBL 客户结构、营运资金、毛利和现金转化；GAAP 与调整后口径须区分。部分供应商强劲与部分 AI 客户融资遇阻可以同时成立，不能据此认定整个资本开支周期风险解除。",
+          "tags": [
+            "JBL",
+            "AI 制造",
+            "业绩指引",
+            "现金流",
+            "口径区分"
+          ],
+          "sources": [
+            {
+              "title": "Jabil｜季度财报原始公告",
+              "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：零售内部较强，PMI 却放缓",
+          "status": "12/16 05:30 PST 零售数据、06:45 PST PMI 初值；行情为盘中",
+          "importance": "高",
+          "body": [
+            "11 月零售及餐饮销售 7,487 亿美元，环比基本持平、同比 +6.2%，未经价格调整；剔除汽车、汽油、建材及餐饮的控制组环比 +0.7%。12 月综合 PMI 初值从 53.7 降至 51.3，工厂产出指标 49.2，投入成本仍上行；调查初值不等于 GDP 实际值。",
+            "路透 07:04 PST 截面：SOX +4.4%、MU +6.3%、NVDA +1.8%，标普 +0.13%、纳指 +0.51%，不是收盘。本窗口未核实新 CPI／PPI／PCE、就业／工资、Fed 决定或点阵图，也未取得统一时点的新美债期限溢价、JGB、美元、净资金流数据或财政发债政策变化。"
+          ],
+          "whyImportant": "分析：消费韧性、增长减速与成本黏性并存；不能把零售持平解读为消费崩塌，也不能把 PMI 放缓直接写成 Fed 将降息。",
+          "investmentImpact": "观察实际利率、信用利差、财政拍卖、工资与正式 PCE。财政／发债→期限溢价→长端利率；日本债务／JGB 及对冲后回报→潜在资金回流→全球流动性，均为待验证机制。盘中芯片反弹不证明融资和估值压力消失。",
+          "tags": [
+            "零售控制组",
+            "PMI 初值",
+            "Fed",
+            "盘中反弹",
+            "期限溢价",
+            "财政发债",
+            "JGB",
+            "流动性"
+          ],
+          "sources": [
+            {
+              "title": "Census｜11 月零售原始报告",
+              "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+            },
+            {
+              "title": "Reuters｜零售控制组与口径",
+              "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"
+            },
+            {
+              "title": "Reuters｜PMI 初值",
+              "url": "https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/"
+            },
+            {
+              "title": "Reuters｜07:04 PST 盘中截面",
+              "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-am-trade",
+          "category": "macro",
+          "title": "宏观 / 市场环境：中方披露芯片合作意向，未见放宽许可文件",
+          "status": "12/15 会晤、12/15 20:07 PST 中方发布；政治表态非生效出口规则",
+          "importance": "高",
+          "body": [
+            "新华社会后消息称，特朗普表示愿向中国出口更多芯片，双方同意在芯片领域合作。路透指出，1/10 到期的贸易休战是否延期仍不清楚；本窗口未核实 BIS 放宽先进芯片许可或 NVIDIA 恢复出货的正式文件。"
+          ],
+          "whyImportant": "分析：相较昨晚拟会晤与延期意向，新增是会后芯片合作表态；产品范围、审批与执行仍是关键缺口。",
+          "investmentImpact": "观察 NVDA 等产品清单、许可证、关税与生效日期。政治缓和→预期风险溢价下降，只有许可／交付落地才可能传导至收入。中期选举已结束，继续按选后具体财政、贸易及监管文件判断，而非只看外交措辞。",
+          "tags": [
+            "中美",
+            "芯片出口",
+            "BIS",
+            "NVDA",
+            "关税休战",
+            "政策未落地"
+          ],
+          "sources": [
+            {
+              "title": "新华社｜会后原始消息",
+              "url": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html"
+            },
+            {
+              "title": "Reuters｜会后进展及未决事项",
+              "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-am-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价反弹，库存与船运风险重新进入定价",
+          "status": "12/16 盘中报价；EIA 数值为媒体转述，未取得匹配日期原表",
+          "importance": "高",
+          "body": [
+            "05:30 PST，Brent 85.52 美元／桶、涨 2.8%，WTI 78 美元、涨 2.5%。路透称 UKMTO 新报告 Ras Al Khafji 以东 96 海里油轮遭不明物体击中、机舱起火；袭击者尚未确认。",
+            "媒体转述 EIA 今早数据：截至 12/11 当周商业原油库存减少约 210 万桶至 4.225 亿桶。不同于昨晚 API；本次取得的 EIA 通用原表日期不匹配，暂不扩大引用其明细。未核实本窗口可比天然气基准新价。"
+          ],
+          "whyImportant": "分析：昨晚油价下跌不能当作战争风险消退；库存下降与新航运事件支持反弹，但不能由单周库存推断长期供需趋势。",
+          "investmentImpact": "战争／船运→油气及保险成本→通胀→美债→高估值科技贴现率。观察受损货流、正式库存明细与区域天然气；过剩和需求预测仍属于预期，不是已经消除供应风险的事实。",
+          "tags": [
+            "中东",
+            "原油",
+            "航运",
+            "EIA 媒体转述",
+            "通胀",
+            "天然气待核实"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜油价和新增船舶事件",
+              "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+            },
+            {
+              "title": "OilPrice｜EIA 数据转述",
+              "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：暂无合格实质新增",
+          "status": "无实质更新",
+          "importance": "低",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、人工接管率／uptime、硬件单位经济性或真实付费 deployment／design win 的新增可比改善。普通演示与旧合作转载不计作新投资信号。"
+          ],
+          "whyImportant": "分析：真实生产中的可靠性、人工成本和付费复购，比展会动作更能验证商业价值。",
+          "investmentImpact": "观察留出任务成功率、跨本体损耗、每有效小时数据成本、每百次接管、恢复时间、连续运行，以及 actuator／hand／sensor／battery／reducer 成本。继续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；暂无本期盈利预测调整依据。",
+          "tags": [
+            "Physical AI",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-pm",
       "date": "2026-12-15",
       "period": "pm",
