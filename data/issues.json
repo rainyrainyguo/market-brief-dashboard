@@ -4,6 +4,232 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-17-am",
+      "date": "2026-12-17",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-17T08:10:25-08:00",
+      "summary": "早报｜覆盖 12/16 19:00 至 12/17 08:10 PST。宏观新增为 ECB 加息、英国暂停及美国初请下降；能源反弹与长端利率仍制约科技估值。Micron 新增纽约 HBM 封装投资及 Wolfspeed 合作；芯片股盘中反弹不等于出口风险解除。AI 与机器人没有符合本窗口的新重大进展，不重播昨晚融资、π1 与建厂消息。",
+      "cards": [
+        {
+          "id": "2026-12-17-am-rates",
+          "category": "macro",
+          "title": "宏观 / 市场环境：ECB 加息、英国暂停，美国初请下降",
+          "status": "已公布政策与数据；央行预测和未来加息仍属预期",
+          "importance": "高",
+          "body": [
+            "ECB 12/17 决定加息 25bp，存款利率将于 12/23 升至 2.75%；上调通胀路径，预计 2027 年整体通胀 3.1%、2028 年 2.3%。这是预测，不是已实现数据。英国央行以 5∶4 维持 4%，四人支持加息；仍称最早 2 月可能再加，暂停不能理解成降息转向。",
+            "美国劳工部 05:30 PST 公布：截至 12/12 当周季调初请 18.1 万，较修正后的 19.5 万少 1.4 万；四周均值 18.7 万。截至 12/5 当周续请则增 3 万至 168.3 万。两个序列对应不同周；低裁员不等于招聘强劲，也不是非农或工资数据。"
+          ],
+          "whyImportant": "分析：能源冲击传导已进入实际政策决定；美国低裁员与续请增加并存，尚不足以支持劳动力市场单向转强或急降温。",
+          "investmentImpact": "能源→通胀持续性→央行利率→全球贴现率，影响高估值科技／半导体。观察工资、核心通胀和续请趋势；本窗口未核实新美国 CPI／PPI／PCE、Fed 决定或点阵图，不把欧洲决定等同美国必然跟随。",
+          "tags": [
+            "ECB",
+            "BoE",
+            "初请",
+            "续请",
+            "通胀预测",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "ECB｜12/17 决定与预测",
+              "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
+            },
+            {
+              "title": "英国央行｜12 月决议与纪要",
+              "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf"
+            },
+            {
+              "title": "美国劳工部｜12/17 初请原始发布",
+              "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261879.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-am-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油继续上行，能源风险尚未消退",
+          "status": "12/17 盘中报价；战果声明与市场预测另行限定",
+          "importance": "高",
+          "body": [
+            "截至 05:14 PST，Brent 88.83 美元／桶、涨 3.1%；WTI 81.06 美元、涨 3.5%，均为盘中而非结算。本期新增为昨日反弹继续扩大；昨晚已讲的 Basra 船舶事件与伊方“四船起火”未独立核实声明不再展开。",
+            "天然气没有核实到本窗口可比的新即时报价。英国央行本日纪要披露：英国批发气价较其 11 月报告采用的 15 日均值低 18%；这是跨期比较，不是今日跌幅，也不能代表美国 Henry Hub 或亚洲 LNG。未核实新的美伊停战协议。"
+          ],
+          "whyImportant": "分析：油价反弹和英国天然气跨期回落可以并存，必须区分品种、地区和基准；不能用较低的旧均价推断眼前地缘风险已经解除。",
+          "investmentImpact": "战争／航运风险→油气与运保费→通胀→美债收益率→科技估值。观察实际货流与修复、Brent 后续结算、区域气价及通胀预期；不根据未核实战果推算供给损失。",
+          "tags": [
+            "中东",
+            "美伊",
+            "原油",
+            "天然气",
+            "盘中",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/17 原油盘中",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+            },
+            {
+              "title": "英国央行｜天然气比较基准与能源风险",
+              "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-am-micron",
+          "category": "semi",
+          "title": "半导体：Micron 新增 250 亿美元 HBM 封装计划，Wolfspeed 获资本与研发合作",
+          "status": "12/17 公司公告与 SEC 文件；建设及交易交割尚待执行",
+          "importance": "高",
+          "body": [
+            "MU 宣布拟在 Marcy、纽约投入 250 亿美元，建设首个美国 HBM 先进封装基地；并计划 2028 年前在邻近 Wolfspeed 现有洁净室建立研发及低量试产线。2028 年节点针对试产线，不能外推为整个新基地已承诺同期量产；与昨日 Apple 普通移动内存合作不同。",
+            "双方总额 6 亿美元安排含 2 亿美元股权／预付权证投资、五年研发费 1.25 亿美元，以及租赁预付 2.75 亿美元。股权定价较规定 15 日成交均价溢价 20%；目标 12/18 交割，附条件。研发首项聚焦 300mm SiC 在先进封装的散热，另探索 GaN；不是已获量产认证或 6 亿美元芯片销售。",
+            "WOLF 拟用相关净款加现有现金赎回第一留置权债，SEC 披露计划 12/21、赎回金额约 7.237 亿美元；不能把拟还债写成已完成。MU 财报电话会为今日 13:30 PST，当前尚不是已公布财报。"
+          ],
+          "whyImportant": "分析：HBM 竞争扩展至封装与材料；对 WOLF，近期价值更直接来自资金与债务结构，而非立刻新增大额 SiC 产品利润。",
+          "investmentImpact": "观察 MU 分年资本开支、HBM 良率／客户认证及财报现金流；250 亿美元不是未来一年全额支出。对 WOLF 跟踪交割、赎债及股权摊薄，研发成功和订单仍需另证；不据此直接认定 ON／ADI 等获得 design win。",
+          "tags": [
+            "MU",
+            "WOLF",
+            "HBM",
+            "先进封装",
+            "300mm SiC",
+            "GaN",
+            "融资与摊薄"
+          ],
+          "sources": [
+            {
+              "title": "Micron｜纽约封装计划原文",
+              "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory"
+            },
+            {
+              "title": "Wolfspeed SEC 8-K｜投资、研发、租赁及拟还债条款",
+              "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/d77365d8k.htm"
+            },
+            {
+              "title": "Micron｜财报电话会时间",
+              "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-am-export",
+          "category": "semi",
+          "title": "半导体 / 政策：Lutnick 听证推进，NVDA 治理与出口监督风险继续",
+          "status": "12/17 听证及路透现场报道；起诉预期不是已起诉",
+          "importance": "高",
+          "body": [
+            "参议院银行委员会今早举行出口管制听证。路透报道，Lutnick 称预计 Alice Huang 及其丈夫将很快被起诉；这仍是部长预期，不是已公开的起诉书或定罪。主席 Tim Scott 表示将寻求 NVIDIA 董事会和总法律顾问作证。",
+            "本期新增为公开听证及后续监督动作；没有据此核实到新的全面出口禁令或先进 GPU 放行文件。昨晚 Trump 较低端芯片合作表态不能替代 BIS 许可。"
+          ],
+          "whyImportant": "分析：监管风险已从政策表态推进到具体问责程序；治理、客户合规与许可不确定性可能影响融资和估值折价。",
+          "investmentImpact": "NVDA／AMD 观察正式许可范围、董事会证词、司法文件及客户收入确认。调查或起诉预期不等于公司已违法；中期选举已经结束，跟踪新国会的实际法案、贸易／关税与监管文件，不把政治意向当生效规则。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "出口管制",
+            "听证",
+            "公司治理",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "美国参议院｜听证日程与证人",
+              "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+            },
+            {
+              "title": "Reuters｜听证发言与监督安排",
+              "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-am-markets",
+          "category": "macro",
+          "title": "宏观 / 市场环境：芯片延续反弹，贴现率与日本流动性仍须独立观察",
+          "status": "12/17 早盘截面，非收盘；Fed／BOJ 路径是预期",
+          "importance": "高",
+          "body": [
+            "路透 07:02 PST 截面：标普 +2.14%、纳指 +2.93%；报道同时列 NVDA 约 +8.5%、SOX +5.6%。这是盘中反弹，不是当日最终收益，也不能证明出口／客户融资问题已解除。",
+            "亚洲交易时段 Tradeweb 截面：2 年美债 4.736%、10 年 4.934%；与美股截面不同步。路透随后汇市截面美元指数约 106.33、美元兑日元约 161.475；Fed 1 月加息 25bp 定价约 85%，BOJ 日本时间 12/18 决策尚待公布，均不能写成新决定。"
+          ],
+          "whyImportant": "分析：股票反弹、美元回落与较高收益率可以并存；应分辨盈利改善、仓位修复与利率变化，不能将指数上涨直接称作已确认净资金流入。",
+          "investmentImpact": "观察 MU 财报与债券后续交易。日本收益率／对冲后回报→潜在资金回流→全球风险资产流动性；财政赤字／发债→期限溢价→长端利率。本窗口未核实新的美国发债政策、期限溢价分解、JGB 实际新水平、全市场信用利差或净资金流数据，不将长债上行全部归因财政，也不将日元升值当作已证实日本资金撤离。",
+          "tags": [
+            "盘中",
+            "NVDA",
+            "SOX",
+            "美债",
+            "美元",
+            "Fed 预期",
+            "BOJ",
+            "财政发债",
+            "信用与资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜07:02 PST 美股截面",
+              "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+            },
+            {
+              "title": "Dow Jones／Tradeweb｜亚洲时段美债报价",
+              "url": "https://www.marketscreener.com/news/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-ce7850dcde81f32c"
+            },
+            {
+              "title": "Reuters｜美元、日元与利率预期",
+              "url": "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-am-ai",
+          "category": "ai",
+          "title": "AI / 科技：本窗口未核实足以改变判断的独立重大新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "昨晚已覆盖 Anthropic 购芯融资磋商、META token 预算，本期不重复。Google Titanium 网络安全模型的原始发布属于 12/16 较早时段；今早转述不冒充新发布。未核实上述事项在本窗口已签约、披露新盈利数字或发生新商业落地。"
+          ],
+          "whyImportant": "分析：融资洽谈、产品评测与实际付费收入须分开；没有新增证据时不调整盈利推断。",
+          "investmentImpact": "继续观察融资条款与回款、企业 AI 单位任务成本及新增付费使用；本栏不作额外方向性估值判断。",
+          "tags": [
+            "AI",
+            "去重",
+            "融资落地",
+            "付费使用"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-17-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：没有新的合格投资信号",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "相较昨晚 π1 评测，本窗口未核实新的 zero-shot generalization、cross-embodiment transfer、tactile／force integration 或精细操作可比指标，也没有 robot-data efficiency、human intervention rate／uptime 的可靠新增数据。",
+            "未核实 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 的新付费 deployment／design win，或 actuator、hand、sensor、battery、reducer 的可量化成本改善。普通演示、融资转述及旧收购重发不充数。"
+          ],
+          "whyImportant": "分析：能力评测可以提示技术方向，但不会自动变成客户接受度、稳定运行或供应商订单。",
+          "investmentImpact": "观察清单：每百次任务接管数、连续运行小时、跨任务成功率、每有效工作小时成本、相同质量下所需机器人数据量，以及付费部署规模／续约；没有这些证据，不因演示上调零部件需求预测。",
+          "tags": [
+            "机器人",
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-pm",
       "date": "2026-12-16",
       "period": "pm",
