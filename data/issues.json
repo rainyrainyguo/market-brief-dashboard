@@ -4,6 +4,257 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-16-pm",
+      "date": "2026-12-16",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-16T19:00:00-08:00",
+      "summary": "晚报｜覆盖 12/16 08:05–19:00 PST。Anthropic 据报洽谈 170 亿美元购芯融资；TSMC 正式确认得州 2nm 厂；SpaceX／Broadcom 自研芯片仍是知情人计划。π1 出现值得跟踪的长任务与跨本体指标，但不等于七分钟无人接管可靠运行。美股芯片反弹延续到收盘，美元、美债及油价同步上行；选后 AI 监管议程升温，均须区分表态与生效规则。",
+      "cards": [
+        {
+          "id": "2026-12-16-pm-anthropic",
+          "category": "ai",
+          "title": "AI / 科技：Anthropic 据报洽谈 170 亿美元购芯融资",
+          "status": "12/16 午后知情人报道；尚未签约或完成融资",
+          "importance": "高",
+          "body": [
+            "路透援引知情人称，ANT 正与 Blackstone、Apollo、Goldman 等洽谈约 170 亿美元融资，用于购买 NVIDIA 芯片，属于 NVIDIA 推动的外部融资平台；可能在新年敲定。并非已到账资金或已确认等额 NVDA 收入。"
+          ],
+          "whyImportant": "分析：需求兑现越来越依赖资金结构；与早报 OpenAI 扩授信遇阻并存，说明客户间融资渠道可能分化。",
+          "investmentImpact": "观察贷款条款、担保、客户自有资金及付款进度。外部融资→采购／建设→交付回款；未披露条款前，不假定 NVIDIA 已承担某个固定比例损失，也不把循环融资讨论当成已证明的虚假需求。",
+          "tags": [
+            "ANT",
+            "NVDA",
+            "购芯融资",
+            "私募信贷",
+            "尚在谈判"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜融资磋商与限定",
+              "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-pm-pi1",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：π1 的泛化与任务跨度有实质评测",
+          "status": "12/16 公司评测；模型较早发布，午后新增融资报道；结果未独立复现",
+          "importance": "高",
+          "body": [
+            "Physical Intelligence 报告 π1 的 physical task horizon 为 6 分 53 秒，π0.7 为 39 秒。准确含义：对专家遥操作约需该时长的任务，拟合平均完成进度达 50%；不是机器人保证连续无人接管近七分钟，也不是整项任务成功率 50%。",
+            "评测覆盖逾 300 条指令，跨模型共逾万次试验／600 小时；场景、物体留出，但部分短任务在训练中见过，不能全部称 zero-shot。未见本体的真实测试中，π1+thinking 平均任务进度约 95%，π0.7 约 31%；仅两种本体，每方法／机器人／任务 10 次试验。",
+            "本期有长任务、精细操作及 cross-embodiment 信号；未给出可据以认定量产触觉／力控突破、等质量数据成本下降、全天 uptime、硬件经济性或付费复购的新证据。API 为早期 beta。路透知情人称另融资逾 15 亿美元、估值 206 亿美元；融资额和私募估值不等于营收。"
+          ],
+          "whyImportant": "分析：从单技能走向规划、恢复和跨本体迁移，比普通演示更有投资意义；目前仍是有限样本的公司实验，尚不能替代真实部署可靠性。",
+          "investmentImpact": "观察跨本体任务覆盖、每百次接管、失败恢复、连续运行、数据效率及每有效工作小时成本。对 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics 等，不据此直接推断 design win 或 actuator／hand／sensor／battery／reducer 订单；泛化改善能否变成付费部署仍待验证。",
+          "tags": [
+            "Physical Intelligence",
+            "π1",
+            "长任务",
+            "zero-shot 限定",
+            "跨本体",
+            "可靠性",
+            "数据效率",
+            "私募估值"
+          ],
+          "sources": [
+            {
+              "title": "Physical Intelligence｜模型与评测说明",
+              "url": "https://www.pi.website/blog/pi1"
+            },
+            {
+              "title": "Physical Intelligence｜技术报告与指标定义",
+              "url": "https://www.pi.website/download/pi1.pdf"
+            },
+            {
+              "title": "Reuters｜午后融资新披露",
+              "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-pm-tsmc",
+          "category": "semi",
+          "title": "半导体：TSMC 正式确认得州 226 亿美元 2nm 厂",
+          "status": "12/16 15:30 PST 前后公司确认；台湾公告日期为 12/17，属于本窗口",
+          "importance": "高",
+          "body": [
+            "TSMC 公司公告确认 Brazos County 新厂计划采用 2nm，总资本开支预计约 226 亿美元；已启动购地，并向供应链下单定制设备与长交期设施部件。州长此前宣布选址是背景，本期新增为公司确认、制程与采购动作；公告未给量产日期。"
+          ],
+          "whyImportant": "分析：从地方政府消息推进到公司资本开支承诺，对美国先进制程和设备需求更具体；当前仍不是新增晶圆已经出货。",
+          "investmentImpact": "观察 TSM 分年资本开支、补贴条件、建设及量产良率，对 ASML／AMAT／LRCX／KLAC 等只构成潜在需求线索，未披露具体设备份额。不能把总投资额视为未来 12 个月订单或即刻新增产能。",
+          "tags": [
+            "TSM",
+            "得州",
+            "2nm",
+            "资本开支",
+            "设备",
+            "量产日期未定"
+          ],
+          "sources": [
+            {
+              "title": "TSMC｜正式投资公告",
+              "url": "https://pr.tsmc.com/english/news/3364"
+            },
+            {
+              "title": "Reuters｜确认时间及与州长消息的区别",
+              "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-pm-asic",
+          "category": "semi",
+          "title": "半导体：SpaceX／Broadcom 据报开发自研 AI 芯片",
+          "status": "12/16 午后独家报道；知情人计划，非量产 design win 确认",
+          "importance": "高",
+          "body": [
+            "路透称 SpaceX 与 AVGO 正开发用于地面数据中心的 AI 芯片，计划委托 TSMC 制造。一名消息人士称最早 2028 年中生产，但两名人士均称可供制造的设计可能到 2029 年才完成；公司未正式确认该客户项目。"
+          ],
+          "whyImportant": "分析：大型算力买方继续评估 ASIC，增强 GPU 之外的竞争路线，但时间表本身仍不确定。",
+          "investmentImpact": "对 AVGO／TSM 是中长期潜在客户线索；对 NVDA 是客户自研替代风险，不是明年已确定失去份额。观察流片、软件兼容、总拥有成本、资本开支和量产；不能把地面用芯片误写成已部署的太空芯片。",
+          "tags": [
+            "AVGO",
+            "SPCX",
+            "TSM",
+            "定制 ASIC",
+            "2028–2029",
+            "计划未确认"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜开发计划、用途及时间差",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-pm-market",
+          "category": "macro",
+          "title": "宏观 / 市场环境：芯片收涨 6%，美元与美债也走高",
+          "status": "12/16 美股收盘及路透晚间债汇截面；不同市场非完全同步",
+          "importance": "高",
+          "body": [
+            "标普收涨 1.17%、纳指 +1.48%、SOX +6%；MU +7.9%、NVDA +3.4%。早报已讲的 MU／Apple、ST／AWS、Jabil 公告不重复，本期新增是反弹延续到收盘。",
+            "美元指数约 106.59、涨 0.72%；2 年美债约 4.711%，10 年约 4.891%、升 5.2bp。1 月加息 25bp 概率仍逾 80%，属于市场定价。未核实窗口内新 CPI／PPI／PCE、就业／工资、Fed 决定／点阵图、财政发债政策、期限溢价或净资金流实际值。"
+          ],
+          "whyImportant": "分析：风险偏好改善与贴现率上升并存；股价反弹不能被解释成 Fed 转鸽、信用风险或融资问题已经解除。",
+          "investmentImpact": "观察实际利率、信用利差及回款。财政赤字／发债→期限溢价→长端利率；日本债务／JGB 及对冲后回报→潜在资金回流→全球流动性，仍需独立数据；BOJ 加息是待决预期，非本期已执行。区分估值修复与盈利上修。",
+          "tags": [
+            "收盘",
+            "SOX",
+            "MU",
+            "NVDA",
+            "美元",
+            "美债",
+            "Fed 预期",
+            "财政发债",
+            "JGB"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股收盘",
+              "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+            },
+            {
+              "title": "Reuters｜债汇及利率定价",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油反弹扩大；伊方战果声明未获独立确认",
+          "status": "12/16 原油已结算；冲突方声明与核实事实须分开",
+          "importance": "高",
+          "body": [
+            "Brent 结算 86.18 美元／桶、涨 3.62%；WTI 78.34 美元、涨 2.97%。本期新增结算幅度；早报库存及船舶事件不重播。IRGC 又称四艘油轮发生爆炸起火，路透无法立即核实，不能写成已确认四船受损。",
+            "本窗口未核实可比天然气基准新价或停战协议；不将原油需求／过剩预测当成航运已恢复正常。"
+          ],
+          "whyImportant": "分析：油价反弹幅度扩大，给通胀与金融条件增加变量；不能仅凭一日上涨认定能源供需长期反转。",
+          "investmentImpact": "战争→油气、运费／保险→通胀→美债收益率→科技估值；关注实际货流、损坏及修复、天然气区域价差。增长担忧也可能压油价和企业收入，两条传导可同时存在。",
+          "tags": [
+            "中东",
+            "原油结算",
+            "霍尔木兹",
+            "声明未核实",
+            "通胀",
+            "天然气"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜结算与声明核实限定",
+              "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-pm-policy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美方明确谈较低端芯片；选后 AI 监管议程升温",
+          "status": "12/16 新采访与国会政策框架；均非新增生效限制或许可",
+          "importance": "高",
+          "body": [
+            "Trump 向路透解释，对华合作意向涉及较低端芯片；AI 约束取决于中方是否采取相应措施。未披露具体出口许可变更，1/10 贸易休战延期仍不明；不能将早报合作表态外推为先进 GPU 全面放行。",
+            "Jeffries 支持民主党 AI Bill of Rights 框架：独立安全测试、反监控定价，并提出数据中心用工及 token 征费等方向。官方称新一届国会早期拟表决相关决议；框架与拟议决议不等于已有约束力的新法。"
+          ],
+          "whyImportant": "分析：选后政策风险从公司自律建议推进至国会立法议程，执行路径和总统／国会分歧仍然重要。",
+          "investmentImpact": "许可范围→NVDA 可服务市场；测试、劳工与潜在征费→模型发布节奏／数据中心成本→利润率及估值。观察正式法案、适用门槛、税率与生效日，暂不计算确定盈利影响；中期选举已结束，按实际文件跟踪。",
+          "tags": [
+            "芯片出口",
+            "NVDA",
+            "AI 监管",
+            "选后政策",
+            "token 征费提议",
+            "未生效"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Trump 新采访",
+              "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/"
+            },
+            {
+              "title": "Jeffries｜框架与拟表决安排原文",
+              "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+            },
+            {
+              "title": "Reuters｜监管原则具体内容",
+              "url": "https://www.reuters.com/world/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-2026-12-16/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-pm-meta",
+          "category": "ai",
+          "title": "AI / 科技：Meta 据报明年 1 月实施员工 token 预算",
+          "status": "12/16 The Information 内部备忘录报道、路透转述；Meta 未评论",
+          "importance": "中",
+          "body": [
+            "报道指 Meta 将对全职员工设置每月 AI token 预算，逾 1.2 万人已测试；员工用完个人额度可使用组织层面的更大预算。未披露具体额度、节约金额或资本开支下调。"
+          ],
+          "whyImportant": "分析：企业 AI 使用进入成本治理阶段；个人额度不等于禁止使用，更不能直接视为 AI 总需求下降。",
+          "investmentImpact": "观察 META 每项完成工作的 token 成本、生产率和组织总支出，以及模型供应商定价。使用增长→成本约束→路由／模型与采购优化；是否提升利润须由实际效率和财报验证。",
+          "tags": [
+            "META",
+            "AI token",
+            "成本治理",
+            "媒体报道",
+            "生产率"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜预算机制与回应",
+              "url": "https://www.reuters.com/technology/meta-bringing-ai-token-budgets-january-rein-costs-information-reports-2026-12-16/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-am",
       "date": "2026-12-16",
       "period": "am",
