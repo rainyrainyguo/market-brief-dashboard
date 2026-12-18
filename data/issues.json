@@ -4,6 +4,184 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-18-am",
+      "date": "2026-12-18",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-18T08:00:00-08:00",
+      "summary": "早报｜覆盖 12/17 19:00 至 12/18 08:00 PST。BOJ 正式加息至 1.5%，日元与日债反应温和；Williams 强调需求型通胀需要更紧政策。新披露基金流量显示科技获买盘、美国股票整体仍流出。MU 财报内容不重播，仅更新市场反应；Sharon AI 获 4 亿美元 GPU 抵押融资。机器人无合格新增。",
+      "cards": [
+        {
+          "id": "2026-12-18-am-boj",
+          "category": "macro",
+          "title": "宏观 / 市场环境：BOJ 正式加息至 1.5%，不等于全球资金已经回流",
+          "status": "已公布政策；后续加息路径属于预期",
+          "importance": "高",
+          "body": [
+            "BOJ 以 7∶2 决定将政策利率提高 25bp 至约 1.5%，12/21 生效；与昨晚待决状态相比，这是正式新增。日本 11 月核心 CPI 已在昨晚覆盖，不重复。",
+            "路透 00:05 PST 截面：10 年 JGB 约 2.69%、当日升 3.5bp，早前触及 2.72%；美元兑日元约 161.22，日元较早前 160.82 回吐部分升幅。不同资产截面并非共同收盘。"
+          ],
+          "whyImportant": "分析：市场早已预期加息，声明与未来节奏决定边际反应；不能把温和汇率反应当作加息无效或资金流已逆转。",
+          "investmentImpact": "日本收益率／对冲后回报→潜在资金回流→全球风险资产流动性；更高利率也增加日本政府债务成本。观察 JGB 曲线、日元及实际跨境流量，不以一次加息推算美股必跌。",
+          "tags": [
+            "BOJ",
+            "JGB",
+            "日元",
+            "政府债务",
+            "全球流动性"
+          ],
+          "sources": [
+            {
+              "title": "BOJ｜正式决定",
+              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+            },
+            {
+              "title": "Reuters｜日债与汇率反应",
+              "url": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-am-fedflows",
+          "category": "macro",
+          "title": "宏观 / 市场环境：Williams 强调需求通胀，科技基金买盘不代表全面回流",
+          "status": "官员新采访；基金数据为截至 12/16 的一周",
+          "importance": "高",
+          "body": [
+            "Williams 今早接受 CNBC 采访，称通胀动力由供给冲击向需求因素转变，需要更具限制性的政策；未给出确定下次加息时间或幅度。这是官员判断，不是新 FOMC 决议或点阵图。",
+            "今早披露的 LSEG Lipper 数据：截至 12/16 一周，美国股票基金净流出 81 亿美元，科技行业基金净流入 83.9 亿美元，美国债券基金净流出 36.2 亿美元。统计截止早于昨日大涨与 MU 财报，不能用于解释那些事件后的实时资金流。"
+          ],
+          "whyImportant": "分析：板块买盘与整体撤资可并存；增长型通胀和贴现率压力未随科技反弹消失。",
+          "investmentImpact": "AI 投资需求→通胀持续性→Fed 路径／美债→科技估值。观察实际利率、信用利差和后续流量；本窗口未核实新美国 CPI／PPI／PCE、就业／工资、发债方案或期限溢价分解。财政赤字／发债→期限溢价→长端利率仍是观察链，不能当本日已证实因果。",
+          "tags": [
+            "Fed",
+            "Williams",
+            "科技基金",
+            "资金流",
+            "财政发债",
+            "信用利差"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Williams 新采访",
+              "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/"
+            },
+            {
+              "title": "Reuters／Lipper｜基金流量及区间",
+              "url": "https://www.reuters.com/business/finance/bargain-hunting-beaten-down-technology-funds-eases-us-equity-fund-outflows-week-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-am-oil",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油暂稳，战争风险与持续货流并存",
+          "status": "12/18 盘中报价；非结算、非停战确认",
+          "importance": "高",
+          "body": [
+            "路透 05:55 PST 截面：Brent 89.93 美元／桶、涨 0.3%；WTI 81.35 美元、跌 0.2%。昨晚已讲的八艘油轮遇袭与结算涨幅不重播。",
+            "本窗口未核实新停战协议或可比天然气即时报价。路透称中印炼厂延迟签订明年供货合同、商讨更强拒收条款；这是采购谈判，不等于供应已经中断。"
+          ],
+          "whyImportant": "分析：价格暂稳不等于地缘风险解除；实际货流与运输条件比战果数量更能约束供给损失判断。",
+          "investmentImpact": "战争→油气／保险与运输→通胀→美债收益率→科技估值。观察实际装运、合同条款及区域气价；不把风险溢价和实物减产重复计入。",
+          "tags": [
+            "中东",
+            "原油",
+            "天然气",
+            "采购合同",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters／MarketScreener｜盘中与供货谈判",
+              "url": "https://www.marketscreener.com/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-ce7850dddf8cf621"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-am-semi",
+          "category": "semi",
+          "title": "半导体：MU 财报后的新交易日，反弹暂停",
+          "status": "开盘及盘前截面；不是收盘或新财报",
+          "importance": "高",
+          "body": [
+            "美股 06:30 PST 开盘：标普 +0.04%、纳指 −0.08%、道指 +0.38%。较早的路透盘前报道 MU 跌约 5.4%，AMD −2.1%、INTC −2.8%、AVGO −1%；这些不是同时刻报价，也不是最终日收益。",
+            "MU 营收、指引与需求风险已在昨晚覆盖，本期不当作新披露重写；未核实新的出口许可放宽或生效禁令。"
+          ],
+          "whyImportant": "分析：财报兑现后，资金开始检验反弹的持续性；价格回落本身不证明 HBM 合约失效，也不证明整个 AI 周期结束。",
+          "investmentImpact": "观察 DRAM／NAND 量价、客户融资与付款、HBM 履约及当日后续交易。选后监管、贸易／关税变化须以正式文件为准，不能将昨日听证提案当成今早已经生效的规则。",
+          "tags": [
+            "MU",
+            "AMD",
+            "INTC",
+            "AVGO",
+            "盘前与开盘",
+            "出口政策"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜开盘",
+              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+            },
+            {
+              "title": "Reuters／Yahoo｜较早盘前截面",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-am-sharon",
+          "category": "ai",
+          "title": "AI / 科技：Sharon AI 获 4 亿美元 GPU 抵押融资",
+          "status": "12/18 公司公告；授信不等于全部提款或收入",
+          "importance": "高",
+          "body": [
+            "Sharon AI 宣布与 Brookfield 签订 4 亿美元承诺高级担保、GPU 抵押 SPV 债务融资，以 GPU 与已签客户现金流支持；公司并称悉尼此前宣布的 8,000 张 NVIDIA B300 集群基础设施已部署。",
+            "超过 68,000 张 GPU 的 2026–2027 部署仍是计划；基础设施部署不等于全部验收、满负荷使用或现金回款。"
+          ],
+          "whyImportant": "分析：AI 需求兑现依赖融资与客户合同质量；本案例显示有抵押项目仍能获得资本，不能外推所有 neocloud 都融资无忧。",
+          "investmentImpact": "对 SHAZ／NVDA，观察提款条件、融资成本、客户验收、利用率与回款；融资→采购／部署→付费使用才形成现金流。4 亿美元不是新增等额 NVDA 收入或客户营收。",
+          "tags": [
+            "SHAZ",
+            "NVDA",
+            "Brookfield",
+            "GPU 融资",
+            "B300",
+            "回款"
+          ],
+          "sources": [
+            {
+              "title": "Sharon AI｜原始公告",
+              "url": "https://en.prnasia.com/releases/global/sharon-ai-secures-us-400-million-gpu-backed-debt-facility-with-brookfield-561221.shtml"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无合格新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控与精细操作、robot-data efficiency 的新可比改善，也没有 human intervention rate／uptime、新付费 deployment／design win 或硬件成本的合格新增。普通演示与旧闻重发不计入。"
+          ],
+          "whyImportant": "分析：机器人能力到可投资订单之间仍需可靠性、客户验收和经济性证据。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Gemini Robotics、Physical Intelligence：每百次接管、连续运行、跨场景成功率、付费续约，以及 actuator／hand／sensor／battery／reducer 成本；不凭演示上调订单。",
+          "tags": [
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-pm",
       "date": "2026-12-17",
       "period": "pm",
