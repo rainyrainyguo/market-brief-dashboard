@@ -4,6 +4,189 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-17-pm",
+      "date": "2026-12-17",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-17T19:00:00-08:00",
+      "summary": "晚报｜覆盖 12/17 08:10–19:00 PST。Micron 财报后需求风险成为焦点：当季强劲、下一季仍增长，但许可、融资与消费市场影响展望。美股收盘反弹扩大，油价与美债收益率同步走高；BOJ 决定在本期截止时尚未核实。Anthropic 推出生物学猜想及验证资助计划；机器人无合格新增，不重播早报建厂和昨晚 π1。",
+      "cards": [
+        {
+          "id": "2026-12-17-pm-mu",
+          "category": "semi",
+          "title": "半导体：Micron 创纪录财报后，市场转向需求持续性",
+          "status": "12/17 盘后公司财报／管理层展望；盘后股价为报道截面",
+          "importance": "高",
+          "body": [
+            "FY27 Q1 营收 636.13 亿美元，前季 542.29 亿、去年同期 136.43 亿；GAAP EPS 41.19 美元、非 GAAP 39.93 美元，非 GAAP 毛利率 87.0%。调整后自由现金流 365.2 亿美元，净资本开支 117.3 亿美元；新增回购授权 360 亿美元，授权不等于已执行。",
+            "Q2 营收指引 680 亿美元±15 亿，非 GAAP EPS 43.50±1 美元，毛利率约 87%。按营收中值计算环增约 6.9%，低于 Q1 的约 17.3%；增长放缓不等于营收环比下滑。路透盘后报道股价跌逾 6%，不是最终盘后收盘价。",
+            "管理层称出口许可、数据中心监管／融资及消费疲弱影响需求展望，预计对 2027、2028 年行业总市场需求的影响为个位数百分比；不是已确认 MU 营收同比下降个位数。公司仍称 2027 年 HBM 售罄且量价确定。财报后新增说明：Marcy 新基地约 2031 年开始支持生产，2028 年是现有洁净室的开发／送样节点。"
+          ],
+          "whyImportant": "分析：强现金流和 HBM 合约提供支撑，但高盈利能否延续取决于需求、价格与供给；回购不能消除周期风险。",
+          "investmentImpact": "观察 DRAM／NAND 量价、客户融资与合约履约、HBM 转换及资本开支。客户现金保证金在融资现金流列报，不能直接加进自由现金流。对 MU／SNDK／SK Hynix 的判断须区分 HBM 与消费 NAND，不把全行业展望下修机械套成各公司 EPS 降幅。",
+          "tags": [
+            "MU",
+            "HBM",
+            "NAND",
+            "财报",
+            "需求展望",
+            "现金流"
+          ],
+          "sources": [
+            {
+              "title": "Micron｜财报及指引",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+            },
+            {
+              "title": "Micron｜管理层准备稿",
+              "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+            },
+            {
+              "title": "Reuters｜需求风险及盘后反应",
+              "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-pm-market",
+          "category": "macro",
+          "title": "宏观 / 市场环境：纳指收涨 4.14%，10 年美债逼近 5%",
+          "status": "已发生的收盘／债券截面；发债扩张为预期",
+          "importance": "高",
+          "body": [
+            "标普收涨 3.19%、纳指 4.14%、道指 2.21%，NVDA +11.9%。本期新增是早盘反弹延续到收盘；不能把涨幅解释为出口调查解除，亦不能把正常时段反弹归因于其后发布的 MU 财报。",
+            "路透 11:55 PST 债券截面：10 年美债约 4.979%、升 8.42bp，2–10 年利差约 20bp。报道将避险需求下降、油价与德国收益率上行列为因素；明年美国发债增加及偏向短中期限是市场判断，非本期新公布的拍卖方案。"
+          ],
+          "whyImportant": "分析：风险偏好修复与更高贴现率同时存在；反弹幅度不能替代盈利、信用和真实资金流证据。",
+          "investmentImpact": "财政赤字／发债压力→期限溢价→长端利率→科技估值，但本期没有核实新的期限溢价分解，不能把全部利率涨幅归因财政。美国 CPI／PPI／PCE、工资、Fed 决定／点阵图及全市场信用利差／净流量未核实新发布；早报初请不重复。",
+          "tags": [
+            "收盘",
+            "NVDA",
+            "美债",
+            "财政发债",
+            "期限溢价",
+            "信用与资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股收盘",
+              "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+            },
+            {
+              "title": "Reuters／Fidelity｜债市与发债预期",
+              "url": "https://www.fidelity.com/news/article/us-markets/202612171455RTRSNEWSCOMBINED_L2N47S137_1"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-pm-oil",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油结算涨约 4%，航运风险重新定价",
+          "status": "12/17 已结算；袭击规模为海事安全消息源报道",
+          "importance": "高",
+          "body": [
+            "Brent 结算 89.66 美元／桶、涨 4.04%；WTI 81.51 美元、涨 4.05%，较早报盘中继续上行。路透援引海事安全消息源称，过去 24 小时中东至少八艘油轮遭袭；这与早报伊方自行宣称“四船起火”的证据层级不同，仍不能等同八船沉没或同等供给损失。",
+            "本期未核实新美伊停战协议或可比天然气新即时报价；不能根据船舶数量推算已损失的原油／LNG 产量。"
+          ],
+          "whyImportant": "分析：航运与运保费风险可以在货流仍持续时抬升油价；需求忧虑并未因此消失。",
+          "investmentImpact": "战争→油气与运输成本→通胀→美债收益率→高估值科技。观察实际装运、修复和区域天然气价格；区分原油风险溢价与实际减产，不把二者重复计入。",
+          "tags": [
+            "中东",
+            "原油结算",
+            "航运",
+            "通胀",
+            "天然气"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜结算及海事消息源",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-pm-japan",
+          "category": "macro",
+          "title": "宏观 / 市场环境：日本通胀升温，BOJ 决定仍待核实",
+          "status": "日本数据为报道事实；BOJ 加息与 Fed 路径是预期",
+          "importance": "高",
+          "body": [
+            "日本时间 12/18 公布的 11 月核心 CPI 同比 2.6%，路透称为一年最快；日本日期已进入周五，但属于本期美国周四晚间窗口。市场预计 BOJ 从 1.25% 加至 1.5%，本期截止 19:00 PST 尚未核实正式决定，不能写成已经加息。",
+            "随后亚洲汇市报道截面：美元兑日元约 161.59，美元指数约 106.2；Fed 1 月加息 25bp 隐含概率约 84%，属于期货定价而非新 Fed 决策。"
+          ],
+          "whyImportant": "分析：预期中的加息不保证日元升值；利差、最终利率预期和声明可能比当次幅度更重要。",
+          "investmentImpact": "日本收益率／对冲后回报→潜在资金回流→全球风险资产流动性；日本债务利息负担也是约束。观察正式决定、投票、JGB 与汇率反应，本期无新增可验证的日本资金撤离规模或 JGB 报价，不提前宣告全球流动性收缩。",
+          "tags": [
+            "日本",
+            "CPI",
+            "BOJ 预期",
+            "日元",
+            "美元",
+            "Fed 预期",
+            "全球流动性"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜日本通胀与 BOJ 会前报道",
+              "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/"
+            },
+            {
+              "title": "Reuters｜亚洲债汇预期截面",
+              "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-pm-science",
+          "category": "ai",
+          "title": "AI / 科技：Anthropic 开放生物学猜想，承诺最多 1 亿美元验证资助",
+          "status": "12/17 公司发布；候选发现并非已验证科学突破",
+          "importance": "高",
+          "body": [
+            "Claude Conjectures 将数万条候选线索筛成数百条公开猜想，并提供最多 1 亿美元资助供研究人员验证。公司称四项已有初步实验支持；同时承认部分可能错误或已为科学界所知。不是数万项已证明的发现，也不是新增营收。"
+          ],
+          "whyImportant": "分析：AI 从提出答案走向可检验科研命题，商业价值取决于独立实验、复现及科研工作流采用。",
+          "investmentImpact": "对 ANT 是科研应用与模型能力信号，不能立即计入药物收入或确定生产率收益。观察验证成功率、实验成本、付费采用与合作条款；资助上限不是已支出金额。",
+          "tags": [
+            "ANT",
+            "AI for Science",
+            "生物学",
+            "实验验证",
+            "资助"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic｜原始发布及限定",
+              "url": "https://www.anthropic.com/conjectures"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无合格实质新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实新的 zero-shot／cross-embodiment、触觉力控与精细操作、机器人数据效率，或接管率／uptime 可比改善；亦未核实所跟踪公司的新付费部署／design win 与执行器、手、传感器、电池、减速器成本突破。π1 评测已在此前覆盖，不再重播。"
+          ],
+          "whyImportant": "分析：融资和普通演示不足以证明可规模化交付；本期不据此调整供应链订单判断。",
+          "investmentImpact": "持续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Gemini Robotics、Physical Intelligence：每百次任务接管、连续运行、跨场景成功率、单位有效工作成本及付费续约。",
+          "tags": [
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-am",
       "date": "2026-12-17",
       "period": "am",
