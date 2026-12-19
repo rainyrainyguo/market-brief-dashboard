@@ -4,6 +4,136 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-18-pm",
+      "date": "2026-12-18",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-18T19:00:00-08:00",
+      "summary": "晚报｜覆盖 12/18 08:00–19:00 PST。大盘收盘继续反弹，但 MU 下跌、SOX 基本持平，不能把普涨等同芯片需求改善。长端美债与美元维持偏强，油价结算分化。Anthropic 新增限制公开模型用于 LLM 研发的政策；机器人没有本窗口合格新增，Atlas 较早发布的试验指标不冒充今日突破。",
+      "cards": [
+        {
+          "id": "2026-12-18-pm-close",
+          "category": "semi",
+          "title": "半导体 / 市场：大盘继续涨，MU 收跌 6.2%、SOX 仅微涨",
+          "status": "12/18 已收盘；不是新财报",
+          "importance": "高",
+          "body": [
+            "标普收涨 1.46%、纳指 1.92%、道指 1.23%；MU −6.2%，SOX 约 +0.1%。VIX 收于 17.39。本期新增是早报开盘之后的最终分化；MU 财报已于昨日盘后发布，不把它误写成今晚待公布。"
+          ],
+          "whyImportant": "分析：风险偏好回升已扩展到芯片以外，但没有消除存储需求与客户融资担忧；指数反弹不能替代盈利上修。",
+          "investmentImpact": "对 MU／SNDK／SK Hynix 继续区分 HBM、普通 DRAM 与消费 NAND；观察量价、合约履约与回款。期权到期可能放大成交量，成交额不等于净资金流入；不把单日下跌推断成行业周期已结束。",
+          "tags": [
+            "MU",
+            "SOX",
+            "收盘",
+            "VIX",
+            "存储周期",
+            "期权到期"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜收盘与板块分化",
+              "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美元与利率仍构成估值约束，油价结算分化",
+          "status": "美债／汇市为晚间报道截面；Fed 路径为期货定价",
+          "importance": "高",
+          "body": [
+            "路透美国午后截面：2 年美债约 4.815%、10 年约 4.979%，2–10 年利差约 16bp；期货定价明年约 58bp 紧缩，不是 Fed 已决定加息次数。另一路透债汇截面美元指数约 106.29、美元兑日元约 161.68；与早报日本时段不同步，不能将其当共同收盘。",
+            "WTI 结算 81.25 美元／桶、较前日跌 0.26 美元；Brent 约 90.02 美元、涨 0.36 美元。中东袭击及 BOJ 加息已在早报覆盖；本窗口未核实新美伊停战协议、天然气可比新价或日本跨境资金回流实绩。"
+          ],
+          "whyImportant": "分析：股票上涨、美元偏强与高收益率并存，说明风险偏好修复不等于金融条件全面放松。",
+          "investmentImpact": "战争→油气／运保费→通胀→美债→科技估值；日本收益率／对冲回报→潜在回流→全球流动性；财政赤字／发债→期限溢价→长端利率。以上是传导链，本窗口未核实新的美国发债方案、期限溢价分解、信用利差、净资金流、CPI／PPI／PCE、工资就业或 FOMC／点阵图变化。Williams 采访与周度流量已在早报覆盖；选后贸易、关税和监管仍须依据正式文件，不能把预期当已生效政策。",
+          "tags": [
+            "美债",
+            "美元",
+            "日元",
+            "原油",
+            "中东",
+            "Fed 预期",
+            "财政发债",
+            "信用与流动性"
+          ],
+          "sources": [
+            {
+              "title": "Reuters／Fidelity｜午后美债与期货定价",
+              "url": "https://www.fidelity.com/news/article/us-markets/202612181456RTRSNEWSCOMBINED_L2N47T0MN_1"
+            },
+            {
+              "title": "Reuters｜债汇与原油结算",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-pm-anthropic",
+          "category": "ai",
+          "title": "AI / 科技：Anthropic 限制公开模型用于 LLM 预训练研发",
+          "status": "12/18 公司新政策；并非政府已生效监管",
+          "importance": "高",
+          "body": [
+            "公司宣布，从下一款 Opus 起阻止 LLM 预训练研究请求，范围涵盖数据、分词器、架构、优化器和扩展研究；同时披露已针对公开模型的训练作调整，以放慢其在特定 LLM 研发领域的能力增长。",
+            "公司称普通编码、非 LLM 机器学习不在目标范围；下一款 Opus 的大部分强化学习与 kernel 工作不会被直接阻止，但不等于这些领域不受训练层面的能力限制。内部研究模型不受同样限制；公开产品可能误拦合法研究，应用中可回退早期模型，API 可选择接入回退。"
+          ],
+          "whyImportant": "分析：模型供应商开始主动划定研发用途边界，对研究客户的工具选择、可用能力和商业竞争有影响；不能将局部限制等同所有编码能力下降。",
+          "investmentImpact": "对 ANT 观察研发客户留存、替代工具需求、误拦率与商业成本；这是使用政策与能力治理信号，尚无可量化营收或盈利影响。若行业跟随，模型研发资源与能力的分布可能变化，但不能据此直接推算 GPU 需求升降。",
+          "tags": [
+            "ANT",
+            "Opus",
+            "LLM 研发",
+            "使用政策",
+            "模型能力",
+            "商业边界"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic｜原始政策与范围限定",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            },
+            {
+              "title": "Reuters｜美国 12/18 晚间报道（UTC 日期 12/19）",
+              "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无本窗口合格新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实本窗口新增的 zero-shot generalization、cross-embodiment transfer、触觉力控／精细操作、robot-data efficiency、接管率／uptime 改善，或付费 deployment／design win、硬件经济性突破。",
+            "Atlas 98% 完成率相关报道追溯至较早发布的原始试验报告，今天转述不算新突破；该完成率包含人工协助，不能解释为 98% 无人干预成功。此处仅作来源时间与指标限定，不作为本期新增投资信号。"
+          ],
+          "whyImportant": "分析：完成任务、无人工接管和生产线可靠运行是不同指标；旧试验转述不能作为新订单催化。",
+          "investmentImpact": "继续观察 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Gemini Robotics、Physical Intelligence：每百次接管、连续运行、跨场景成功率、数据需求及单位有效工作成本；actuator／hand／sensor／battery／reducer 订单须有客户或供应商实证。",
+          "tags": [
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署",
+            "旧闻去重"
+          ],
+          "sources": [
+            {
+              "title": "Boston Dynamics｜较早试验原文，仅供指标核对",
+              "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-am",
       "date": "2026-12-18",
       "period": "am",
