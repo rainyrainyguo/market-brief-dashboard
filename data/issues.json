@@ -4,6 +4,116 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-19-am",
+      "date": "2026-12-19",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-19T08:05:33-08:00",
+      "summary": "早报｜覆盖 12/18 19:00 至 12/19 08:05 PST。新增重点是台湾将调查美国新实体清单涉及企业；美方规则已于 12/18 生效，不能与芯片追踪提案混淆。胡塞武装声称袭击沙特三座电站，完整战果未获沙特确认。周末未核实新宏观数据、可比市场报价及 AI／机器人重大商业进展，不重播周五行情和旧演示。",
+      "cards": [
+        {
+          "id": "2026-12-19-am-export",
+          "category": "semi",
+          "title": "半导体 / 政策：台湾启动跟进调查，出口限制从表态进入执行核查",
+          "status": "12/19 台湾部门表态；美方清单为 12/18 已生效规则",
+          "importance": "高",
+          "body": [
+            "台湾经济部门今早表示，将分析美国新实体清单所涉台湾企业出口数据并走访相关企业，以核查是否违反台湾贸易规定，并采取措施防止非法出口及转运。本期新增是台湾后续调查；调查不等于所有被访企业已被认定违法。",
+            "核对美方原文：BIS 新增 47 个实体、涉及 12 个目的地，并修订三个既有条目；规则明确 12/18 生效，正式刊登预定 12/22。名单包含 Megaspeed 印尼单位及部分云／转运企业，相关许可通常按推定拒绝审查；不能误写成整个地区所有芯片交易被禁止。该规则较早公布，列作本次调查的政策背景。"
+          ],
+          "whyImportant": "分析：实体核查与转运链条合规会影响客户可服务范围、交易时点和收入兑现；政治上声称意见统一，不能替代具体许可和法规。",
+          "investmentImpact": "对 NVDA、AMD、服务器与云供应链观察客户身份、最终用途、许可及回款。清单→客户／渠道限制→交付和收入风险；未披露受影响订单金额，不能直接计算盈利损失。区别已生效实体规则与尚在讨论的芯片定位／远程停用要求；选后政策看实际文件。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "BIS",
+            "实体清单",
+            "台湾调查",
+            "出口合规"
+          ],
+          "sources": [
+            {
+              "title": "BIS／Federal Register｜生效日与规则原文",
+              "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+            },
+            {
+              "title": "Reuters｜12/19 台湾后续调查",
+              "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：胡塞武装声称袭击电站，损失与价格影响尚待核实",
+          "status": "冲突方声明；没有确认三座电站全部受损",
+          "importance": "高",
+          "body": [
+            "胡塞武装 12/19 称袭击沙特 Jazan 地区三座电站，沙特未立即确认这一完整说法。路透同时提到，沙特此前已确认 Al Madaya 电站遭飞行物击中、变压器起火并短暂影响有限用户；此前单一事件的确认，不能替代对最新三站声明的核实。",
+            "本窗口未核实新美伊停战协议、油气实际减产或可比新原油／天然气报价。周五结算与债汇数据已在昨晚覆盖，不将旧报价写成周六新交易反应。"
+          ],
+          "whyImportant": "分析：风险可能从航运延伸至电力基础设施，但声明、实际损坏及能源出口影响必须分开。",
+          "investmentImpact": "战争→能源／运保成本→通胀→美债收益率→科技估值。观察沙特确认、修复与出口货流。本窗口未核实新 CPI／PPI／PCE、就业／工资、Fed 决定／点阵图、美元与信用利差／净资金流、美国财政发债或期限溢价分解；日本 JGB／日元与潜在资金回流也无新增实绩。财政／发债→长端利率、日本收益率→全球流动性均保留为观察链，不冒充已发生变化。",
+          "tags": [
+            "中东",
+            "胡塞武装",
+            "电力基础设施",
+            "战果待核实",
+            "油气",
+            "通胀与估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜双方确认范围与声明限定",
+              "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-am-ai",
+          "category": "ai",
+          "title": "AI / 科技：没有核实新的重大商业变化",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "Anthropic 公开模型研发限制已在昨晚覆盖，本窗口未核实新的生效细则、客户流失、收入变化或大额签约。较早财报、融资和合作消息的周末转述不作为新催化。"
+          ],
+          "whyImportant": "分析：产品政策可能影响使用，但没有客户与财务证据时，不把讨论热度当成盈利变化。",
+          "investmentImpact": "观察付费使用、客户留存、单位任务成本与融资落地；本期不据旧新闻调整模型公司或 GPU 供应商估值判断。",
+          "tags": [
+            "AI",
+            "去重",
+            "付费使用",
+            "客户留存"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-19-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无合格实质新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控与精细操作、robot-data efficiency、human intervention rate／uptime 的可比突破，也未核实新付费 deployment／design win 或硬件成本改善。新平台展示、CES 预告和旧管理层远期营收猜测不充数。"
+          ],
+          "whyImportant": "分析：演示、商业预测与可重复运行／付费验收的证据强度不同，不能据展示推断量产需求。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence：每百次接管、连续运行、跨场景成功率、付费续约、数据需求及 actuator／hand／sensor／battery／reducer 单位成本。",
+          "tags": [
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-pm",
       "date": "2026-12-18",
       "period": "pm",
