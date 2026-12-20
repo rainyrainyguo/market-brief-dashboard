@@ -4,6 +4,108 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-19-pm",
+      "date": "2026-12-19",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-19T18:56:04-08:00",
+      "summary": "晚报｜覆盖 12/19 08:05–18:56 PST。主要新增是 Ras Isa 港行动后，胡塞武装威胁沙特红海港口；尚无据此确认的港口关闭、油气出口损失或新价格反应。AI、半导体与机器人没有核实到符合本窗口标准的重大商业新增，不重播早报清单调查、旧财报和产品演示。",
+      "cards": [
+        {
+          "id": "2026-12-19-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：红海港口威胁升级，实际货流影响仍待核实",
+          "status": "联军行动与冲突方威胁须分别归因",
+          "importance": "高",
+          "body": [
+            "路透 12/19 11:47 PST 报道：沙特领导的联军称对三艘涉嫌向胡塞控制的 Ras Isa 港运送资源的船只采取行动，未披露更多船只细节；胡塞武装随后威胁沙特红海港口，要求人员与船舶撤离。新增为港口行动及报复威胁，早报三座电站声明不重复。",
+            "不能将撤离威胁写成港口已经关闭、三船已经沉没，或已确认油气减产。本窗口未核实新美伊停战协议、可比原油／天然气即时报价或市场重新开盘后的反应。"
+          ],
+          "whyImportant": "分析：风险可能影响红海港口、绕航和运保费，但需要港方、船东与实际货流证据，不能仅据威胁估算供给损失。",
+          "investmentImpact": "战争→油气／运保成本→通胀→美债收益率→高估值科技。观察港口运营、船舶通行及区域气价。本窗口未核实新美国 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、美元／信用利差／净资金流、财政发债或期限溢价数据；日本 JGB／日元与资金回流也无新增实绩。财政／发债→长端利率、日本收益率→全球流动性仍是观察链，非本日已证实变化。",
+          "tags": [
+            "中东",
+            "红海",
+            "Ras Isa",
+            "港口威胁",
+            "油气",
+            "通胀与估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜行动与威胁的分别归因",
+              "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+            },
+            {
+              "title": "Saudi Gazette｜联军发言人表态",
+              "url": "https://saudigazette.com.sa/article/667092/saudi-arabia/coalition-targets-vital-houthi-resources-at-ras-isa-port-takes-action-against-three-vessels"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-pm-semi",
+          "category": "semi",
+          "title": "半导体：无新的合格订单、财报或生效规则变化",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "台湾跟进实体清单调查已在早报覆盖；未核实本窗口新增许可决定、订单取消金额、重大 design win 或公司财报。周五股价与较早 Huawei／SpaceX 芯片报道不重播。"
+          ],
+          "whyImportant": "分析：旧闻重新传播不等于公司未来收入或监管状态发生变化。",
+          "investmentImpact": "对 NVDA／AMD／MU 及设备、存储供应链继续观察许可、客户验收与回款。选后贸易／关税／监管以正式文件为准，未量化订单影响前不机械调整 EPS 或估值。",
+          "tags": [
+            "半导体",
+            "出口合规",
+            "订单兑现",
+            "去重"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-19-pm-ai",
+          "category": "ai",
+          "title": "AI / 科技：没有核实新的重大商业进展",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实本窗口新的重大付费合作、融资交割、客户留存或利润率数据。旧产品更新、评论与人员观点不作为本期盈利催化；Anthropic 研发使用限制已在此前覆盖。"
+          ],
+          "whyImportant": "分析：能力、讨论热度与商业兑现不同；缺少新增财务证据时保持判断限定。",
+          "investmentImpact": "观察企业付费使用、单位任务成本、供应商回款与融资条款，不据周末评论推算 AI 总需求变化。",
+          "tags": [
+            "AI",
+            "商业兑现",
+            "单位成本",
+            "去重"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-19-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无合格实质新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实新的 zero-shot generalization、cross-embodiment transfer、触觉力控／精细操作、robot-data efficiency、human intervention rate／uptime 指标改善，或付费 deployment／design win 与硬件成本突破；旧论文转述、CES 预告与普通演示不计入。"
+          ],
+          "whyImportant": "分析：从试验到可持续部署，需要可比可靠性、客户验收和单位经济性数据。",
+          "investmentImpact": "持续观察 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 的接管频率、连续运行、跨场景成功率、数据需求与付费续约，以及 actuator／hand／sensor／battery／reducer 成本。",
+          "tags": [
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-am",
       "date": "2026-12-19",
       "period": "am",
