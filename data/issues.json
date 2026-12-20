@@ -4,6 +4,110 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-20-am",
+      "date": "2026-12-20",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-20T08:01:40-08:00",
+      "summary": "早报｜覆盖 12/19 18:56 至 12/20 08:01 PST。主要新增：沙特领导的联军称吉达 LPG 企业遭无人机击中；实际损失与油气出口影响尚未量化。半导体、AI 与机器人没有核实到窗口内符合标准的重大新增，不以周末重发的旧公告凑数。",
+      "cards": [
+        {
+          "id": "2026-12-20-am-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：吉达 LPG 企业遭袭报告，风险从威胁转向设施事件",
+          "status": "联军声明；损失及供应影响待核实",
+          "importance": "高",
+          "body": [
+            "路透于 12/19 23:00 PST 报道：沙特领导的联军称，胡塞无人机击中吉达 Khazeen Gas Co；胡塞尚未认领，未公布相关影像。这是相较上期红海港口威胁的实质新增，但不能视为独立确认全部战果。",
+            "Khazeen 为沙特 National Gas and Industrialization Company 的全资子公司，经营 LPG（液化石油气）储存与灌装；不是 LNG 出口终端。报道未量化损毁、停运时间或供给损失，不能据此宣称天然气出口中断。"
+          ],
+          "whyImportant": "分析：设施事件使报复风险更具体，但 LPG 灌装、原油出口和 LNG 供应是不同环节。需以现场确认、恢复时间和真实货流判断盈利影响，不能用袭击声明直接推算能源缺口。",
+          "investmentImpact": "观察链：战争→油气／运保成本→通胀→美债收益率→高估值科技／半导体估值。本窗口未核实可比新油气报价及市场价格反应，也未核实新 CPI／PPI／PCE、就业／工资、Fed 决议／点阵图、美元、信用利差或净资金流变化。美国赤字／发债→期限溢价→长端利率，日本 JGB 收益率→资金回流→全球风险资产流动性，均为继续追踪的分析链，未获本窗口新增数据验证。选后财政、贸易、关税及监管以正式落地文件为准；不把预期、传闻写成政策变化。",
+          "tags": [
+            "中东",
+            "吉达",
+            "LPG",
+            "设施风险",
+            "供应待核实",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜吉达袭击报告（原始报道）",
+              "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/"
+            },
+            {
+              "title": "Internazionale／Reuters｜可读取转载与 LPG 业务说明",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-am-semi",
+          "category": "semi",
+          "title": "半导体：无合格实质新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实本窗口新增重大订单、财报、客户验收或生效规则。三星 Texas 扩产报道可追溯至 12/16，台湾实体清单后续调查已在昨日早报覆盖，不作为今日催化。"
+          ],
+          "whyImportant": "分析：重发旧投资计划不等于新增资本开支或已兑现收入；调查不等于违法认定。",
+          "investmentImpact": "观察 NVDA／AMD 的许可与客户回款、MU 的交付与价格、代工及设备订单兑现；能源、利率风险需要与公司盈利证据分别评估。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "MU",
+            "合规",
+            "订单兑现",
+            "去重"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-20-am-ai",
+          "category": "ai",
+          "title": "AI / 科技：无新的重大商业证据",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实本窗口足以改变未来 1–12 个月判断的新大额付费合作、融资交割、留存或利润率数据；旧产品政策与周末评论不重播。"
+          ],
+          "whyImportant": "分析：产品热度和能力展示需要转化为付费、成本或现金流证据，才能支持估值调整。",
+          "investmentImpact": "观察企业付费使用、单位任务成本、客户留存与供应商回款；本期不据旧闻推算 AI 总需求变化。",
+          "tags": [
+            "AI",
+            "商业兑现",
+            "单位成本",
+            "现金流"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-20-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无合格实质新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实新的 zero-shot generalization、cross-embodiment transfer、触觉／力控与精细操作、robot-data efficiency、human intervention rate／uptime 可比改善，也未核实新付费 deployment／design win 或硬件经济性突破；普通演示不计入。"
+          ],
+          "whyImportant": "分析：投资信号需要可重复的真实部署可靠性、客户验收和单位经济性，展示不能代替商业订单。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence：跨场景成功率、接管频率、连续运行、数据需求与付费续约，以及 actuator／hand／sensor／battery／reducer 成本。",
+          "tags": [
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-pm",
       "date": "2026-12-19",
       "period": "pm",
