@@ -4,6 +4,134 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-20-pm",
+      "date": "2026-12-20",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-20T19:00:00-08:00",
+      "summary": "晚报｜覆盖 12/20 08:01–19:00 PST。首要新增是参议院出口管制法案组合获通过的官方确认，尚非新法律已生效；周日晚间原油上涨，美债与 Fed 加息预期仍约束科技估值。中国 LPR 如期不变。AI 商业与机器人指标未核实重大新增，不重播今早吉达袭击及旧财报。",
+      "cards": [
+        {
+          "id": "2026-12-20-pm-semi",
+          "category": "semi",
+          "title": "半导体 / 政策：参议院通过出口管制组合，下一步看众议院与签署",
+          "status": "参院通过已确认；尚未核实成为法律",
+          "importance": "高",
+          "body": [
+            "12/20 官方公告确认，参议院已于当日凌晨通过包含 AI OVERWATCH、Chip Security、MATCH 的出口管制组合；路透 11:55 PST 报道众议院拟于周一审议。事件发生在今早之前，本期新增是此前未覆盖、现已核实的立法进展，不误称投票发生于下午。",
+            "官方说明分别涉及先进 AI 芯片出口限制、防转运的芯片安全机制，以及与盟友协调关键半导体设备管制。Cotton 公告将位置验证列为可能机制之一；不能写成所有芯片已被强制安装定位或远程停用功能。"
+          ],
+          "whyImportant": "分析：政策风险由提案讨论推进至参院通过，可能同时影响芯片可服务市场、交付合规和设备销售；但众院审议、总统签署与具体实施仍是不同关口。",
+          "investmentImpact": "NVDA／AMD 看许可、客户范围与交付成本；ASML 及设备链看最终适用设备和维护服务条款。政策→可服务市场／交付节奏→收入与风险溢价。暂未披露受影响订单金额，不直接换算 EPS 损失；不把立法支持者表态当成已生效全面禁售。观察周一众院文本及后续签署、实施文件。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "ASML",
+            "出口管制",
+            "立法进展",
+            "生效待定"
+          ],
+          "sources": [
+            {
+              "title": "参议院银行委员会｜通过消息及三项法案概述",
+              "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+            },
+            {
+              "title": "Senator Cotton｜芯片安全机制与程序状态",
+              "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+            },
+            {
+              "title": "Reuters／StreetInsider｜众院周一拟审议",
+              "url": "https://www.streetinsider.com/Reuters/US%2BSenate%2Bpasses%2Bexport-control%2Blegislation%2Bamid%2BNvidia%2Bconcerns/27497909.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油重开上涨，利率约束未消失",
+          "status": "区分实际报价、政策结果与市场预期",
+          "importance": "高",
+          "body": [
+            "实际报价：路透截至 12/20 17:16 PST 的快照，Brent 期货 90.50 美元／桶、涨 0.53%；WTI 二月合约 81.19 美元、涨 0.62%。一月 WTI 即将到期且交投稀少，不能把二月报价与周五一月结算价直接比较。早报吉达 LPG 事件不重播，未核实新增可量化油气减产或天然气价格。",
+            "利率／汇率快照：路透周日晚间报道美债 10 年期 4.987%、2 年期 4.826%，美元兑日元约 161.70。市场隐含 1 月 Fed 再加息概率约 83%，属于定价而非决议；本窗口没有新点阵图。",
+            "已发生政策结果：北京时间 12/21 公布的一年期／五年期 LPR 分别维持 3.00%／3.50%，符合路透调查预期；不能把未来宽松展望写成今天已降息。"
+          ],
+          "whyImportant": "分析：原油走高与高美债收益率使科技股的成本和折现率风险并存；中国利率按兵不动也未提供超预期宽松。股市反弹本身不能证明这些风险已解除。",
+          "investmentImpact": "战争→油气／运保费→通胀→美债收益率→高估值科技／半导体。继续观察港口货流、实际损失与能源报价；未核实新停战协议。美国财政赤字／发债→期限溢价→长端利率，日本 JGB 收益率→资金回流→全球流动性，均是分析链，本期没有新期限溢价分解、日本资金回流、信用利差或净资金流数据；不能据汇率单点宣称全球流动性收缩。CPI／PPI／PCE、就业和工资本窗口无新实绩，后续通胀预测不当作公布值。选后监管新增见出口法案栏；财政、贸易、关税仍以正式文件为准。",
+          "tags": [
+            "Brent",
+            "WTI合约",
+            "美债",
+            "Fed预期",
+            "日元",
+            "LPR",
+            "估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜原油报价、合约及时间",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+            },
+            {
+              "title": "Reuters／MarketScreener｜原油报道转载",
+              "url": "https://www.marketscreener.com/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-ce7850d2de88f024"
+            },
+            {
+              "title": "Reuters｜美债、汇率与市场加息定价",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+            },
+            {
+              "title": "Reuters｜LPR 实际结果与预期",
+              "url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-pm-ai",
+          "category": "ai",
+          "title": "AI / 科技：无合格重大商业新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实本窗口新的重大付费订单、融资交割、留存或利润率变化；较早 Gemini 发布与周末转述不计作本期催化。"
+          ],
+          "whyImportant": "分析：能力与产品分发需要转化为使用、成本和现金流证据，才能支持新的估值判断。",
+          "investmentImpact": "观察企业付费使用、单位任务成本、客户留存与供应商回款；出口政策风险见半导体栏，不重复列作另一条 AI 新闻。",
+          "tags": [
+            "AI",
+            "商业兑现",
+            "单位成本",
+            "去重"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-20-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无合格实质新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控与精细操作、robot-data efficiency、human intervention rate／uptime 的新可比改善，也未核实新付费 deployment／design win 或硬件成本突破；普通 demo 和旧研究不充数。"
+          ],
+          "whyImportant": "分析：可重复部署、真实付费和单位经济性，仍是区分演示与可投资需求的关键。",
+          "investmentImpact": "继续观察 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 的跨场景成功率、接管频率、连续运行、数据需求与付费续约，以及 actuator／hand／sensor／battery／reducer 成本。",
+          "tags": [
+            "泛化",
+            "跨本体",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-am",
       "date": "2026-12-20",
       "period": "am",
