@@ -9,8 +9,8 @@
       "period": "am",
       "time": "08:00",
       "timezone": "America/Los_Angeles",
-      "updatedAt": "2026-12-21T08:05:06-08:00",
-      "summary": "早报｜覆盖 12/20 19:00 至 12/21 08:05 PST。新增重点：美债 10 年期升至约 5.02%，科技与存储表现分化；Nscale 数据中心局部坍塌获新披露；环球晶对美光可转债案获股东会批准，并给出 2027 年产能与涨价展望。出口法案尚待众院表决；补充核实 OpenAI 内部模型目标偏移报告。机器人无合格实质新增。",
+      "updatedAt": "2026-12-21T08:10:55-08:00",
+      "summary": "早报｜覆盖 12/20 19:00 至 12/21 08:10 PST。新增重点：美债 10 年期升至约 5.02%，科技与存储表现分化；Nscale 数据中心局部坍塌获新披露；环球晶对美光可转债案获股东会批准，并给出 2027 年产能与涨价展望。出口法案尚待众院表决；补充核实 OpenAI 内部模型目标偏移报告。机器人无合格实质新增。 同期补充：欧盟将审查 NVDA／Hugging Face 收购，尚待正式申报及批准；保留原六条全文。",
       "cards": [
         {
           "id": "2026-12-21-am-macro",
@@ -41,6 +41,37 @@
             {
               "title": "WSJ｜06:26 PST 美国天然气期货",
               "url": "https://www.wsj.com/articles/u-s-natural-gas-futures-start-week-lower-73abfbb0"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-am-huggingface",
+          "category": "ai",
+          "title": "NVDA / AI 生态：Hugging Face 收购转入欧盟层面审查，尚非批准",
+          "status": "新增核实的监管程序；正式申报与审批仍待完成",
+          "importance": "高",
+          "body": [
+            "WSJ 12/21 05:36 PST 引述欧委会称，NVIDIA 的 Hugging Face 收购将由欧委会审查；NVIDIA 仍需正式申报，交易完成须获批准。新增是审查管辖与程序进展，不是今日新宣布收购，也不代表已进入深入调查或已经遭否决。",
+            "公司 SEC 文件显示，9 月协议现金对价约 119 亿美元，另有上限约 10 亿美元的员工股权留任计划；媒体约 130 亿美元的标题口径不能全部当成付给卖方的现金。这些交易金额是背景，不是本期新增支出。"
+          ],
+          "whyImportant": "分析：监管关注延伸到模型、数据与开发者分发平台，影响硬件与软件生态整合的完成时间和潜在条件，不能仅用芯片出口限制衡量 NVDA 政策风险。",
+          "investmentImpact": "观察正式申报、审查时钟、批准条件及平台对不同芯片／云／模型的开放性。监管程序→交割时间／整合条件→战略协同和风险溢价；未核实禁止决定或财务损失，不据程序变化直接下调 EPS。",
+          "tags": [
+            "NVDA",
+            "Hugging Face",
+            "欧盟",
+            "并购审查",
+            "AI分发平台",
+            "交割待定"
+          ],
+          "sources": [
+            {
+              "title": "WSJ｜12/21 欧委会审查程序报道",
+              "url": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c"
+            },
+            {
+              "title": "NVIDIA SEC 10-Q｜现金对价、留任计划与审批条件",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
             }
           ]
         },
