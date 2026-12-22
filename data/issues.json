@@ -4,6 +4,207 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-22-am",
+      "date": "2026-12-22",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-22T08:06:18-08:00",
+      "summary": "早报｜主要覆盖 12/21 19:04 至 12/22 08:06 PST。半导体政策冲击与中东油价上涨共同压低风险偏好；消费者信心回落增加增长担忧。新增关注：中国反制警告、ASML 服务风险回应，以及 Intel 中国采购承诺报道。Kimi Flash 为明确标注的公告遗漏补充；机器人无符合标准的新实质进展。盘中报价均非收盘。",
+      "cards": [
+        {
+          "id": "2026-12-22-am-risk",
+          "category": "macro",
+          "title": "宏观 / 市场环境：芯片股领跌，美债高位放大估值压力",
+          "status": "盘中行情已发生；利率路径属于市场预期",
+          "importance": "高",
+          "body": [
+            "Reuters 12/22 07:08 PST 快照：Nasdaq 跌 1.40%，NVDA 跌约 4%，SOX 跌 6.2%；出口管制担忧重新压制 AI 交易。这是上期收盘之后的新增市场反应，尚非今日收盘。",
+            "另一篇 Reuters 今晨报道的快照：美债 10 年期 5.0216%、2 年期 4.8606%，美元指数 106.07，美元兑日元约 161.6；各报价非同一秒，不据此计算精确相关性。市场仍担忧进一步收紧；不是 Fed 已宣布新加息。"
+          ],
+          "whyImportant": "分析：行业盈利预期受到政策约束，同时高折现率限制估值；半导体跌幅明显大于大盘，不能仅用宏观解释全部下跌。",
+          "investmentImpact": "政策→可服务市场与订单兑现→盈利；油价／通胀→利率→高估值科技估值。日本收益率上行若促资金回流，可收紧全球风险资产流动性，但本期未核实回流净额或完整 JGB 报价。无新可核实期限溢价、信用利差和净资金流数据，不能把收益率上行直接归因于财政发债或日本抛售。11 月中期选举已过，当前跟踪选后政策落地；本窗口未核实新增关税、财政赤字或发债政策变化。",
+          "tags": [
+            "NVDA",
+            "SOX",
+            "美债",
+            "美元",
+            "日元",
+            "估值与流动性"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜07:08 PST 美股及芯片股快照",
+              "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+            },
+            {
+              "title": "Reuters｜今晨全球市场、债汇快照",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-am-oil",
+          "category": "macro",
+          "title": "宏观 / 市场环境：中东袭击消息推升油价约 3%，供给损失仍待验证",
+          "status": "油价已发生；袭击细节含交战方声明",
+          "importance": "高",
+          "body": [
+            "Reuters 06:29 PST 报价：Brent 93.22 美元／桶、涨 2.9%，WTI 84.27 美元、涨 3.2%；使用报道对应合约涨幅，不与昨日到期 WTI 一月合约拼接。",
+            "胡塞武装声称袭击沙特能源设施；伊朗革命卫队声称霍尔木兹四艘油轮遭爆炸起火。沙特当时未回应 Reuters 置评请求。上述声称不等于已独立核实四艘船损毁、海峡关闭或具体减产量。"
+          ],
+          "whyImportant": "分析：风险从航运不安扩展至能源设施；当前可确认的是油价风险溢价上升，尚不足以量化长期供应缺口。",
+          "investmentImpact": "战争升级→运输／保险及油价→通胀预期→美债收益率→科技与半导体估值。观察独立船舶通报、实际出口与停产时长；若只有短暂风险溢价，传导可能回撤。本期未核实新增停战协议或美国／伊朗正式扩大战争决定，也未取得同时间口径的美国天然气与欧洲 TTF 报价，不用原油涨幅替代天然气变化。",
+          "tags": [
+            "中东",
+            "霍尔木兹",
+            "Brent",
+            "WTI",
+            "通胀风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜油价及交战方袭击声明",
+              "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-am-confidence",
+          "category": "macro",
+          "title": "宏观 / 市场环境：12 月消费者信心降至 92.2，就业感受转弱",
+          "status": "12/22 已发布调查；并非官方就业统计",
+          "importance": "高",
+          "body": [
+            "Conference Board：12 月消费者信心从 102.4 降至 92.2，回落 10.2 点；现况指数 119.9、预期指数 73.8。调查期为 12/1–16。认为工作充裕与难找的比例差降 6.3 个百分点至 +5.9%；家庭收入净预期维持 +6.2%。"
+          ],
+          "whyImportant": "分析：增长担忧升温，但收入预期未同步恶化，不能将信心下降直接当成消费或就业已经塌陷。",
+          "investmentImpact": "信心／就业感受转弱→消费与企业收入预期承压；可能增强宽松期待，但油价和通胀可阻碍这一利好。调查截至 12/16，不能归因于昨夜袭击。周三 PCE 尚未发布；本窗口未核实新 CPI／PPI、非农／工资、Fed 决议或点阵图。观察实际支出、工资和 PCE 是否同向，不用调查推导确定降息。",
+          "tags": [
+            "消费者信心",
+            "就业感受",
+            "PCE待发布",
+            "增长与通胀"
+          ],
+          "sources": [
+            {
+              "title": "Conference Board｜12 月消费者信心原始发布",
+              "url": "https://www.conference-board.org/topics/consumer-confidence/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-am-policy",
+          "category": "semi",
+          "title": "半导体 / 政策：中国警告反制，ASML 指出服务风险；尚未核实总统签署",
+          "status": "回应已发生；反制措施与法案生效待确认",
+          "importance": "高",
+          "body": [
+            "中国商务部北京时间 12/22 13:10（12/21 21:10 PST）回应出口管制法案：若美方坚持推进，将采取反制措施；未在该声明公布具体清单或执行日期。",
+            "AP 今晨报道欧盟、荷兰反对域外管制。ASML 表示国会投票本身未立即改变其运营，但潜在规则可能影响中国设备服务、加速替代技术。AP 当时仍称法案待总统签署；截至本期未核实签署生效，亦无已公布的欧洲报复措施。"
+          ],
+          "whyImportant": "分析：新增是盟友分歧、企业服务风险提示和中国的条件性警告；上期国会通过的事实不再作为新消息重复。",
+          "investmentImpact": "ASML／设备链看存量设备服务与许可，NVDA／AMD 看最终适用产品与客户。限制→服务收入／客户产能→国产替代与供应链成本；反制若具体落地才可评估受影响公司。跟踪总统签署、商务部细则及中欧措施，暂不能据警告量化 EPS 损失。",
+          "tags": [
+            "ASML",
+            "NVDA",
+            "AMD",
+            "出口管制",
+            "反制警告",
+            "生效待核实"
+          ],
+          "sources": [
+            {
+              "title": "中国商务部｜12/22 原始回应",
+              "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+            },
+            {
+              "title": "AP｜欧盟、荷兰及 ASML 回应",
+              "url": "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-am-intel",
+          "category": "semi",
+          "title": "半导体 / INTC：中国大额采购承诺报道，距离确定收入仍有门槛",
+          "status": "Reuters 匿名信源报道；未获客户公开确认",
+          "importance": "高",
+          "body": [
+            "Reuters 12/21 22:32 PST 报道：知情人士称字节、阿里、腾讯等对超过 200 万颗 Intel Crescent Island 表达采购承诺，按其所述单价估值约 160 亿–220 亿美元；报道同时称尚无确定订单。Intel 未确认具名客户，相关客户未回应。",
+            "报道所述 2027 年第二季度量产属于预期；新出口法案将如何适用该产品仍不明。不能把意向总额计为已签合同、出货收入或订单积压。"
+          ],
+          "whyImportant": "分析：若兑现，可改变 Intel 在 AI 加速器市场的存在感，并为中国客户提供替代采购路径；目前证据强度仍低于正式合同。",
+          "investmentImpact": "采购承诺→许可合规→量产／交付→收入与毛利，环节缺一不可。观察公司正式披露、客户验收、软件适配和实际供货；对 NVDA 的替代规模也需交付证明。该消息不能抵消整个行业政策风险，更不能机械将潜在总额加入未来一年收入。",
+          "tags": [
+            "INTC",
+            "Crescent Island",
+            "采购承诺",
+            "订单待确认",
+            "中国AI算力"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Intel 中国采购承诺独家报道",
+              "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-am-kimi",
+          "category": "ai",
+          "title": "AI / 科技：Kimi 推出低价 Flash，披露国产芯片适配",
+          "status": "正式公告；重要遗漏补充，非精确半日内首发认定",
+          "importance": "中",
+          "body": [
+            "官网列 12/22 发布 Kimi K3.2 Flash：100 万 token 上下文、原生图像／视频输入，向 Kimi 网页、App、Work、Code 推出，覆盖全部用户可需 12 小时。官网未列公告时分；本条为今晨核实的未覆盖公告，不宣称严格在本期窗口首发。",
+            "预告 API 每百万 token 输入 0.30 美元、输出 1.20 美元、缓存输入 0.006 美元；API 与开放权重均在未来数周推出，尚不能当作现已全面可调用。官方称适配华为 Ascend 950DT、平头哥真武 M890 等芯片；困难任务仍弱于自家 K3.1 Pro。"
+          ],
+          "whyImportant": "分析：低价模型与国产算力适配强化推理成本竞争，但官方未提供足以核算整套服务毛利的硬件成本与吞吐数据。",
+          "investmentImpact": "模型／芯片适配→推理供给与单位任务成本→应用价格及算力采购结构。观察 API 实际开放、稳定吞吐、完成任务成本与客户采用；不能从适配声明推导性能全面追平 NVDA，或断言 GPU 总需求下降。",
+          "tags": [
+            "Kimi",
+            "推理成本",
+            "国产算力",
+            "API待开放",
+            "NVDA"
+          ],
+          "sources": [
+            {
+              "title": "Kimi｜K3.2 Flash 原始公告、价格与可用性",
+              "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+            },
+            {
+              "title": "Kimi｜官网公告日期",
+              "url": "https://www.kimi.com/blog/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：未核实符合标准的新增进展",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本期未核实可改变投资判断的新泛化、跨本体迁移、触觉／力控、数据效率、接管率／uptime、硬件单位成本或付费部署指标。上期 GPT-Ada 实验没有新量化进展，不重复作为新闻。"
+          ],
+          "whyImportant": "分析：演示可见度不等于部署可靠性或订单兑现，维持证据门槛。",
+          "investmentImpact": "继续观察 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 的独立任务测试、真实连续运行、付费续约，以及 actuator／hand／sensor／battery／reducer 单位经济性。本期不据普通 demo 上调机器人收入预期。",
+          "tags": [
+            "zero-shot",
+            "cross-embodiment",
+            "触觉力控",
+            "数据效率",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-pm",
       "date": "2026-12-21",
       "period": "pm",
