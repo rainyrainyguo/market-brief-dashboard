@@ -4,6 +4,204 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-21-pm",
+      "date": "2026-12-21",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-21T19:04:23-08:00",
+      "summary": "晚报｜覆盖 12/21 08:10–19:04 PST，并明确补充两项今日此前未覆盖公告。首要变化：众院 331–0 通过芯片出口管制法案，尚未核实总统签署；美股四连涨但长债收益率仍高于 5%。Anthropic 推出 5.6 模型、股价收跌 4.2%；OpenAI 开放受限伙伴计划，机器人出现可量化实验但无付费部署证明。Amazon／Vistra 的现有核电长约与新 SMR 可行性阶段须分开。 美军在伊拉克行动的报道未获独立核实。",
+      "cards": [
+        {
+          "id": "2026-12-21-pm-policy",
+          "category": "semi",
+          "title": "半导体 / 政策：S.6088 众院 331–0 通过，进入总统处理环节",
+          "status": "众院通过已确认；签署及实施仍待核实",
+          "importance": "高",
+          "body": [
+            "众院官方 Roll Call 382 确认，12/21 约 13:33 PST 以 331 票赞成、0 票反对通过 Export Controls Modernization Act（S.6088）；另有 101 人未投票。新增是早报待表决事件已经通过，不是全部众议员都投赞成。",
+            "法案此前已过参院。截至本期截止，未核实总统签署或正式生效，不能把国会通过直接写成今日新增全面禁售、所有芯片已安装追踪机制，或已确定公司盈利损失。"
+          ],
+          "whyImportant": "分析：立法不确定性进一步收窄，执行、许可和客户合规风险更接近落地；但签署、生效日与实施细则仍影响真正收入时点。",
+          "investmentImpact": "NVDA／AMD 看许可与最终客户范围，ASML 及设备链看适用设备、维护和盟友协调条款。政策→可服务市场／交付成本→收入与风险溢价。继续核对总统处理、最终文本和商务部实施文件；暂无受影响订单金额，不能机械下调 EPS。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "ASML",
+            "S.6088",
+            "众院通过",
+            "生效待核实"
+          ],
+          "sources": [
+            {
+              "title": "美国众院书记官｜S.6088 第 382 号表决",
+              "url": "https://clerk.house.gov/Votes/2026382"
+            },
+            {
+              "title": "AP｜众院通过及立法背景",
+              "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美股四连涨，长债与油价仍限制估值空间",
+          "status": "收盘／结算与市场预期分别处理",
+          "importance": "高",
+          "body": [
+            "12/21 收盘：S&P 500 为 7,349.16、涨 0.66%；Nasdaq 25,017.28、涨 0.52%；Dow 49,799.83、涨 0.45%。股指四连涨；WSJ 报道收市美债 2 年期 4.852%、10 年期 5.008%、30 年期 5.399%。这是收盘补充，不是重播早报盘中快照。",
+            "Brent 二月期货结算 90.61 美元／桶、涨 0.66%。到期的一月 WTI 结算 81.94 美元，不能与后续二月主力直接拼接计算涨跌。Reuters 当日报道美国一月天然气期货约 3.53 美元／MMBtu，偏暖预报和强产量施压；该报道未明确注明这是最终结算，不将其冒充收盘价。",
+            "地缘新增报道：Axios 记者援引匿名美国官员称，美军周一在伊拉克打击伊朗相关目标；Reuters 当时未能独立确认。此处列为有来源但未独立核实的行动报道，不当成已确认战果、伤亡或新供给损失。"
+          ],
+          "whyImportant": "分析：风险偏好修复与高折现率同时存在；指数反弹不等于高估值科技、存储或融资敏感公司都已解除风险。美国天然气与国际油价的方向也可不同。",
+          "investmentImpact": "中东战争／航运风险→油价与运保费→通胀→美债收益率→科技估值，仍需实际货流和供给损失佐证；本期未核实新停战协议或可量化新增减产。不把周三 PCE 预期当作已公布数据，本窗口无新 CPI／PPI、就业工资、Fed 决议或点阵图。美国财政赤字／发债→期限溢价→长端利率、日本 JGB／日元→资金回流→全球流动性均为观察链；未核实新期限溢价分解、日本回流实绩、可比债汇全套报价、信用利差或净资金流，不能据美债升高单独认定财政或日本卖盘主导。选后监管新增见法案栏，关税与财政变化以正式文件为准。",
+          "tags": [
+            "美股收盘",
+            "美债5%",
+            "Brent",
+            "WTI换月",
+            "天然气",
+            "估值与流动性"
+          ],
+          "sources": [
+            {
+              "title": "AP｜12/21 指数收盘",
+              "url": "https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18"
+            },
+            {
+              "title": "WSJ｜股债收盘数据",
+              "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a"
+            },
+            {
+              "title": "Reuters／MarineLink｜原油结算与合约",
+              "url": "https://ml.maritimereporters.com/news/oil-prices-rise-amidst-increased-middle-545252"
+            },
+            {
+              "title": "Reuters／Business Recorder｜美国天然气当日报道",
+              "url": "https://www.brecorder.com/news/amp/40454678"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-pm-claude",
+          "category": "ai",
+          "title": "AI / ANT：5.6 模型正式发布，保持 token 价格；纳指纳入日仍收跌",
+          "status": "发布与价格已确认；能力和商业收益须分别验证",
+          "importance": "高",
+          "body": [
+            "Anthropic 12/21 正式推出 Claude Opus 5.6／Sonnet 5.6，维持各自上一代的每 token 价格；Sonnet 5.6 成为免费计划默认模型。公司强调编程、分析、设计与视觉／空间能力改善；这些是官方能力口径，不能直接等同客户 ROI 或毛利改善。",
+            "ANT 在纳入 Nasdaq-100 当日收跌 4.2%；早报的盘中跌幅不能当成收盘。指数被动需求与提前交易可并存，不能从纳指纳入推断必涨，也不能仅据当日股价认定新模型商业失败。"
+          ],
+          "whyImportant": "分析：同价升级增加单位任务价值竞争，免费入口扩大潜在使用；但任务耗用 token、推理成本和付费转化决定盈利，单看标价不足。",
+          "investmentImpact": "观察真实任务成功率、单位完成成本、留存与付费转化，以及指数调整后的成交与主动需求。模型改善→使用／转化→收入，成本效率→毛利；股价同时受估值、仓位和资金流影响，本期未核实新财报或可量化净流入。",
+          "tags": [
+            "ANT",
+            "Opus5.6",
+            "Sonnet5.6",
+            "定价",
+            "单位任务成本",
+            "纳指资金流"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic｜5.6 发布、价格与可用范围",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            },
+            {
+              "title": "WSJ｜ANT 当日收跌 4.2%",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/stocks-to-watch-anthropic-iren-anglo-american-mnQNoS6v9otjuXjfbZj5"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-pm-voyager",
+          "category": "ai",
+          "title": "AI 商业：OpenAI Voyager／GPT-Ada 向选定伙伴开放",
+          "status": "12/21 正式公告；补充此前未覆盖内容",
+          "importance": "高",
+          "body": [
+            "OpenAI 今日公布 Voyager，向选定公司和研究组织提供前沿模型及合作，首个模型为 GPT-Ada；官方列出 AMD、Shopify 等伙伴反馈。是受限伙伴计划，不是向所有 ChatGPT 用户或开发者普遍开放，也未据此确认收入规模。"
+          ],
+          "whyImportant": "分析：商业范围从通用助手向工程研发等高价值工作流扩展；伙伴引言与公司内部测试仍需客户部署结果和经济性验证。",
+          "investmentImpact": "观察付费合同、开放范围、任务成本和客户复购；AMD／NVDA 生态可能同时受模型优化与算力需求变化影响。软件效率提高对 GPU 总需求的净影响取决于使用量扩张，不直接推导硬件需求下降。机器人量化限定见下栏，早报内部模型事故不重播。",
+          "tags": [
+            "OpenAI",
+            "Voyager",
+            "GPT-Ada",
+            "AMD",
+            "NVDA",
+            "企业研发"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI｜Voyager 官方公告",
+              "url": "https://openai.com/index/voyager/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-pm-power",
+          "category": "ai",
+          "title": "AI 电力：Amazon／Vistra 20 年现有核电长约，与新 SMR 开发分开估值",
+          "status": "今日公告补充；现有长约已签，新反应堆仍为可行性阶段",
+          "importance": "高",
+          "body": [
+            "补充今日早间此前未覆盖的正式公告：Vistra 8-K 披露与 Amazon 签订 20 年协议，供应 Beaver Valley 现有核电站 1,872 MW 能源、容量及相关权益；协议 2027/1/1 开始、2029/1/1 完全爬坡。不能将其描述为今天新增 1,872 MW 发电能力。",
+            "另有资金开发及联合开发协议，评估 12 台 Xe-100、共 960 MW 的潜在新 SMR 项目。新项目仍需可行性判断和最终投资决定，尚非已建成、已获全部许可或确定投运。此前早间 X-energy 公告早于本期窗口，此处明确作为重要遗漏补充。"
+          ],
+          "whyImportant": "分析：既有电站长约更接近现金流与需求锁定，新 SMR 是远期供给选择权；两者建设风险、时间和估值权重不同。",
+          "investmentImpact": "VST 看现有长约的交付与盈利，AMZN 看电力成本和机房上线，XE 看开发转入投资、许可与建设。购电承诺→供应保障→算力部署；新 SMR 不直接解决未来 1–12 个月电力缺口。观察合同经济条款、资金承诺与最终投资决定，未披露的收益不自行估算。",
+          "tags": [
+            "AMZN",
+            "VST",
+            "XE",
+            "核电PPA",
+            "1872MW",
+            "SMR",
+            "可行性"
+          ],
+          "sources": [
+            {
+              "title": "Vistra 8-K｜现有电力长约、起始与爬坡",
+              "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm"
+            },
+            {
+              "title": "Vistra 公告｜12 台 SMR 的阶段与条件",
+              "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_ex99-1.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：有反馈学习实验，仍无付费部署验证",
+          "status": "官方实验结果；非量产可靠性或订单证明",
+          "importance": "中",
+          "body": [
+            "OpenAI Voyager 公告称，在 50 项内部机器人任务评估中，GPT-Ada 优于自家旧模型；一段钢琴实验在研究员反馈和仿真练习后，少于 20 分钟从 59 个音符漏 12 个改善到全部正确。这是特定片段的反馈学习信号，不是 zero-shot、跨本体迁移或通用成功率证明。",
+            "官方还注明，取出 3D 打印物的短视频压缩自四段共约 73 分钟的过程，包含连接中断；不能用视频时长推算吞吐或 uptime。本期未核实新的触觉／力控比较、训练数据节省、接管率、硬件成本或真实付费 deployment／design win。"
+          ],
+          "whyImportant": "分析：可量化局部改善值得跟踪，但人工反馈、通信、重试和连续运行决定部署经济性；单段完成不能替代可靠性分布。",
+          "investmentImpact": "暂列早期技术信号，不给机器人零部件公司新增订单背书。对 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence，继续看 zero-shot／cross-embodiment、触觉力控、数据效率、接管率／uptime、付费续约及 actuator／hand／sensor／battery／reducer 单位成本。",
+          "tags": [
+            "GPT-Ada",
+            "反馈学习",
+            "泛化待验证",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI｜机器人实验、50 项评估与视频时长限定",
+              "url": "https://openai.com/index/voyager/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-am",
       "date": "2026-12-21",
       "period": "am",
