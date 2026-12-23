@@ -4,6 +4,241 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-22-pm",
+      "date": "2026-12-22",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-22T18:59:04-08:00",
+      "summary": "晚报｜覆盖 12/22 08:06–18:59 PST。新增重点：NVDA 被 S&P 下调至 AA−、展望负面；特朗普仍未明确是否签署芯片出口法案。美股四连涨结束，油价结算涨逾 3%，但避险需求抵消部分通胀压力，美债收益率并未同步大升。Figure 披露 400 台机器人的共享试错设施，尚无可靠性或付费部署指标；补充今日 AI 执法文件。明早 PCE／GDP 为下一观察点。",
+      "cards": [
+        {
+          "id": "2026-12-22-pm-close",
+          "category": "macro",
+          "title": "宏观 / 市场环境：芯片股拖累收盘，债券未出现同幅度恐慌",
+          "status": "美股收盘已确认；债汇为各自报道快照",
+          "importance": "高",
+          "body": [
+            "12/22 收盘：S&P 500 跌 0.42% 至 7,318.09，Nasdaq 跌 1.08% 至 24,745.98；四连涨结束。SOX 跌约 4.6%，AMD 跌 5.8%、AVGO 跌 2.7%。这是早报盘中之后的收盘更新，不是把早盘跌幅直接当收盘。",
+            "Reuters 全球市场晚间报道快照：10 年期美债约 5.009%，美元指数 106.12，美元兑日元约 161.7。美元略跌仍在高位，日元仍弱；不把跨时点报价视为同步交易数据。"
+          ],
+          "whyImportant": "分析：芯片板块明显弱于大盘，政策与公司信用事件比单纯增长担忧更直接。股跌、油涨、债券受到避险买盘支持可以同时发生。",
+          "investmentImpact": "对 NVDA、AMD、设备与存储链，分开看公司盈利暴露、行业政策风险和折现率。高利率→远期现金流现值下降；股市避险买债→可部分压低收益率。日本 JGB／日元→资金回流→全球流动性仍需实际跨境资金数据验证；本期未核实日本新债务政策、回流净额、信用利差或净资金流，不把股跌直接说成信用市场冻结。",
+          "tags": [
+            "美股收盘",
+            "SOX",
+            "AMD",
+            "AVGO",
+            "美元",
+            "日元",
+            "估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/22 美股与芯片股收盘",
+              "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+            },
+            {
+              "title": "Reuters｜全球市场债汇快照",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-pm-rating",
+          "category": "semi",
+          "title": "NVDA：S&P 下调一级至 AA−，负面展望指向治理与合规风险",
+          "status": "评级行动已发生；调查未等同违规定论",
+          "importance": "高",
+          "body": [
+            "S&P 12/22 09:02 PST 将 NVIDIA 长期发行人信用评级从 AA 降至 AA−，展望负面；短期评级仍为 A-1+。理由包括内部控制重大缺陷、管理监督及潜在出口违规调查。S&P 同时强调公司业务、技术地位与财务基本面仍强，调查尚未确立违规。",
+            "NVDA 当日收跌 4.6%。信用评级仍属高等级投资级；降级不等于融资已中断，也不能把全部股价跌幅只归因于评级。"
+          ],
+          "whyImportant": "分析：新增是正式信用评级行动，治理风险开始进入独立评级框架；对靠 NVDA 支持的客户／伙伴融资，也应关注条件变化。",
+          "investmentImpact": "治理／合规问题→监管、潜在罚款与融资风险溢价→估值；若后续降级或支持伙伴的资本承诺扩大，影响可能传至 AI 融资链。S&P 当前不预计这些问题实质损害运营或信用指标，因此不据此宣布 GPU 需求崩塌。观察董事会整改、调查结论、债券利差及伙伴融资条款；未核实当日实际融资成本跳升。",
+          "tags": [
+            "NVDA",
+            "AA−",
+            "负面展望",
+            "治理",
+            "合规",
+            "AI融资"
+          ],
+          "sources": [
+            {
+              "title": "S&P Global Ratings｜12/22 原始评级行动",
+              "url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+            },
+            {
+              "title": "Reuters｜NVDA 评级与融资影响报道",
+              "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-pm-policy",
+          "category": "semi",
+          "title": "芯片出口法案：特朗普表示仍在审阅，签署未确认",
+          "status": "总统表态已发生；签署与实施仍待核实",
+          "importance": "高",
+          "body": [
+            "Reuters 12/22 15:33 PST 报道，特朗普被问及是否签署芯片出口管制法案时回答“再看看”，称刚收到、正在审阅，并担忧对芯片股及美国行业的影响。截至本期未核实总统签署；这既不是已生效，也不是已否决。",
+            "Reuters 下午新增分析指出，设备销售及中国存量设备的维护收入可能更直接承压；这是影响判断，不是已取消订单。早报已讲的中欧反对和 Intel 采购承诺没有核实到新的执行清单或确定合同，不重复当作新进展。"
+          ],
+          "whyImportant": "分析：总统态度使落地时间与细则继续存在不确定性；讲话可能影响短线风险偏好，但无法代替最终法律状态。",
+          "investmentImpact": "ASML／设备链看服务、维护与盟友协调，NVDA／AMD 看许可及可服务市场，MU／SK hynix 看中国工厂设备许可与扩产条件。政策→交付／产能／成本→盈利和风险溢价，暴露并不相同。中期选举已经结束，重点转为新国会与行政部门的政策博弈；尚无本期新关税或财政方案可据以量化盈利。观察总统处理、最终文本、实施文件和公司指引。",
+          "tags": [
+            "出口管制",
+            "总统审阅",
+            "ASML",
+            "NVDA",
+            "AMD",
+            "MU",
+            "政策风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜总统是否签署的最新表态",
+              "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
+            },
+            {
+              "title": "Reuters｜设备与供应链影响分析",
+              "url": "https://www.reuters.com/world/china/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油结算涨逾 3%，美国天然气亦反弹",
+          "status": "结算已发生；地缘声明与未来政策分开处理",
+          "importance": "高",
+          "body": [
+            "12/22 Brent 结算 93.90 美元／桶、涨 3.6%；WTI 84.34 美元、涨 3.3%。早报袭击声明之后，新增是最终结算；不再重复将交战方声称当作独立核实的供给损失。",
+            "WSJ 12:28 PST 报道 Nymex 天然气结算涨 2.3% 至 3.579 美元／MMBtu，天气模型略转冷、取暖需求预期回升。库存数据尚待周三发布，不能把预期去库写成已发生。",
+            "美以领导人会后，Reuters 报道特朗普称若哈马斯拒绝解除武装将支持以色列军事行动，并预期以色列归还叙利亚领土。这不是伊朗停火协议或霍尔木兹航运恢复证明；本期未核实新的海峡全面关闭或量化新增减产。"
+          ],
+          "whyImportant": "分析：能源反弹增加通胀黏性，但美国天然气更多受本地天气、产量与库存影响，与国际油价并非同一机制。",
+          "investmentImpact": "战争／航运风险→原油与运保成本→通胀→利率→高估值科技；美国天气→天然气需求→电力与运营成本。观察船舶通行、实际出口、设施修复和 EIA 数据；本期无可比欧洲 TTF 新结算，不用美国天然气代表全球气价。",
+          "tags": [
+            "中东",
+            "Brent",
+            "WTI",
+            "天然气",
+            "通胀",
+            "电力成本"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜12/22 原油结算",
+              "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+            },
+            {
+              "title": "WSJ｜美国天然气结算与天气预期",
+              "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-recover-some-ground-c9ff47c8"
+            },
+            {
+              "title": "Reuters｜美以会后表态",
+              "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-pm-rates",
+          "category": "macro",
+          "title": "宏观 / 市场环境：20 年债拍卖需求混合，明早 PCE／GDP 是风险点",
+          "status": "拍卖已发生；Fed 概率及数据预期并非政策决定",
+          "importance": "高",
+          "body": [
+            "Reuters 下午债市报道：130 亿美元 20 年期美债拍卖最高收益率 5.440%，较投标截止时市场收益率高 0.2 个基点；投标倍数约 2.8。结果有轻微尾差，同时需求倍数较强，不能单凭其一判断拍卖失败或财政危机。",
+            "该报道时点 10 年期约 5.009%、30 年期 5.409%、2 年期 4.839%，属于下午快照，非统一官方收盘。CME FedWatch 所示 1 月至少加息 25 个基点概率约 82.7%，报道称较周一及前一周不变；不是今天新增加息决定。",
+            "BEA 日程确认 12/23 05:30 PST 发布 11 月个人收入与支出／PCE，以及第三季度 GDP 第三次估计等数据。截至本期尚未发布；早报消费者信心没有新的修订进展，不重播数值。"
+          ],
+          "whyImportant": "分析：油价通胀压力与股跌避险买债相互抵消，长端仍在高位。明早实际数据与预期的差异，比重复既有加息概率更可能推动重新定价。",
+          "investmentImpact": "财政赤字／供给→投资者要求的期限溢价→长端利率→科技估值，但单次拍卖不能识别期限溢价变化，本期无新分解数据。若 PCE／工资收入偏热，利率和美元压力可能增加；若消费转弱，也可能压低盈利预期，不能自动视为科技利好。本窗口无新 CPI／PPI、官方就业工资、Fed 决议或点阵图。",
+          "tags": [
+            "美债拍卖",
+            "发债压力",
+            "期限溢价",
+            "Fed预期",
+            "PCE",
+            "GDP"
+          ],
+          "sources": [
+            {
+              "title": "Reuters／Mint｜下午美债、拍卖与利率预期",
+              "url": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html"
+            },
+            {
+              "title": "BEA｜正式发布日程",
+              "url": "https://www.bea.gov/news/schedule?mod=article_inline"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-pm-loop",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：Figure 以 400 台机器人构建真实试错循环",
+          "status": "官方设施披露；非可靠性或付费部署验证",
+          "importance": "中",
+          "body": [
+            "Figure 12/22 公告 The Loop：400 台机器人在同一设施执行洗碗和装载洗碗机任务，每五分钟上传成功与失败经验，用于微调模型并将更新策略发回机器人。官网未列公告时分；本期核实今日新增设施披露。",
+            "实质信号是可分组比较学习算法与奖励设计的真实数据基础设施。公告未披露成功率、人工接管率、uptime、每单位数据的增益或成本，也未证明迁移到 400 个不同家庭。不是 400 个客户付费部署，亦非 zero-shot 或 cross-embodiment 成果。"
+          ],
+          "whyImportant": "分析：机器人共享试错数据可能加快学习与迭代，研究设施规模值得跟踪；机器数量及“持续运行”措辞不能代替可靠性统计。",
+          "investmentImpact": "共享数据→学习效率→部署成本与规模化，是待验证链条。下一证据应为独立任务分布上的改善、触觉／力控精细操作、接管与停机记录、付费续约及硬件单位经济性。对 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence，本期未核实新增 actuator／hand／sensor／battery／reducer 降本或 design win，不据设施数量上调零部件订单。",
+          "tags": [
+            "Figure",
+            "The Loop",
+            "400台",
+            "数据效率",
+            "泛化待验证",
+            "可靠性",
+            "硬件经济性"
+          ],
+          "sources": [
+            {
+              "title": "Figure｜The Loop 原始公告",
+              "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-pm-ai-law",
+          "category": "ai",
+          "title": "AI / 科技：白宫文件强调适用现有法律，不能等同新法已通过",
+          "status": "今日文件补充；具体发布时分未列",
+          "importance": "中",
+          "body": [
+            "本期核对今日公开的白宫 SI Force 备忘录，Nextgov 于 12:29 PST 报道：要求机构运用现有刑事、民事及监管权限，监测 AI 发展，并考虑必要的规则现代化或新增规则。文件指出开发者与用户仍须对满足法定要件的违法行为负责，不是对所有 AI 伤害自动承担同一种责任。",
+            "这是今日未覆盖文件的补充，不宣称备忘录在本窗口才首次发布；也不是国会已通过统一 AI 安全新法。Kimi Flash、Claude 5.6 与 Voyager 本期未核实新的开放范围、付费合同或财务指标，不重复发布旧公告。"
+          ],
+          "whyImportant": "分析：没有专门新法不等于没有监管；现有消费者保护、证券、金融及其他法律仍可影响 AI 产品设计、营销与部署。",
+          "investmentImpact": "执法／责任边界→测试、合规与产品上线成本→利润和商业化速度，影响 MSFT、GOOGL、META、ANT 及模型生态。观察机构实际规则、执法案件和公司披露；不要把政策倡议或未来国会讨论当作已生效义务。",
+          "tags": [
+            "AI监管",
+            "白宫",
+            "现有法律",
+            "商业化成本",
+            "MSFT",
+            "GOOGL",
+            "META",
+            "ANT"
+          ],
+          "sources": [
+            {
+              "title": "白宫｜SI Force 原始备忘录",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf"
+            },
+            {
+              "title": "Nextgov｜12/22 12:29 PST 文件报道",
+              "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-am",
       "date": "2026-12-22",
       "period": "am",
