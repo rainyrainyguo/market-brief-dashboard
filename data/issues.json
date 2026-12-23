@@ -4,6 +4,203 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-23-am",
+      "date": "2026-12-23",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-23T08:06:56-08:00",
+      "summary": "早报｜覆盖 12/22 18:59 至 12/23 08:06 PST。PCE 与 GDP 已正式发布：月度通胀放缓，但核心同比仍高，不能直接推导降息。新增关注特朗普倾向出售非顶级芯片、中国可能扩大稀土管制的匿名信源报道，以及 SpaceX／NVDA 大额采购预期。油价回落、美股早盘反弹，但美元和长端利率仍高。机器人新增为工厂试点时间与可靠性目标，尚无达标证明。",
+      "cards": [
+        {
+          "id": "2026-12-23-am-data",
+          "category": "macro",
+          "title": "宏观 / 市场环境：PCE 月度降温，核心同比与内需仍限制宽松空间",
+          "status": "12/23 05:30 PST 已发布；政策路径仍属预期",
+          "importance": "高",
+          "body": [
+            "BEA：11 月 PCE 价格指数环比 +0.1%、同比 +3.8%；核心 PCE 环比 +0.2%、同比 +3.4%。同一版本 10 月总体／核心环比均为 +0.3%。11 月个人收入环比 +0.3%，名义消费 +0.4%、实际消费 +0.3%。",
+            "同批发布的第三季度实际 GDP 环比折年率为 +4.3%，与第二次估计相同；私人国内最终销售 +5.5%，较上次下修 0.3 个百分点。这是第三次估计，不是经济今天突然加速 4.3%，也不是同比。"
+          ],
+          "whyImportant": "分析：月度物价压力改善，但核心同比仍高于 2% 目标；实际支出仍增长，不能把此前信心下降直接等同消费衰退。GDP 总量未改，内部构成有所变化。",
+          "investmentImpact": "通胀／实际需求→Fed 路径→美债与美元→科技估值，同时需求影响盈利。对 NVDA、MU、SNDK 及高估值软件，区分折现率和订单周期；本次数据不足以确认降息转向。本窗口无新 Fed 决议或点阵图，也未核实新 CPI／PPI、官方就业工资发布；不把个人收入增速当作时薪增速。",
+          "tags": [
+            "PCE已发布",
+            "GDP第三次估计",
+            "实际消费",
+            "Fed预期",
+            "估值"
+          ],
+          "sources": [
+            {
+              "title": "BEA｜11 月个人收入与支出原始发布",
+              "url": "https://www.bea.gov/index.php/news/2026/personal-income-and-outlays-november-2026"
+            },
+            {
+              "title": "BEA｜第三季度 GDP 第三次估计原始发布",
+              "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-am-controls",
+          "category": "semi",
+          "title": "出口管制：特朗普倾向出售非顶级芯片；中国反制选项尚非新禁令",
+          "status": "总统表态／个案处罚已发生；广泛反制为匿名信源报道",
+          "importance": "高",
+          "body": [
+            "Reuters 更新：特朗普于 12/22 约 23:00 PST 向 WSJ 发信息，主张保护 Blackwell 及未来顶级芯片、其余可向中国出售，并警告法案可能引发贸易冲突。新增是这一政策倾向；截至本期未核实签署、否决或新许可规则。",
+            "Reuters 12/23 援引知情人士称，中方正考虑更广泛稀土限制，包括可能全面禁运，以及约束含中国稀土的海外芯片制造设备；报道未能确认是否决定实施或针对哪些市场。这是待核实政策选项，不是禁令已经落地。",
+            "另有已发生的执法事实：中国商务部北京时间 12/23 13:00（12/22 21:00 PST）公布，两家在华日资企业因未经许可出口受控金属镓被没收违法所得、分别罚款约 4.45 亿元和 7355 万元；官方称个案不影响正常中日经贸。镓不是稀土，个案处罚不能当作全面稀土禁运的证明。"
+          ],
+          "whyImportant": "分析：风险从美国芯片出口延伸至材料与设备链的反制选项，可能增加供应链合规及库存成本；但言论、执法个案和未来规则的证据等级不同。",
+          "investmentImpact": "美方限制→客户市场／设备服务收入；中方材料限制若实施→成本、交期与产能→半导体及机器人硬件盈利。关注 NVDA、AMD、ASML、MU／SK hynix、材料与磁体／执行器链的具体适用范围，不把可能方案直接计入 EPS 损失。中期选举已过，观察选后行政与国会博弈；本期未核实新关税税率或正式全面禁运清单。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "ASML",
+            "稀土政策预期",
+            "镓执法",
+            "中国",
+            "日本"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜特朗普隔夜补充表态",
+              "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
+            },
+            {
+              "title": "Reuters｜中国酝酿稀土反制的独家报道",
+              "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+            },
+            {
+              "title": "中国商务部｜两起金属镓出口违规处罚",
+              "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_ab3ef3ab357b4dfeb4eafbeacdf9ee71.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-am-capex",
+          "category": "ai",
+          "title": "AI / 算力投资：SpaceX 可能大额采购 NVDA，订单质量与客户集中度同样重要",
+          "status": "纽约时报匿名信源报道；非公司确认的订单或指引",
+          "importance": "高",
+          "body": [
+            "NYT 12/23 报道（授权转载 03:44 PST）：知情人士预计 SpaceX 2027 年可能购买约 2500 亿美元 Nvidia 芯片，并称其获得部分折扣、返利及优先交货。金额是报道中的前瞻估计，不是 NVDA 正式营收指引、已交付收入或已确认订单积压。",
+            "报道同时记载 Nvidia 的既有解释：优先交付给数据中心已经准备好的客户。双方未公开确认该采购估计；不能把优先供货的报道直接认定为违法，也不能据折扣推算整个产品线毛利。"
+          ],
+          "whyImportant": "分析：大客户投资规模若兑现，对未来一年算力需求意义重大；同一消息也增加客户集中、返利和回款质量的研究权重。",
+          "investmentImpact": "采购计划→融资／机房电力就绪→交货验收→收入与现金流。跟踪正式合同、交付节奏、客户付款及净售价，避免把总采购估计全加成 NVDA 新增营收，也不与此前披露的融资或设备采购重复计算。对 NVDA、SPCX 及算力基础设施链，需求规模与资本回报需同时验证。",
+          "tags": [
+            "NVDA",
+            "SPCX",
+            "AI资本开支",
+            "采购预期",
+            "返利",
+            "客户集中度"
+          ],
+          "sources": [
+            {
+              "title": "New York Times｜Musk 与 Huang 商业关系原始报道",
+              "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html"
+            },
+            {
+              "title": "NYT／Philadelphia Inquirer｜授权转载全文与时间",
+              "url": "https://www.inquirer.com/business/technology/elon-musk-jensen-huang-relationship-20261223.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-am-oil",
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价回吐约 3%，暂缓升级表态不等于停战",
+          "status": "盘中价格已发生；库存来源及发布时间分别标注",
+          "importance": "高",
+          "body": [
+            "Reuters 06:07 PST 快照：Brent 91.15 美元／桶、跌 2.93%，WTI 81.69 美元、跌 3.14%。报道将回落与特朗普表示目前无立即对伊朗采取新军事行动计划、美元走强及库存消息联系。新增是今早价格反应，不把昨日表态改写成新停战协议。",
+            "本期未核实原油 EIA 当周官方库存结果，不以 API 行业消息替代。美国天然气暂无可比新报价；EIA 官方通知今日天然气库存改在 09:00 PST 发布，截至本期尚未发布。"
+          ],
+          "whyImportant": "分析：战争风险溢价可迅速回撤，但缺少新增停火、运输恢复或设施修复的量化证明，不能据油价下跌判断供应风险消失。",
+          "investmentImpact": "战争风险降温→油价／运保成本→通胀预期→美债利率→科技估值，是可能的缓和链；实际债市仍受核心通胀和需求影响。观察霍尔木兹通行、真实出口与官方库存；天然气仍需区分美国天气／产量、LNG 与欧洲 TTF，本期不将原油跌幅外推至全球气价。",
+          "tags": [
+            "中东",
+            "Brent",
+            "WTI",
+            "战争风险溢价",
+            "天然气库存待发布"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜06:07 PST 原油报价与伊朗表态",
+              "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+            },
+            {
+              "title": "EIA｜天然气库存发布时间调整通知",
+              "url": "https://www.eia.gov/naturalgas/storage/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-am-markets",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美股早盘修复，美元与长债并未给出宽松确认",
+          "status": "早盘与债汇快照；非收盘或新政策决定",
+          "importance": "高",
+          "body": [
+            "Reuters 今晨报道快照：S&P 500 涨 0.26%、Nasdaq 涨 0.34%；美元指数约 106.4，10 年期美债约 5.02%。均为各自报道时点，非统一收盘，也不将股指小涨当作芯片全行业风险解除。"
+          ],
+          "whyImportant": "分析：油价回落有利风险偏好，但长端利率仍约 5%、美元仍强；“通胀环比放缓”与“融资环境明显转松”之间还有距离。",
+          "investmentImpact": "财政赤字／发债→期限溢价→长端利率，以及日本收益率／日元→资金回流→全球流动性仍为观察链。本窗口未核实新财政发债政策、期限溢价分解、完整 JGB 报价、日本资金回流实绩、信用利差或净资金流，不能据股涨推断资金大举回流科技。也不把昨夜 FedWatch 82.7% 当作今早更新后的概率；本期未取得同时间口径新值。",
+          "tags": [
+            "美股早盘",
+            "美元",
+            "美债5%",
+            "期限溢价",
+            "日本流动性",
+            "信用与资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜今晨股债汇市场反应",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：Humanoid 给出工厂试点与可靠性验证目标",
+          "status": "企业受访披露的计划；尚非运行达标或付费验收",
+          "importance": "中",
+          "body": [
+            "Reuters 12/22 21:03 PST 新报道援引 Humanoid 首席产品官：计划 2027 年 1 月在 Schaeffler 两处德国工厂开展部署，目标是证明机器人可每日可靠工作 16 小时、持续 3–6 个月。这是待完成的验证目标，不是已测得 uptime 或无人工介入运行。",
+            "原有长期部署合作早在 5 月已有报道，本期不把它当新签批量订单。新增是临近试点的时间与验证尺度；Schaeffler 提供 actuator、Bosch 代工、AI 使用 Nvidia 芯片是报道所述供应链。未披露本次付费金额、接管率或验收结果。"
+          ],
+          "whyImportant": "分析：从演示转向多月工厂运行验证，对商业化判断有意义；每日运行目标、停机及人工支持成本最终决定客户 ROI。",
+          "investmentImpact": "试点→可靠性／人工接管及单位任务成本→付费验收与扩量，仍需逐步兑现。本期无新的 zero-shot、cross-embodiment、触觉力控或 robot-data efficiency 达标数据，也无可核实 hand／sensor／battery／reducer 降本。继续追踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Gemini Robotics、Physical Intelligence；Figure 昨日 The Loop 无新结果，不重播。",
+          "tags": [
+            "Humanoid",
+            "Schaeffler",
+            "NVDA",
+            "actuator",
+            "16小时目标",
+            "可靠性",
+            "付费验收待验证"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Humanoid 受访披露与工厂试点计划",
+              "url": "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+            },
+            {
+              "title": "Reuters｜5 月既有合作报道，用于识别旧订单",
+              "url": "https://www.reuters.com/business/humanoid-deploy-up-2000-robots-schaeffler-plants-2026-05-13/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-pm",
       "date": "2026-12-22",
       "period": "pm",
