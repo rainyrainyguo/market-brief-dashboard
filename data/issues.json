@@ -4,6 +4,147 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-24-am",
+      "date": "2026-12-24",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-24T08:02:16-08:00",
+      "summary": "早报｜隔夜新增以日本财政投资计划、SK hynix 100 亿美元投资基金、荷兰 Meta 智能眼镜裁定及 Renesas／Atom MOU 为主。计划不等于新增制造产能，MOU 不等于量产订单。与聊天中可读的 12/23 晚报内容去重；仓库缺该晚报，本期不重新生成历史替代。",
+      "cards": [
+        {
+          "id": "2026-12-24-am-japan",
+          "category": "macro",
+          "title": "宏观 / 市场环境：日本披露五年财政投入，产业支持与债务供给须同时看",
+          "status": "计划已披露；非全部资金已拨付",
+          "importance": "高",
+          "body": [
+            "Reuters 12/24 报道，日本计划从 2027 年 4 月起五年投入约 38 万亿日元（2350 亿美元）政府资金，属于约 160 万亿日元公私投资框架；重点包括 AI、半导体及经济安全。政府投入不能与公私合计重复相加。",
+            "拟设特别账户，部分通过过桥债融资，并把日本央行出售 ETF 的收益作为偿还来源。均属融资安排及预算计划，不是已完成发债或已实现 ETF 出售收益。"
+          ],
+          "whyImportant": "分析：产业补贴可支持本土供应链，但融资与央行资产处置同时影响债券供给和流动性。",
+          "investmentImpact": "财政／发债→期限溢价／JGB 收益率→资金回流→全球风险资产流动性；产业资金→设备和研发需求，是方向可能不同的两条链。观察预算通过、发行规模、JGB 拍卖与实际跨境资金流；本期未核实新的期限溢价分解或回流净额，不据计划认定全球流动性已收缩。",
+          "tags": [
+            "日本财政",
+            "JGB",
+            "半导体",
+            "流动性"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜五年投入及融资安排",
+              "url": "https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-am-sk",
+          "category": "semi",
+          "title": "SK hynix：2027 年拟投入 100 亿美元基金，不能当成新增晶圆产能",
+          "status": "监管披露所述投资计划；具体标的未公布",
+          "importance": "高",
+          "body": [
+            "Reuters 12/24 援引监管申报称，SK hynix 将于 2027 年通过管理基金投入 100 亿美元，面向 AI 与半导体机会，按季度现金分期，拟聘外部管理人；董事会周三批准。未公布具体标的。"
+          ],
+          "whyImportant": "分析：资本配置由主营业务延伸到生态投资，须与制造资本开支、股东回报分开评估。",
+          "investmentImpact": "投资基金→未来股权／生态收益与风险；不是已宣布新增 HBM、DRAM 或 NAND 晶圆产能，也不是已落地客户订单。对 MU、SK hynix、SNDK 的供需判断，继续核对制造 capex、投产时间与实际位元供给，不从基金金额推导存储价格下跌。",
+          "tags": [
+            "SK hynix",
+            "100亿美元",
+            "AI投资",
+            "存储周期"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜投资基金与监管申报",
+              "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-am-meta",
+          "category": "ai",
+          "title": "AI / 科技：荷兰法院要求 Meta 停售智能眼镜",
+          "status": "临时裁定已发生；Meta 表示将上诉",
+          "importance": "高",
+          "body": [
+            "Reuters 12/24 报道，荷兰法院因隐私风险要求 Meta 立即停止在荷兰销售智能眼镜，并限制处理当地居民录像及用于 AI 训练；Meta 反对裁定并表示将上诉。不能将荷兰裁定写成全欧盟禁售或最终判决。"
+          ],
+          "whyImportant": "分析：AI 可穿戴设备的增长不仅取决于功能，隐私设计、数据使用与监管同样影响可销售范围。",
+          "investmentImpact": "隐私要求→产品修改／合规成本与上市节奏→销量及估值。关注 META 及眼镜供应链的上诉、其他司法辖区和实际收入暴露；本期无足够数据量化利润损失，不把法律风险直接等同整个可穿戴市场停摆。",
+          "tags": [
+            "META",
+            "智能眼镜",
+            "隐私",
+            "监管"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜荷兰裁定与 Meta 回应",
+              "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-am-markets",
+          "category": "macro",
+          "title": "宏观 / 市场环境：美元略回落，油价持稳；政策预期仍需分层",
+          "status": "报道快照；非收盘或新 Fed 决定",
+          "importance": "中",
+          "body": [
+            "Reuters 今晨快照：美元指数约 106.13，美元兑日元约 161.9；1 月加息概率仍约 85%。该概率属于市场定价，并非加息决定。",
+            "原油 04:04 PST 快照：Brent 90.59 美元／桶，WTI 81.13 美元。Reuters 引述 UKMTO 称阿曼近海两艘油轮遇袭；不把持续袭击与暂缓对伊朗新行动的表态混为停战。"
+          ],
+          "whyImportant": "分析：油价风险溢价缓和与航运风险延续并存，薄量交易中的小幅变化不足以证明风险偏好发生趋势性转向。",
+          "investmentImpact": "战争→油价／运输成本→通胀→美债收益率→科技估值仍是观察链。中美贸易延期已在昨晚可读原文覆盖，不重复作为隔夜新协议；未核实芯片法案签署或新全面稀土禁令。本窗口未核实新 CPI／PPI／PCE、就业工资、Fed 点阵图、美国财政发债政策、信用利差或净资金流；天然气无可比新报价，不重播昨日库存冒充新数据。",
+          "tags": [
+            "美元",
+            "日元",
+            "中东",
+            "油价",
+            "Fed预期"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜今晨汇率与利率预期",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
+            },
+            {
+              "title": "Reuters｜原油与航运风险",
+              "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-am-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：Renesas 与 Atom 签 MOU",
+          "status": "合作备忘录已签；非量产 design win 或付费验收",
+          "importance": "中",
+          "body": [
+            "Renesas 12/24 官方公告与 Atom 签署 MOU，探索机器人芯片开发及在半导体制造现场使用机器人。方向涵盖 AI 处理、电机控制、传感器和电源管理；Atom 提供需求与测试反馈。",
+            "未披露订单金额、量产时间、功耗／可靠性比较或付费部署验收。MOU 不等于已获得量产 design win；本期也无新增 zero-shot、cross-embodiment、触觉力控、数据效率、接管率或 uptime 达标结果。"
+          ],
+          "whyImportant": "分析：机器人控制、感知与电源芯片进入联合开发及工厂验证路径，对硬件经济性有跟踪意义，但证据仍早期。",
+          "investmentImpact": "开发→实机测试→性能／单位成本→量产与客户付款，需要逐步验证。关注 Renesas，以及 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Gemini Robotics、Physical Intelligence；暂无 actuator／hand／sensor／battery／reducer 降本数据，不据合作宣告上调订单。",
+          "tags": [
+            "Renesas",
+            "Atom",
+            "MOU",
+            "电机控制",
+            "传感器",
+            "电源管理"
+          ],
+          "sources": [
+            {
+              "title": "Renesas｜官方 MOU 公告",
+              "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-am",
       "date": "2026-12-23",
       "period": "am",
