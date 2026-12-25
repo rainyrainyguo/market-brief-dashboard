@@ -4,6 +4,202 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-24-pm",
+      "date": "2026-12-24",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-24T19:01:01-08:00",
+      "summary": "晚报｜覆盖洛杉矶时间约 07:00–19:00，并与今晨去重。重点是美国芯片法案签署意向、日本内阁预算及东京通胀、美股薄量收高和能源结算。日本机器人专项预算是新增投资信号，但未形成可归属上市公司的订单；早报中的 SK hynix 基金、Meta 裁定和 Renesas／Atom MOU 无新增则不重播。",
+      "cards": [
+        {
+          "id": "2026-12-24-pm-japan",
+          "category": "macro",
+          "title": "宏观 / 市场环境：日本预算获内阁批准，债务供给与产业支持同步落地到政府案",
+          "status": "内阁批准政府案；非国会最终通过或资金已支出",
+          "importance": "高",
+          "body": [
+            "日本当地 12/25（洛杉矶 12/24 傍晚），内阁批准 FY2027 政府预算案。财务省文件列一般会计约 151.7 万亿日元、新规国债约 39.5 万亿、税收预算约 99.8 万亿、国债费约 34.7 万亿日元。税收属于预测，国债费包含偿债相关支出，不能全部当作利息。",
+            "这是早报五年投资计划之外的预算审批进展；不同年度、一般／特别账户与公私投资口径不可相加。"
+          ],
+          "whyImportant": "分析：名义增长和通胀有助税收，但税收不达标或再融资成本上升，会削弱财政缓冲。",
+          "investmentImpact": "财政／发债→期限溢价／JGB 收益率→日本投资者资产配置→全球流动性。该链条是风险机制，尚无本窗口资金回流净额证明。观察国会审批、发债期限结构、JGB 拍卖和日元；不能把预算批准直接等同科技股资金外流。",
+          "tags": [
+            "日本财政",
+            "JGB",
+            "税收预测",
+            "全球流动性"
+          ],
+          "sources": [
+            {
+              "title": "日本财务省｜FY2027 政府预算案",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html"
+            },
+            {
+              "title": "日本财务省｜预算框架与专项资金",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-pm-chips",
+          "category": "semi",
+          "title": "美国芯片限制：特朗普表态准备签署，尚未核实签署生效",
+          "status": "签署意向已公开；中方反制措施尚待核实",
+          "importance": "高",
+          "body": [
+            "Reuters 12/24 报道，特朗普在 NBC 采访及随后公开表态中称准备阅读并签署收紧先进芯片出口限制的法案。中国驻美使馆警告将采取反制。",
+            "本期未取得签署成法确认或新的全面稀土禁令正式文本；此前“考虑限制”的报道仍属于待定政策，不能写成已实施。"
+          ],
+          "whyImportant": "分析：关税休战与技术出口限制是两条政策线，贸易延期不能消除 AI 芯片与设备的市场准入风险。",
+          "investmentImpact": "限制范围／许可→NVDA、AMD、AVGO、ASML 可服务市场与订单兑现→收入和估值；潜在稀土／磁体反制→机器人、电机及汽车成本。观察正式签署、实施细则、豁免和中方公告，不预先量化损失。当前已是 12 月，本期不再用“临近中期选举”描述时间。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "ASML",
+            "出口管制",
+            "稀土"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜特朗普签署意向与中方回应",
+              "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-pm-rates",
+          "category": "macro",
+          "title": "宏观 / 市场环境：东京通胀上行，美债长端仍约 5%",
+          "status": "东京 CPI 已公布；加息仍属预期",
+          "importance": "高",
+          "body": [
+            "日本当地 12/25 公布的 12 月东京核心 CPI（剔除生鲜、保留能源）同比 3.1%，前值 2.8%，低于市场预期 3.2%；剔除生鲜及能源的指标为 2.6%。这是东京指标，不是全国 CPI。",
+            "Reuters 美市报道快照：美国 10 年期国债收益率约 5.03%，美元指数 106.07、日内跌约 0.26%。不将盘中报价与其他时点的官方日终收益率混用。"
+          ],
+          "whyImportant": "分析：东京通胀增强日本继续收紧的理由，但低于预期，不能只强调加速。美债长端高位仍约束高估值科技股。",
+          "investmentImpact": "日本通胀→BOJ 预期／JGB 与日元→跨境配置；美国贴现率上升→远期利润现值下降。本窗口未核实新美国 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、财政赤字或发债安排、期限溢价分解、信用利差及净资金流。今晨已列的 1 月加息定价不重复冒充新决定；不把收益率变化全部归因于期限溢价。",
+          "tags": [
+            "东京CPI",
+            "BOJ",
+            "美债",
+            "美元",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜东京 12 月通胀",
+              "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+            },
+            {
+              "title": "Reuters｜美市汇率与国债快照",
+              "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-pm-energy",
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油结算分化，天然气下跌；中东风险未解除",
+          "status": "结算已发生；袭击声明与实际供给损失须区分",
+          "importance": "高",
+          "body": [
+            "12/24 原油结算：Brent 90.80 美元／桶，涨 0.17%；WTI 80.93 美元／桶，跌 0.44%。WSJ 报道 NYMEX 天然气结算 3.444 美元／百万英热单位，跌 2.8%。",
+            "Reuters 更新称胡塞武装宣称袭击沙特能源设施，科威特军方称防空系统应对无人机袭击。声明不等同已核实停产或出口损失；早报已报的阿曼油轮事件不重复作为新事件。"
+          ],
+          "whyImportant": "分析：能源价格未一致上涨，说明战争风险与现实供需、天气因素并存；油气不能用同一地缘叙事解释。",
+          "investmentImpact": "战争／航运→实际供应损失与运费→油气价格→通胀→美债收益率→科技估值。观察停产量、装船／保险及假期天气变化；没有证据就不写成停战，也不把一次袭击直接推导为供给危机。",
+          "tags": [
+            "中东",
+            "原油",
+            "天然气",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜原油结算及能源设施袭击声明",
+              "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+            },
+            {
+              "title": "WSJ｜天然气结算与天气展望",
+              "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-pm-close",
+          "category": "macro",
+          "title": "美股收盘：指数上涨，半导体分化，薄量限制信号强度",
+          "status": "提前收盘数据；非净资金流",
+          "importance": "中",
+          "body": [
+            "圣诞前夕提前收盘：道指涨 0.86%、标普 500 涨 0.71%、纳指涨 0.63%；NVDA 涨 0.7%、MRVL 跌 2.4%，SOX 全周跌 4.4%。",
+            "全美成交约 104.2 亿股，低于近 20 个交易日均值 186 亿股。12/25 美股休市。"
+          ],
+          "whyImportant": "分析：指数反弹与半导体周度弱势并存，不能由大盘上涨推断 AI 硬件盈利风险已解除。",
+          "investmentImpact": "薄量使短期价格信号更易受少量交易影响；成交量不是净流入。观察假期后成交恢复、半导体相对强弱、出口政策与盈利修正，不把季节性“圣诞行情”预期当作保证。",
+          "tags": [
+            "美股收盘",
+            "NVDA",
+            "MRVL",
+            "SOX",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜圣诞前夕美股收盘",
+              "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：日本预算明确研发、量产与导入支持",
+          "status": "政府预算案列项；未形成企业订单或付费部署",
+          "importance": "高",
+          "body": [
+            "日本财务省新预算文件将“AI 机器人相关事业／多模态基础模型开发”列为支持方向：新特别账户 8099 亿日元、能源特别账户 AI 半导体部分 4187 亿日元，合计 1.2286 万亿日元。两项涵盖机器人及多模态模型，不能全部算作机器人硬件补贴。",
+            "文件明确支持研发、量产设备投资和导入补助。这比一般演示更有产业意义，但尚无本期可确认的受益公司分配额、采购订单、付费验收或 design win。"
+          ],
+          "whyImportant": "分析：补助可能降低训练、试产和客户导入成本，影响未来 1–12 个月项目启动概率；财政额度到收入仍有审批与执行距离。",
+          "investmentImpact": "预算→申报／中标→设备与零部件采购→部署和付款。重点跟踪 Nabtesco、Harmonic Drive、THK、Nidec，以及 NVDA、ON、ADI、TER；未核实上述公司已获本专项订单。TSLA、Unitree、Figure、Gemini Robotics、Physical Intelligence 本窗口未核实新增 zero-shot／跨本体、触觉力控、数据效率、接管率、uptime 或执行器／手／传感器／电池／减速器降本指标；不据预算上调其盈利。",
+          "tags": [
+            "Physical AI",
+            "日本预算",
+            "量产设备",
+            "导入补助",
+            "硬件经济性"
+          ],
+          "sources": [
+            {
+              "title": "日本财务省｜AI 机器人与多模态模型专项",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-pm-ai",
+          "category": "ai",
+          "title": "AI / 科技：本窗口未核实足以改变判断的新增产品或商业化披露",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "与早报去重后，本窗口未核实新的重要模型发布、已签算力大单或可量化商业化指标。Meta 荷兰裁定和 SK hynix 基金计划未见已核实的新进展；不重复报道，也不以旧报道填充。"
+          ],
+          "whyImportant": "分析：没有新增证据时，维持待验证状态比从热度推算收入更有用。",
+          "investmentImpact": "观察付费客户、推理单位成本、实际利用率、续约及数据中心融资条件；未披露不等于没有进展，也不足以据此上调盈利预测。",
+          "tags": [
+            "AI商业化",
+            "去重",
+            "观察清单"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-am",
       "date": "2026-12-24",
       "period": "am",
