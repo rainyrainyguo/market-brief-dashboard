@@ -4,6 +4,113 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-26-am",
+      "date": "2026-12-26",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-26T08:06:00-08:00",
+      "summary": "早报｜覆盖隔夜至洛杉矶 12/26 约 08:06，与昨晚去重。重要新增是伊拉克因民兵威胁进入全国最高戒备；尚未核实使馆袭击或原油供应损失。周末无新美股收盘，不重播旧油气、利率报价。AI、半导体与机器人无本期已核实的重要新增，不以演示或旧研究填充。",
+      "cards": [
+        {
+          "id": "2026-12-26-am-1",
+          "category": "macro",
+          "title": "宏观 / 市场环境：伊拉克全国最高戒备，威胁尚不等于袭击",
+          "status": "戒备令已报道；民兵威胁与实际攻击须区分",
+          "importance": "高",
+          "body": [
+            "Reuters 12/26 12:15 UTC（洛杉矶 04:15）报道，伊拉克在亲伊朗民兵 Kataib Hezbollah 要求美国驻巴格达使馆周边居民撤离后，将全国军警提升至最高戒备。Anadolu 同日引述伊拉克安全媒体机构发布的命令，确认全国提高战备。",
+            "本期新增是威胁与戒备升级；未据此确认美使馆遭袭、美国对伊朗发动新打击，或伊拉克原油生产／出口受损。"
+          ],
+          "whyImportant": "分析：伊拉克既是产油国，也是美伊影响力交汇点；安全对峙升级会增加外交与能源设施风险，但供应损失仍需单独验证。",
+          "investmentImpact": "安全升级→设施／航运风险与保险成本→油价→通胀→美债收益率→科技估值。观察使馆安全、官方降级信号、油田及装船实际中断；周末没有可比新结算，不能声称市场已完成重新定价。",
+          "tags": [
+            "伊拉克",
+            "中东",
+            "原油",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜全国最高戒备与民兵威胁",
+              "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/"
+            },
+            {
+              "title": "Anadolu｜引述伊拉克官方戒备令",
+              "url": "https://www.aa.com.tr/en/middle-east/iraq-orders-highest-alert-for-military-security-forces-after-kataib-hezbollah-threats/4171874"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-am-2",
+          "category": "macro",
+          "title": "宏观 / 市场环境：周末无新增可比行情或宏观数据",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实新的可比原油／天然气结算、美债日终收益率或期限溢价分解、美元指数、信用利差和净资金流。未核实新增美国 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、财政赤字／发债政策，或日本 JGB／日元及实际资金回流数据。",
+            "昨日芬兰事件、日本预算与发债结构无本期已核实的新实质进展，不重播；不把圣诞前报价当作周六行情。"
+          ],
+          "whyImportant": "分析：休市限制价格发现，不意味着地缘风险消失；没有新数据时不能断言加息／降息预期或流动性已经转向。",
+          "investmentImpact": "继续分别验证战争→油价→通胀→利率、财政／发债→期限溢价→长端利率、日本收益率→资产配置／资金回流→全球风险资产流动性。复市后观察利率、信用与成交是否共同确认风险偏好变化。",
+          "tags": [
+            "周末",
+            "美债",
+            "JGB",
+            "流动性"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-26-am-3",
+          "category": "semi",
+          "title": "半导体 / AI 科技：未核实芯片法案签署或重要商业化新增",
+          "status": "无实质更新",
+          "importance": "高",
+          "body": [
+            "与昨晚去重后，未核实芯片出口限制法案正式签署、新全面稀土禁令，或新的重大模型商业发布、已签算力订单与量化收入进展。12/26 转发的“特朗普将签署”仍是此前表态，不作为今天生效的新政策。",
+            "Amazon 外部 agent 洽谈与 Instinct 合作已在上一期区分，本期未核实正式协议变化，不重复；无需用旧闻补足新闻数量。"
+          ],
+          "whyImportant": "分析：签署、实施细则、许可与订单兑现是不同节点，不能从报道日期更新推导事件状态变化。",
+          "investmentImpact": "观察 NVDA、AMD、AVGO、ASML 的许可证、可服务市场和订单兑现，以及 AI 服务的付费转化、单位成本与利用率；暂无新增依据调整盈利。当前为选后阶段，不套用“临近中期选举”的时点解释。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "ASML",
+            "AI商业化",
+            "出口管制"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜此前签署表态时间线，仅供状态核对",
+              "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-am-4",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无新增达标指标或付费部署证据",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、human intervention rate、uptime 或长期部署可靠性的实质新增指标。也未核实执行器、手、传感器、电池、减速器降本，或真实付费 deployment／量产 design win。",
+            "昨晚已报 MoRA-World 的小样本实验不重复；缺少量化性能、经济性或客户付款证据的新品演示不入选。"
+          ],
+          "whyImportant": "分析：从展示走向收入，需要任务成功率、持续运行、人工接管与客户付款共同支持。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 的验收、续单及单位任务成本；本期无新增依据上调订单或盈利。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-pm",
       "date": "2026-12-25",
       "period": "pm",
