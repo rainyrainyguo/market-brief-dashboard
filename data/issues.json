@@ -4,6 +4,146 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-25-pm",
+      "date": "2026-12-25",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-25T19:02:27-08:00",
+      "summary": "晚报｜截至洛杉矶 12/25 19:02，与早报去重。过去半天新增以芬兰报告新的疑似领空侵犯为主；美国圣诞休市，无新的常规美股收盘。另列两项本期首次核实、但原始发布时间早于本窗口的投资研究补充：Amazon 外部购物 agent 洽谈，以及 MoRA-World 的机器人数据效率实验。均不冒充过去半天新发布。",
+      "cards": [
+        {
+          "id": "2026-12-25-pm-geopolitics",
+          "category": "macro",
+          "title": "宏观 / 市场环境：芬兰报告新的疑似领空侵犯，警惕误判升级",
+          "status": "芬兰官方判断与调查；非已确认蓄意攻击或北约参战",
+          "importance": "高",
+          "body": [
+            "Reuters 12/25 更新：芬兰国防部长称，俄罗斯军机涉嫌在当地周五晚侵犯芬兰领空，已展开调查。另对 12/23 被击落物，芬兰称“高度可能”为俄罗斯巡航导弹；总统同时表示，目前没有理由认定是针对芬兰的蓄意行为。",
+            "新进展是周五晚疑似侵犯及调查；12/23 拦截本身不是今天发生。俄罗斯方面未立即回应，不能将涉嫌、概率判断写成已完成归责。"
+          ],
+          "whyImportant": "分析：对北约成员国的安全事件提高误判和意外升级风险，但不能据此认定已触发集体防御。",
+          "investmentImpact": "地缘升级→避险／风险溢价→融资条件与高估值资产。若牵涉能源设施或航运，才可能进一步经油气→通胀→利率传导；本事件没有已核实的能源供应损失。观察调查、俄罗斯回应及北约正式行动，不虚构休市期间科技股或油价反应。",
+          "tags": [
+            "芬兰",
+            "俄罗斯",
+            "北约",
+            "地缘风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜芬兰调查及周五晚领空事件",
+              "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-pm-macro",
+          "category": "macro",
+          "title": "宏观 / 市场环境：圣诞休市，油气、利率与资金流无可核实新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实美国与伊朗／中东战争的新重大政策变化或新的可量化停产损失；早报 Ras Isa 港船只遇袭没有本期已核实的损害量更新，不重复作新袭击。",
+            "未核实新的可比原油／天然气结算、美债日终收益率、期限溢价分解、美元指数、信用利差或净资金流。也未核实新增美国 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、美国赤字／发债政策，或日本 JGB／日元／实际跨境回流数据；不重播早报日本发债计划及昨日行情。"
+          ],
+          "whyImportant": "分析：假期缺少价格发现，风险仍可累积；没有新报价不等于风险消失，也不支持判断风险偏好已转向。",
+          "investmentImpact": "继续分别观察战争→油价→通胀→美债收益率→科技估值，财政／发债→期限溢价→长端利率，以及 JGB 收益率→资产配置／资金回流→全球流动性。传导是条件性机制，不是本期已发生的资金流事实；复市后须结合成交、利率与信用同步验证。",
+          "tags": [
+            "圣诞休市",
+            "宏观观察",
+            "期限溢价",
+            "流动性"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-25-pm-shopping",
+          "category": "ai",
+          "title": "AI / 科技研究补充：Amazon 与 Meta、OpenAI 的购物 agent 洽谈仍未落地",
+          "status": "FT 消息人士报道；非正式合作协议；早于本窗口",
+          "importance": "中",
+          "body": [
+            "FT 12/25 11:00 UTC（洛杉矶 03:00）报道，Amazon 正与 Meta、OpenAI 讨论外部购物 agent 接入；数据保留、训练用途与商业条件仍是谈判问题。本期首次核实该原始报道，但它早于过去半天窗口，不算今晚新公告。",
+            "Amazon 12/21 官方已确认的 Instinct 合作是不同事项：可提供商品推荐，购买仍转至 Amazon 应用／网站完成。该旧公告仅用来说明现有模式，不能据此称 Meta 或 OpenAI 已获同等接入。"
+          ],
+          "whyImportant": "分析：agent 能否进入交易平台，影响推荐入口、广告曝光、归因与佣金分配；决定价值的可能是商业权限，而非只看模型能力。",
+          "investmentImpact": "对 AMZN，外部入口可能带来销售，也可能改变站内广告触达；对 META／OpenAI，接入有助任务完成，但收入与利润取决于正式条款和转化。观察协议、数据权利、结账控制和增量交易，不从“洽谈”推导已签订单或确定广告收入损失。",
+          "tags": [
+            "AMZN",
+            "META",
+            "购物agent",
+            "广告",
+            "商业化"
+          ],
+          "sources": [
+            {
+              "title": "FT｜Amazon 与外部 agent 洽谈报道",
+              "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+            },
+            {
+              "title": "Amazon｜12/21 Instinct 官方公告，仅作背景",
+              "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-pm-robot",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：MoRA-World 提供数据效率证据，样本仍小",
+          "status": "作者实验与预印本；12/24 原始研究补充，非今晚新发布",
+          "importance": "中",
+          "body": [
+            "MoRA-World v1 于 12/24 13:25 UTC（洛杉矶 05:25）提交。本期首次核对原文：利用物理仿真与视频生成扩增训练数据，作者在三个桌面、两个移动操作任务中报告平均真机成功率由 18% 升至 66%（增加 48 个百分点）；每项比较为 10 次尝试，且桌面和移动任务使用不同基线。",
+            "部分桌面任务将一次示范扩成 25 条 OMP 轨迹，与 25 条真实示范训练比较；这是 robot-data efficiency 与 sim-to-real 的信号。跨平台预训练不等于已证明对全新本体 zero-shot transfer；结果也不是无需微调的新任务成功率。"
+          ],
+          "whyImportant": "分析：若合成数据能减少实机采集并稳定迁移，训练与迭代成本可能降低；小样本平均值仍不能代表工厂长期可靠性。",
+          "investmentImpact": "合成数据→采集／调试成本→可部署任务经济性，但须独立复现、强基线及同等训练预算验证。未见本研究给出付费部署、human intervention rate、uptime、长期精细力控或硬件 BOM 降本证据；不据此上调 NVDA、ON、ADI、TER、TSLA 或减速器供应商盈利。Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Gemini Robotics、Physical Intelligence 本窗口亦未核实新的付费 design win 或可靠性指标。",
+          "tags": [
+            "robot-data efficiency",
+            "sim-to-real",
+            "小样本",
+            "MoRA-World"
+          ],
+          "sources": [
+            {
+              "title": "arXiv｜原始提交日期与摘要",
+              "url": "https://arxiv.org/abs/2612.40964"
+            },
+            {
+              "title": "MoRA-World｜真机实验与方法原文",
+              "url": "https://arxiv.org/html/2612.40964v1"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-pm-chips",
+          "category": "semi",
+          "title": "半导体：芯片法案仍未核实签署，不把表态重报成生效",
+          "status": "无实质更新",
+          "importance": "高",
+          "body": [
+            "与早报去重后，本窗口仍未核实特朗普正式签署芯片出口限制法案，或中国公布新的全面稀土禁令。重发的“将签署／将反制”报道不改变该状态；日本稀土与发债计划亦不重复。"
+          ],
+          "whyImportant": "分析：签署、实施细则、出口许可和反制落地是不同节点；只有状态变化才应改变事件判断。",
+          "investmentImpact": "继续跟踪 NVDA、AMD、AVGO、ASML 的可服务市场、许可证与订单兑现；正式文本、豁免及生效时间明确前，不量化确定损失。当前为选后阶段，不以“临近中期选举”解释政策时点。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "ASML",
+            "出口管制"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜签署表态时间线，仅作状态核对",
+              "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-am",
       "date": "2026-12-25",
       "period": "am",
