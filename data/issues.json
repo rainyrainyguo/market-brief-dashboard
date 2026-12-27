@@ -4,6 +4,130 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-26-pm",
+      "date": "2026-12-26",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-26T19:04:06-08:00",
+      "summary": "晚报｜截至洛杉矶 12/26 19:04，与早报去重。新增核实利雅得导弹拦截碎片致伤亡，以及伊拉克对峙中的克制表态；原报道未提供精确事件时刻，不将新增核实等同过去半天刚发生。暂无可量化能源供应损失。周末无可比新行情，AI、半导体和机器人无达标重大新增。",
+      "cards": [
+        {
+          "id": "2026-12-26-pm-1",
+          "category": "macro",
+          "title": "宏观 / 市场环境：利雅得导弹拦截碎片致伤亡，能源损失仍未核实",
+          "status": "沙特当局报告；非已确认油气设施停产",
+          "importance": "高",
+          "body": [
+            "Reuters 12/26 报道，沙特当局称利雅得拦截一枚胡塞巡航导弹后，坠落碎片造成两名女性死亡、24 人受伤，建筑受损有限。这是本期相较早报新增核实的事件；报道未提供精确袭击时刻，不强行归入某个小时。",
+            "目前未核实该事件导致油田、炼厂、天然气设施或出口中断；不能把平民伤亡直接写成原油供给冲击。"
+          ],
+          "whyImportant": "分析：袭击延伸至首都，说明沙特与胡塞冲突风险持续；对能源资产的影响要看目标、损害及供应恢复时间。",
+          "investmentImpact": "战争→设施／航运风险→油价与运费→通胀→美债收益率→科技估值。周末没有可比新结算，不能声称油价或半导体股已对此反应；观察能源设施损害、装船、保险与复市价格。",
+          "tags": [
+            "沙特",
+            "胡塞",
+            "中东",
+            "能源风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜利雅得拦截导弹碎片致伤亡",
+              "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-pm-2",
+          "category": "macro",
+          "title": "宏观 / 市场环境：伊拉克对峙新增克制信号，尚非解除风险",
+          "status": "Reuters 引述民兵指令及伊朗外交表态；非停火协议",
+          "importance": "高",
+          "body": [
+            "对早报全国最高戒备报道的更新细节：Reuters 称 Kataib Hezbollah 在 Telegram 要求成员在领导人新指令前不要行动；伊朗外长与伊拉克外长通话时呼吁冷静、以和平对话解决分歧。报道未列这些指令与通话的精确时刻，本期只作为新增核实细节。",
+            "早报的撤离警告与戒备令不重复作新事件；未核实解除戒备、美使馆遭袭或原油生产／出口受损。"
+          ],
+          "whyImportant": "分析：暂缓行动与外交劝和降低即时升级的可能性，但不能证明指令落实或对峙结束。",
+          "investmentImpact": "观察官方安全通报、使馆及油气设施实际情况；将“威胁”“克制表态”“已发生攻击”分开。对科技估值的影响仍需经能源、利率或风险溢价传导，不从表态推导确定涨跌。",
+          "tags": [
+            "伊拉克",
+            "美伊",
+            "克制信号",
+            "风险溢价"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜伊拉克对峙报道更新",
+              "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-pm-3",
+          "category": "macro",
+          "title": "宏观 / 市场环境：周末无可比新行情与宏观政策数据",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实新的可比原油／天然气结算、美债日终收益率、期限溢价分解、美元指数、信用利差或净资金流。也未核实新增美国 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、财政赤字／发债政策，或日本 JGB／日元及实际跨境回流数据。",
+            "日本预算、发债计划和早前市场报价不重播；休市期间没有价格变化证据，不等于风险偏好已改善。"
+          ],
+          "whyImportant": "分析：周末风险可累积，价格发现须待复市；长端利率变化也不能全部归因于期限溢价。",
+          "investmentImpact": "继续区分财政／发债→期限溢价→长端利率，日本收益率→资金配置／回流→全球流动性，以及战争→能源→通胀→利率。复市后观察成交、信用和利率是否共同确认变化，当前不据缺失数据调整贴现率判断。",
+          "tags": [
+            "周末",
+            "美债",
+            "JGB",
+            "美元",
+            "流动性"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-26-pm-4",
+          "category": "semi",
+          "title": "AI / 半导体：未核实法案签署或重大商业化新增",
+          "status": "无实质更新",
+          "importance": "高",
+          "body": [
+            "与早报去重后，本窗口仍未核实芯片出口限制法案正式签署、新全面稀土禁令，或重大模型商业发布、已签算力订单及量化收入进展。“将签署”的旧表态与转发日期不改变事件状态。",
+            "Amazon agent 洽谈、SK hynix 投资基金和 Renesas／Atom MOU 没有本期已核实的新实质进展，不重复。"
+          ],
+          "whyImportant": "分析：正式文本、实施许可与订单兑现比报道热度更能改变未来 1–12 个月盈利判断。",
+          "investmentImpact": "观察 NVDA、AMD、AVGO、ASML 的出口许可和订单，及 AI 服务的付费转化、利用率和单位成本；暂无新增依据上调或下调盈利。当前为选后阶段，不套用“临近中期选举”的时间叙事。",
+          "tags": [
+            "AI商业化",
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "ASML",
+            "出口管制"
+          ],
+          "sources": []
+        },
+        {
+          "id": "2026-12-26-pm-5",
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无新增达标性能、成本或付费部署证据",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、human intervention rate、uptime 或真实部署可靠性的实质新增指标。亦未核实执行器、手、传感器、电池、减速器降本，或真实付费 deployment／量产 design win。",
+            "普通机器人展示不入选；Figure 的 The Loop、MoRA-World 实验与日本专项预算无本期已核实的新进展，不重报。"
+          ],
+          "whyImportant": "分析：性能演示到可盈利部署，需要可重复成功率、持续工时、接管成本和客户付款证据。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 的验收、续单和单位任务成本；本期无新增依据调整订单或盈利预期。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-am",
       "date": "2026-12-26",
       "period": "am",
