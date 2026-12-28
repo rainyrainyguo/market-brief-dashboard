@@ -4,6 +4,188 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-27-pm",
+      "date": "2026-12-27",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-27T19:00:00-08:00",
+      "summary": "晚报｜截至洛杉矶 12/27 约 19:00，与今早去重。重点是芯片出口法案的总统立场改变、周日晚间油价回落、AI 信用对冲升温，以及 Megaspeed 从拟起诉进入已起诉。补充 HBM4E 官方生产公告并标明其早于本窗口；宏观数据与机器人没有达标新增。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：特朗普改称让芯片法案不经签署推进成法",
+          "status": "总统立场已改变；尚非今日正式生效确认",
+          "importance": "高",
+          "body": [
+            "Reuters 12/27 21:39 UTC（洛杉矶 13:39）报道，特朗普改称不签署芯片出口管制法案，但将允许其推进成法；此前表态是准备签署。拒绝签名不等于否决，也不等于限制撤回。"
+          ],
+          "whyImportant": "分析：先进芯片、设备与海外销售的政策风险仍在，不能将总统批评法案解读为出口放松。",
+          "investmentImpact": "许可与合规约束→中国收入／设备服务→利润及估值。重点观察 NVDA、AMD、ASML、AMAT、LRCX、KLAC 的执行细则、盟友协调和客户指引；未核实新增反制清单或量化订单损失。当前已是中期选举后阶段。",
+          "tags": [
+            "出口管制",
+            "NVDA",
+            "半导体设备",
+            "政策风险"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜总统最新表态",
+              "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+            }
+          ],
+          "id": "2026-12-27-pm-1"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油复市小跌，外交接触仍待伊朗回应",
+          "status": "盘中报价已发生；谈判突破属预期",
+          "importance": "高",
+          "body": [
+            "Reuters 12/28 02:22 UTC 报道的 01:39 UTC 快照，即洛杉矶 12/27 17:39：Brent 90.25 美元／桶，跌 0.61%；WTI 80.43 美元，跌 0.62%。这是周日晚间复市盘中价，非结算。",
+            "Reuters 引述伊朗高级官员称，Vance 本月早些时候提议直接谈判，伊朗尚未回应。本期新增是消息披露，接触本身早于本窗口；不能写成已停战或能源运输已恢复。"
+          ],
+          "whyImportant": "分析：外交期待可能压低原油风险溢价，但价格变化不能单独证明战争、封锁或供应风险解除。",
+          "investmentImpact": "外交进展／战争→油价→通胀→美债收益率→高估值科技，是待验证链条；本期只有原油报价得到核实，不推定美债与科技股同步反应。观察正式回应、实际装船与航运保险；谈判受挫可能逆转风险偏好。",
+          "tags": [
+            "中东",
+            "伊朗",
+            "原油",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜复市油价及外交报道",
+              "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+            }
+          ],
+          "id": "2026-12-27-pm-2"
+        },
+        {
+          "category": "ai",
+          "title": "AI / 科技：信用保护需求升温，融资风险须与股价一起看",
+          "status": "媒体报道的近期趋势；非本半天新成交快照",
+          "importance": "高",
+          "body": [
+            "FT 12/27 17:00 UTC（洛杉矶 09:00）报道，多家 AI 相关公司的 CDS 价格近几周创新高，涉及 Oracle、Alphabet、Amazon、Meta、Broadcom、Nvidia 等。报道发布时间在本窗口，所述走势跨数周；本期未取得逐家公司可比报价。",
+            "本窗口未核实重要模型商业发布、已签算力大单或量化收入新增；不重报旧洽谈。"
+          ],
+          "whyImportant": "分析：CDS 兼具违约风险定价与对冲用途，买入保护增加不等于市场认定企业即将违约。",
+          "investmentImpact": "债务融资扩张→信用利差／融资成本→项目回报与可持续资本开支→芯片需求及估值。观察发债利差、自由现金流、实际利用率与客户付款；不把 CDS 对冲需求直接当作净资金流出。",
+          "tags": [
+            "AI资本开支",
+            "信用利差",
+            "融资",
+            "ORCL",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "FT｜AI 债务保险成本上升",
+              "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+            }
+          ],
+          "id": "2026-12-27-pm-3"
+        },
+        {
+          "category": "semi",
+          "title": "半导体 / 执法：Megaspeed 已被新加坡起诉",
+          "status": "起诉已发生；非定罪",
+          "importance": "高",
+          "body": [
+            "Reuters 12/28 02:39 UTC（洛杉矶 12/27 18:39）依据起诉书报道，新加坡检方已按没收严重犯罪收益相关法律对 Megaspeed 提起两项指控。相较此前拟起诉消息，新增是程序已实际推进。"
+          ],
+          "whyImportant": "分析：跨境算力销售的交易、付款和最终用途审查风险继续上升；起诉不能当作罪名成立。",
+          "investmentImpact": "观察案件事实、客户审查和交付限制；潜在合规成本与交付周期影响 NVDA 及服务器／云链条。本次简讯未提供可量化订单损失，不能推导 Nvidia 已被定罪或整体需求下降。",
+          "tags": [
+            "Megaspeed",
+            "NVDA",
+            "执法",
+            "跨境算力"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜两项指控已提出",
+              "url": "https://www.reuters.com/world/asia-pacific/singapore-charges-megaspeed-with-two-offences-under-law-confiscate-crime-2026-12-28/"
+            }
+          ],
+          "id": "2026-12-27-pm-4"
+        },
+        {
+          "category": "semi",
+          "title": "半导体：SK hynix HBM4E 开始生产，认证与规模兑现仍需区分",
+          "status": "公司官方公告；本期首次补充，早于严格半天窗口",
+          "importance": "高",
+          "body": [
+            "SK hynix 韩国日期 12/27 公告完成 HBM4E 开发并提前生产 8-High 32GB 产品：八颗 32Gb DRAM，单引脚速度超过 16Gbps，较 HBM4 能效改善超过 20%，均为公司口径。Reuters 首报为 12/27 00:12 UTC，即洛杉矶 12/26 16:12；本期补充核实，不冒充刚发布。",
+            "官方同时说明，生产级产品用于多家客户认证，规模供应将配合客户产品时间表；采用 1c DRAM、12nm base die 与 Advanced MR-MUF。未披露具体客户、放量日期或出货量。"
+          ],
+          "whyImportant": "分析：这是工艺与客户导入里程碑，不能把“开始生产”直接等同大规模收入兑现。",
+          "investmentImpact": "生产→客户认证→良率／放量→收入。对 MU、Samsung 与 SK hynix 的竞争判断，应跟踪认证、定价、晶圆分配和单位成本；单堆叠容量变化不能独自证明 HBM 总需求下降或供给过剩。",
+          "tags": [
+            "HBM4E",
+            "SK hynix",
+            "MU",
+            "客户认证",
+            "良率"
+          ],
+          "sources": [
+            {
+              "title": "SK hynix｜HBM4E 官方公告",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            },
+            {
+              "title": "Reuters｜首报时间与生产进展",
+              "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+            }
+          ],
+          "id": "2026-12-27-pm-5"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：其余数据暂无新增核实，继续等利率与资金验证",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "除上述原油报价和信用趋势报道外，本窗口未核实可比的新天然气报价、美债收益率／期限溢价分解、美元指数或净资金流；亦未核实新增 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、美国赤字与发债政策，以及日本 JGB／日元或实际跨境回流数据。",
+            "早报的伊朗预算草案、中国贸易调查与工业利润没有本期已核实的新实施步骤，不重复。"
+          ],
+          "whyImportant": "分析：政策表态、市场预期与已公布数据须分层；周末和年末时段尤其不能把旧行情当作新变化。",
+          "investmentImpact": "观察财政／发债→期限溢价→长端利率，以及日本收益率→资金回流→全球风险资产流动性。两条都是条件性机制；不能把长端变动全归财政，也不能把日元升跌等同资金已回流。",
+          "tags": [
+            "美债",
+            "期限溢价",
+            "JGB",
+            "Fed",
+            "美元",
+            "资金流"
+          ],
+          "sources": [],
+          "id": "2026-12-27-pm-6"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无新增达标指标或付费部署",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、human intervention rate、uptime 与真实部署可靠性的实质新增指标；未核实执行器、手、传感器、电池、减速器降本，或真实付费 deployment／量产 design win。普通 demo 与旧项目不填充栏目。"
+          ],
+          "whyImportant": "分析：机器人投资价值需要成功率、持续运行、人工成本与客户付款共同改善。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 的验收、续单与单位任务成本；本期无新增依据上调订单或盈利。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [],
+          "id": "2026-12-27-pm-7"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-am",
       "date": "2026-12-27",
       "period": "am",
