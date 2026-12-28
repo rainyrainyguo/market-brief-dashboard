@@ -4,6 +4,215 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-28-am",
+      "date": "2026-12-28",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-28T07:58:00-08:00",
+      "summary": "早报｜截至洛杉矶 12/28 约 07:58，与昨晚去重。宏观与政策风险居前：美国打击古巴、伊朗重申谈判条件；美股开盘后芯片领跌。原油短暂跳升后接近平盘，美国天然气因天气预期大跌。另跟踪 OpenAI 商业化压力、美国商品贸易数据及 AI 用电引发的出口政策复核；BOJ 摘要作为明确标时的补充，机器人无达标新增。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：美国打击古巴；伊朗谈判前提仍未解决",
+          "status": "军事行动与公开表态已发生；非停战协议",
+          "importance": "高",
+          "body": [
+            "Reuters 12/28 报道，美国打击哈瓦那军事设施与船厂；古巴确认设施受损并谴责行动。美方声称摧毁进攻性武器，古巴否认存在针对美国的此类威胁；不能把美方战果主张当作独立核实结论。",
+            "相较昨晚“伊朗尚未回应”的报道，新增是伊朗外交部发言人公开重申：解除制裁、结束海上封锁与各战线战事是开始谈判的前提。尚未核实双方就这些条件达成一致。",
+            "原油一度跳升，随后回吐：Reuters 14:15 UTC（06:15 PST）快照，Brent 90.88 美元／桶，涨 0.09%；WTI 80.97 美元，涨 0.05%，均非结算。"
+          ],
+          "whyImportant": "分析：新增军事风险与未打通的伊朗谈判条件共同限制风险偏好；古巴行动本身不等同中东能源供应减少。",
+          "investmentImpact": "战争／封锁→油价与航运成本→通胀→美债收益率→科技估值。当前原油接近平盘，不能把这条链写成已全面兑现；继续观察进一步打击、正式外交回应、实际装船及保险费率。",
+          "tags": [
+            "地缘政治",
+            "古巴",
+            "伊朗",
+            "原油",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美国打击古巴",
+              "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+            },
+            {
+              "title": "Reuters｜伊朗公开谈判条件",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"
+            },
+            {
+              "title": "Reuters｜原油最新盘中快照",
+              "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+            }
+          ],
+          "id": "2026-12-28-am-1"
+        },
+        {
+          "category": "semi",
+          "title": "半导体 / 市场：芯片领跌，MU 与 NVDA 承压",
+          "status": "开盘后盘中行情；非收盘",
+          "importance": "高",
+          "body": [
+            "Reuters 09:53 ET（06:53 PST）报道快照：标普 500 跌 0.52%、纳指跌 0.90%；报道同时列 SOX 跌 1.1%、NVDA 跌 2.3%、MU 跌 3.2%、INTC 跌 1.8%。不同股票数值为该报道截面，不冒充本期截止的实时价。",
+            "本期新增是复市后的市场反应。昨晚特朗普关于芯片法案的立场已覆盖；截至本期未核实正式生效或新的中国全面反制禁令，不重新计作今早政策发布。"
+          ],
+          "whyImportant": "分析：芯片弱于大盘，说明出口政策、AI 回报和风险偏好共同构成压力；不能据此识别每个因素贡献多少。",
+          "investmentImpact": "许可／设备服务约束→中国收入与交付→盈利；风险溢价上升→估值压缩。关注 NVDA、MU、AMD、ASML 及设备链的正式规则与指引，避免把股价下跌当作已取消订单的证据。",
+          "tags": [
+            "MU",
+            "NVDA",
+            "SOX",
+            "出口管制",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股开盘后与芯片行情",
+              "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+            }
+          ],
+          "id": "2026-12-28-am-2"
+        },
+        {
+          "category": "ai",
+          "title": "AI / 科技：OpenAI 更强调收入与算力效率，售芯仍是计划",
+          "status": "FT 查阅内部备忘录并引述知情人；非审计财报或已签订单",
+          "importance": "高",
+          "body": [
+            "FT 12/28 05:00 UTC（12/27 21:00 PST）报道，Brockman 在本月内部备忘录中将收入及算力效率置于用户数之前；知情人士称，拟通过广告、定制模型、云渠道及可能对外售芯提高变现。备忘录本身早于本窗口，本期新增是披露。",
+            "收入落后内部目标的背景此前已报道，不把它包装成新一次下调；对外售芯与 IPO 时间表仍属计划，未核实商业出货、合同金额或确定上市日期。"
+          ],
+          "whyImportant": "分析：AI 竞争从用户增长进一步转向单位经济性，影响客户能否持续承担算力承诺。",
+          "investmentImpact": "付费变现／算力效率→现金流及融资→云资本开支→GPU、HBM 与定制芯片需求。关注 ORCL、CRWV、NBIS 的客户回款与融资，以及 AVGO 定制芯片兑现；效率提高不必然导致总算力需求下降。",
+          "tags": [
+            "OpenAI",
+            "AI商业化",
+            "算力效率",
+            "AVGO",
+            "云融资"
+          ],
+          "sources": [
+            {
+              "title": "FT｜OpenAI 商业化与 IPO 压力",
+              "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
+            }
+          ],
+          "id": "2026-12-28-am-3"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：美元偏强、美债仍约 5%；补充 BOJ 分歧",
+          "status": "市场快照与既有会议意见；非新加息决定",
+          "importance": "高",
+          "body": [
+            "WSJ 09:10 ET（06:10 PST）快照：美国 10 年期收益率 5.017%，2 年期约 4.849%。Reuters 欧洲时段综述列美元指数 106.41、涨 0.3%，美元兑日元约 162.75、日内触及 162.89；市场定价明年至少再加息两次，不是 Fed 承诺。上述报价不同步，不拼成共同收盘。",
+            "BOJ 12/28 08:50 JST（洛杉矶 12/27 15:50）发布 12/17–18 意见摘要，早于昨晚截止，本期首次补充：既有警惕日元贬值、运费和 AI 需求推高物价的意见，也有因消费疲弱与市场波动主张等待的意见。这不是今早再次加息。"
+          ],
+          "whyImportant": "分析：较高美元利率与日本政策分歧同时存在；日元走弱不等于日本紧缩风险消失，也不证明已发生干预或资金回流。",
+          "investmentImpact": "美债贴现率→科技估值；日本收益率→资产配置／资金回流→全球流动性，均需真实数据验证。未取得本窗口可比 JGB 收益率、期限溢价分解或跨境净流量，不凭汇率方向推算撤资规模。",
+          "tags": [
+            "美债",
+            "美元",
+            "Fed预期",
+            "BOJ",
+            "日元",
+            "全球流动性"
+          ],
+          "sources": [
+            {
+              "title": "WSJ｜美债 09:10 ET 快照",
+              "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180"
+            },
+            {
+              "title": "Reuters｜美元、日元与利率预期",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+            },
+            {
+              "title": "BOJ｜12 月会议意见摘要",
+              "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+            }
+          ],
+          "id": "2026-12-28-am-4"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：美国商品贸易逆差扩大，不能当作财政赤字",
+          "status": "官方初值已发布；非政府预算数据",
+          "importance": "中",
+          "body": [
+            "美国 Census Bureau 于 12/28 08:30 ET（05:30 PST）公布：11 月商品贸易逆差 1627 亿美元，10 月修订值 1497 亿，扩大 8.7%；出口减少 66 亿，进口增加 65 亿。数据经季节调整、未剔除价格变化。",
+            "批发库存月增 0.2%、零售库存月降 0.1%，两项置信区间均包含零，不能确定真实变化异于零。未核实新增 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、美国财政赤字政策或发债安排；昨晚 CDS 趋势无本期可比新报价。"
+          ],
+          "whyImportant": "分析：贸易与库存影响增长核算，但商品逆差不是联邦财政赤字，也不能直接推导美国消费崩塌。",
+          "investmentImpact": "观察进口结构与最终需求、库存和后续修订。财政／发债→期限溢价→长端利率是另一条链，不能拿本次贸易逆差替代发债压力证据。当前处于中期选举后，关税与监管变化仍以正式文本为准。",
+          "tags": [
+            "商品贸易",
+            "库存",
+            "宏观数据",
+            "财政区分",
+            "关税"
+          ],
+          "sources": [
+            {
+              "title": "Census Bureau｜11 月先行经济指标",
+              "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
+            }
+          ],
+          "id": "2026-12-28-am-5"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / AI 能源：美国天然气大跌，以色列复核未来出口政策",
+          "status": "天然气盘中行情与政策复核已发生；非出口禁令",
+          "importance": "中",
+          "body": [
+            "WSJ 09:19 ET（06:19 PST）快照：NYMEX 1 月天然气 3.118 美元／百万英热单位，跌 9.5%；2 月 2.834 美元，跌 9.3%。报道归因于假期期间转暖的天气预报压低取暖需求预期；这是分合约盘中价，非结算。",
+            "Reuters 12/28 报道，以色列能源部长要求 45 天内复核天然气出口政策，担忧 AI 数据中心使国内需求预测偏低。部门称既有对埃及协议不受威胁，审视针对未来协议；不能写成已经削减出口或暂停现有合同。"
+          ],
+          "whyImportant": "分析：美国天气驱动的气价与东地中海长期供给政策不同；同时，AI 扩张的瓶颈可能从芯片延伸到电力与燃料许可。",
+          "investmentImpact": "AI 用电需求→供电及燃料规划→许可／建设时间→数据中心回报。观察 NVDA 相关基础设施、发电与电网投资；本次复核没有量化项目延误，不能直接下调芯片订单。",
+          "tags": [
+            "天然气",
+            "AI用电",
+            "以色列",
+            "能源政策",
+            "数据中心"
+          ],
+          "sources": [
+            {
+              "title": "WSJ｜天然气分合约报价",
+              "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25"
+            },
+            {
+              "title": "Reuters｜以色列天然气出口复核",
+              "url": "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/"
+            }
+          ],
+          "id": "2026-12-28-am-6"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无本窗口达标新增",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未核实本窗口新增的 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、human intervention rate、uptime 或真实部署可靠性改善；也未核实执行器、手、传感器、电池、减速器降本，或真实付费 deployment／量产 design win。普通 demo、旧研究和框架合作不填充栏目。"
+          ],
+          "whyImportant": "分析：仿真结果或合作意向尚不足以证明真实部署的单位任务成本与客户回报改善。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence 的验收、接管率、续单与硬件成本；本期无新增依据上调机器人盈利。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "数据效率",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [],
+          "id": "2026-12-28-am-7"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-pm",
       "date": "2026-12-27",
       "period": "pm",
