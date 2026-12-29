@@ -4,6 +4,189 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-29-am",
+      "date": "2026-12-29",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-29T08:04:44-08:00",
+      "summary": "早报｜截至洛杉矶 12/29 08:04，重点核对昨晚 19:06 后新增。美债长端收益率升至约 5.10%，压制科技估值；Google 披露两款 Gemini 模型代码被盗，成为公司层面的新增风险。原油涨幅扩大，LNG 船受损获具名确认；CXMT 移出五角大楼名单属窗口外补充核实，不代表出口限制全面解除。机器人暂无达到实质指标或付费部署门槛的新进展。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：10 年期美债升至约 5.10%，科技估值继续受压",
+          "status": "盘中行情已发生；因果与期限溢价分解未确认",
+          "importance": "高",
+          "body": [
+            "Reuters 12/29 欧洲时段更新：美国 10 年期国债收益率上升约 6 个基点至 5.0989%，为 12/4 以来最高；报道未标明该债券报价的精确时分，不与昨晚财政部日终 CMT 直接计算变动。",
+            "截至美东 10:15（洛杉矶 07:15），标普 500 跌 0.18% 至 7405.39；科技板块跌约 0.3%，NVDA 跌约 0.1%。这些是盘中快照，不能当作收盘或后续走势。"
+          ],
+          "whyImportant": "分析：长端利率上涨抬高远期现金流贴现率，也提高依赖借债的 AI 基建融资成本；对高估值科技与半导体是共同约束。",
+          "investmentImpact": "财政／发债→供求与期限溢价→长端利率→估值，是待验证的传导链；本期未取得可靠期限溢价分解，不把全部上行归因于昨晚拍卖、赤字或战争。观察利率能否回落，以及 AI 投资回报和盈利兑现。",
+          "tags": [
+            "美债",
+            "贴现率",
+            "NVDA",
+            "AI 基建",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜全球市场与美债收益率",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+            },
+            {
+              "title": "Reuters｜美股盘中与科技板块",
+              "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+            }
+          ],
+          "id": "2026-12-29-am-1"
+        },
+        {
+          "category": "ai",
+          "title": "AI / 科技：Google 确认两款 Gemini 模型代码被盗",
+          "status": "12/29 公司披露；事件发生于 12/24–25，损失未量化",
+          "importance": "高",
+          "body": [
+            "Alphabet 12/29 的 SEC 8-K 披露：攻击者利用涉及员工凭证的漏洞，进入独立云测试环境，取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分版本的代码副本；访问已被阻断。",
+            "公司称未见模型篡改、内部人员参与，或客户、用户、训练数据遭未授权访问的迹象，也未见其他模型包括未发布下一代产品被访问；产品与运营正常。这是公司当前判断，不能外推为风险彻底排除。Reuters 美东 10:15 报道中，GOOGL 跌约 0.9%。"
+          ],
+          "whyImportant": "分析：模型资产与测试环境的安全性影响技术护城河、企业采购信任及安全投入；尚无证据量化收入、竞争优势或赔偿损失。",
+          "investmentImpact": "代码失窃→调查与防护成本／客户审查→利润与估值风险。观察披露范围、监管后续和客户反应；不将“代码副本”自行扩写为全部模型权重泄露，也不把公司股票下跌全部归因于此事。",
+          "tags": [
+            "GOOGL",
+            "Gemini",
+            "网络安全",
+            "模型资产",
+            "企业 AI"
+          ],
+          "sources": [
+            {
+              "title": "Alphabet｜SEC 8-K，Item 1.05",
+              "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+            },
+            {
+              "title": "Reuters｜Google 模型代码失窃",
+              "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+            },
+            {
+              "title": "Reuters｜GOOGL 盘中表现",
+              "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+            }
+          ],
+          "id": "2026-12-29-am-2"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价涨幅扩大，LNG 船受损获具名确认",
+          "status": "新报价与船东确认；不重复计算昨晚油轮事件",
+          "importance": "高",
+          "body": [
+            "Reuters 12/29 04:59 UTC（洛杉矶 12/28 20:59）快照：Brent 91.21 美元／桶、涨 1.2%；WTI 80.90 美元、涨 1.25%。相较上期亚洲早盘，反弹扩大；这不是结算价，也不是本期截止时的即时价。",
+            "Nakilat 确认 LNG 船 Bu Samra 于 12/28 通过霍尔木兹时遭多件不明物体击中，船体受损、无人受伤，损坏与潜在环境影响仍在评估。QNA 12/29 报道该确认；船东页面未核实精确首次发布时刻，不将其另算一宗新增袭击，也未核实 LNG 货物损失或出口减量。"
+          ],
+          "whyImportant": "分析：具名 LNG 船受损使天然气运输风险更具体，但航运受损不等于全球天然气现货价已上涨。美国 NYMEX 天然气与欧洲／亚洲 LNG 价格不能混用。",
+          "investmentImpact": "战争／航运→油气、运费与保险→通胀→美债收益率→科技估值。观察船舶恢复、装船量与供给损失；未核实新增可比天然气报价，不沿用昨晚到期合约跌幅冒充今早行情。伊朗谈判条件等旧背景不重报。",
+          "tags": [
+            "原油",
+            "LNG",
+            "霍尔木兹",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters／Euronext｜04:59 UTC 原油快照",
+              "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concern"
+            },
+            {
+              "title": "Nakilat｜Bu Samra 船舶事件",
+              "url": "https://www.nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/"
+            },
+            {
+              "title": "QNA｜12/29 船东确认报道",
+              "url": "https://qna.org.qa/en/news/news-details?date=29%2F12%2F2026&id=nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz"
+            }
+          ],
+          "id": "2026-12-29-am-3"
+        },
+        {
+          "category": "semi",
+          "title": "半导体：CXMT 移出 1260H 名单，须与出口管制分开判断",
+          "status": "窗口外补充核实：12/28 已披露，12/29 公告刊登日",
+          "importance": "中",
+          "body": [
+            "国防部公告将长鑫存储 CXMT 移出 Section 1260H“中国军事企业”名单，援引 8/18 Hesai 案裁决，并保留基于其他或补充理由重新列名的权利。公告落款 12/23、12/28 08:45 美东送交公开查阅，计划 12/29 刊登。",
+            "这不是过去半天才首次披露的新政策；因上期未收录，单独注明补充核实。文件仅处理这份名单，没有宣布 BIS 出口许可、设备限制或其他采购限制全面解除。"
+          ],
+          "whyImportant": "分析：这是中国存储厂商一项政策风险的边际缓和，不能据此直接推导先进 DRAM／HBM 供给、良率或客户资格已改善。",
+          "investmentImpact": "对 MU、三星、SK 海力士及设备链，观察后续许可、量产交付与客户认证；本公告不足以支持立即下调存储价格或上调设备订单。NVDA 等出口政策的既有表态不重报为正式生效新规。",
+          "tags": [
+            "CXMT",
+            "MU",
+            "存储",
+            "出口管制",
+            "政策边界"
+          ],
+          "sources": [
+            {
+              "title": "美国国防部｜Federal Register 公告 2026-26493",
+              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+            }
+          ],
+          "id": "2026-12-29-am-4"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：Fed 纪要在前，美元、日元与流动性保持观察",
+          "status": "行情快照与市场预期；未确认新增宏观政策",
+          "importance": "中",
+          "body": [
+            "Reuters 欧洲时段快照：美元指数约 106.36，美元兑日元约 162.75；报道未给精确报价时分。市场仍定价明年至少再加息两次，并关注周三 Fed 会议纪要；这是预期与待发布文件，不是本期加息决定或新点阵图。",
+            "本窗口未核实新增 CPI／PPI／PCE、就业工资、新财政赤字或发债政策、日本政府债务／JGB 新措施、实际汇市干预，以及可比信用利差或跨境净资金流数据。上期拍卖结果和 BOJ 意见摘要不重复。"
+          ],
+          "whyImportant": "分析：日本收益率上升→本土债券吸引力提高→潜在资金回流→全球风险资产流动性，是条件性链条；日元报价本身无法证明回流已经发生。",
+          "investmentImpact": "观察清单：Fed 纪要是否改变利率预期；美债与信用利差是否同升；日本长端收益率、汇率及实际资金流是否共振。当前已在美国中期选举后，继续核对财政、贸易、关税与监管正式文本，不把传闻或选前设想当作已实施政策。",
+          "tags": [
+            "Fed",
+            "美元",
+            "日元",
+            "JGB",
+            "资金流",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美元、日元与 Fed 预期",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+            }
+          ],
+          "id": "2026-12-29-am-5"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无实质更新",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "截至本期检索，未找到本窗口可核实、足以改变产业或投资判断的新指标或真实付费 deployment／design win。上期 RobbyAnt 融资及更早模型、训练场演示不重复。",
+            "继续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；未检出合格更新不等于这些公司没有进展。"
+          ],
+          "whyImportant": "分析：融资、视频与未来规划不能替代可比较的实际任务表现、稳定运行和客户付款。",
+          "investmentImpact": "观察清单：zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、每单位机器人数据的学习效率；人类接管率、uptime、真实部署可靠性；执行器、手、传感器、电池、减速器等单位经济性；客户验收与付费订单。证据不足，暂不据此调整相关盈利或估值。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "数据效率",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [],
+          "id": "2026-12-29-am-6"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-pm",
       "date": "2026-12-28",
       "period": "pm",
