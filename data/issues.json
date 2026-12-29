@@ -4,6 +4,200 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-28-pm",
+      "date": "2026-12-28",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-28T19:06:00-08:00",
+      "summary": "晚报｜截至洛杉矶 12/28 约 19:06，与今早去重。新增重点是原油结算回落后亚洲早盘再涨、霍尔木兹油轮遇袭更新、美股跌幅收窄且芯片翻红，以及美国两笔国债拍卖结果。AI 金融 agent 面临授权与账户访问审视；RobbyAnt 宣布 60 亿元融资，但机器人性能与付费部署仍缺新增量化证据。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价先跌后反弹，霍尔木兹航运风险仍在",
+          "status": "结算与新盘中报价；袭击报道不等于减产量确认",
+          "importance": "高",
+          "body": [
+            "12/28 原油结算：Brent 90.15 美元／桶，跌 0.7%；WTI 79.89 美元，跌 1.3%。随后 Reuters 12/29 01:05 UTC（洛杉矶 12/28 17:05）快照：Brent 90.56 美元、涨 0.5%；WTI 80.33 美元、涨 0.6%。结算与下一交易时段报价分开列示。",
+            "Reuters 更新引述 UKMTO：周一两艘油轮在阿曼附近过境霍尔木兹时被不明弹体击中；一宗造成一名船员受伤，船仍可自行航行，另一宗船员安全、未报告环境影响。报道未给精确首次披露时刻，不将两宗都称为早报后才发生。未据此核实具体减产或出口损失。",
+            "美国 1 月 NYMEX 天然气周一结算下跌 0.457 美元、跌 13.27%（Barchart／Nasdaq），跌幅较早报扩大；天气转暖预期仍是报道主因。临近到期合约不能与 2 月合约直接拼接。"
+          ],
+          "whyImportant": "分析：古巴打击并未使原油持续单边上涨，但中东航运风险没有消失；美国天然气受天气影响，方向可与原油不同。",
+          "investmentImpact": "战争／航运→油价、运费与保险→通胀→美债收益率→科技估值，是条件性链条。观察实际装船、供给损失与外交进展；早报已讲的古巴行动、伊朗谈判条件及以色列出口复核不重报为新政策。",
+          "tags": [
+            "原油",
+            "天然气",
+            "霍尔木兹",
+            "通胀",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜原油结算",
+              "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+            },
+            {
+              "title": "Reuters｜亚洲早盘原油",
+              "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+            },
+            {
+              "title": "Reuters｜两艘油轮遇袭更新",
+              "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
+            },
+            {
+              "title": "Barchart／Nasdaq｜天然气结算",
+              "url": "https://www.nasdaq.com/articles/nat-gas-prices-plunge-above-normal-us-winter-temperatures"
+            }
+          ],
+          "id": "2026-12-28-pm-1"
+        },
+        {
+          "category": "semi",
+          "title": "半导体 / 市场：芯片从早盘下跌转为小涨，大盘仍收低",
+          "status": "收盘结果已发生；政策风险未据此解除",
+          "importance": "高",
+          "body": [
+            "12/28 收盘：标普 500 跌 0.16% 至 7418.97，纳指跌 0.38% 至 25090.63，道指跌 0.11% 至 50481.92；Reuters 确认芯片板块从盘中下跌反转为小幅收高。全市场成交 147.6 亿股，低于过去 20 日平均 187.5 亿。",
+            "NVIDIA 投资者关系报价显示，NVDA 收于 141.85 美元、涨 0.01%；相较早报跌幅明显回收。本期新增是收盘与板块反转，不重报昨晚总统表态，也未核实新法已正式生效或中国全面反制禁令落地。"
+          ],
+          "whyImportant": "分析：早盘的“芯片领跌”没有延续至收盘，显示板块内部与盘中风险定价存在分化；成交偏低也可能放大变化。",
+          "investmentImpact": "反弹不等于盈利或政策风险改善。对 NVDA、MU、AMD、ASML 及设备链，继续核对正式许可规则、客户交付、服务收入与回款；不把一天的板块翻红当作订单恢复证据。",
+          "tags": [
+            "NVDA",
+            "MU",
+            "半导体",
+            "收盘",
+            "出口管制"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股收盘与芯片反转",
+              "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+            },
+            {
+              "title": "NVIDIA IR｜股价与历史报价",
+              "url": "https://investor.nvidia.com/stock-info/stock-quote-and-chart/default.aspx?ck_subscriber_id=2495159689"
+            }
+          ],
+          "id": "2026-12-28-pm-2"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：两笔国债拍卖完成，长端利率约 5% 仍约束估值",
+          "status": "官方拍卖与日终曲线；非期限溢价测算",
+          "importance": "高",
+          "body": [
+            "美国财政部 12/28 拍卖结果：2 年期发行规模 690 亿美元，最高中标收益率 4.864%，投标倍数 2.47；5 年期 700 亿美元，最高中标收益率 4.888%，投标倍数 2.26。发行日均为 12/31，拍卖完成与资金结算不同。",
+            "财政部 12/28 日终 CMT 曲线：2 年 4.85%、10 年 5.04%、30 年 5.44%；这是官方估算的固定期限平价收益率，不是单只债券成交价，也不与早报盘中快照混用。"
+          ],
+          "whyImportant": "分析：政府融资持续吸收资金，而较高长端收益率继续提高远期利润的贴现率；单次投标倍数不足以判定发债危机或需求强弱。",
+          "investmentImpact": "财政／发债→供求与期限溢价→长端利率→高估值科技。未取得发行前即时收益率及可靠期限溢价分解，不宣称拍卖出现尾差、期限溢价跳升或本期财政赤字政策改变。",
+          "tags": [
+            "国债拍卖",
+            "发债压力",
+            "期限溢价",
+            "贴现率",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "TreasuryDirect｜2 年期官方结果",
+              "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_1.pdf"
+            },
+            {
+              "title": "TreasuryDirect｜5 年期官方结果",
+              "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_4.pdf"
+            },
+            {
+              "title": "美国财政部｜日终 CMT 曲线",
+              "url": "https://home.treasury.gov/"
+            }
+          ],
+          "id": "2026-12-28-pm-3"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：美元维持高位，日元略回升；缺少资金回流验证",
+          "status": "亚洲早盘快照；非干预或资金流事实",
+          "importance": "中",
+          "body": [
+            "Reuters 12/29 亚洲早盘报道（属于洛杉矶 12/28 晚间）：美元指数约 106.38，前一交易日涨 0.25%；美元兑日元约 162.58，周一一度 162.91。市场对干预的担忧属于预期，本期未核实新的实际干预。",
+            "本窗口未核实新增 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、新 JGB 政策或可靠的跨境净资金流、信用利差变化。早报 BOJ 意见摘要、美国商品贸易初值与此前 Fed 加息预期不重复。"
+          ],
+          "whyImportant": "分析：美元偏强可能反映避险与利差；不能由汇率单独判断风险资产流出，也不能把日元小幅反弹当作日本资金已回流。",
+          "investmentImpact": "日本收益率→资产配置与资金回流→全球流动性仍待验证。当前为中期选举后，继续观察财政、贸易、关税与监管正式文本；不以政策传闻替代实施，也不推算未经披露的净流出规模。",
+          "tags": [
+            "美元",
+            "日元",
+            "JGB",
+            "Fed",
+            "资金流",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美元与日元最新快照",
+              "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/"
+            }
+          ],
+          "id": "2026-12-28-pm-4"
+        },
+        {
+          "category": "ai",
+          "title": "AI / 科技：英国 FCA 警示金融 agent 授权风险",
+          "status": "监管警示与调查已发布；非全面禁令",
+          "importance": "中",
+          "body": [
+            "Reuters 12/29 00:04 UTC 左右（洛杉矶 12/28 16:04）报道，英国 FCA 警告消费者不要向 AI agent 分享银行密码或登录信息，并要求明确账户访问范围、操作限额和是否逐次确认。调查中约八分之一受访成年人愿意让 agent 在不逐笔批准下投资 100 英镑。",
+            "这是消费者警示与监管关注，未据此确认对 OpenAI、Meta 或全行业的新罚款、全面禁用或新增收入损失。早报 OpenAI 商业化报道没有核实到新的合同或财务指引，不重复。"
+          ],
+          "whyImportant": "分析：金融 agent 的商业化不仅取决于模型能力，也取决于账户接入、授权、责任与受监管服务边界。",
+          "investmentImpact": "权限与监管要求→产品接入／合规成本→转化率及变现。关注 META、MSFT、GOOGL 等 agent 生态与金融机构的正式接入条件，不把调查意愿当作付费用户或交易量预测。",
+          "tags": [
+            "AI agent",
+            "FCA",
+            "金融科技",
+            "权限",
+            "商业化"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜FCA 金融 agent 警示",
+              "url": "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/"
+            }
+          ],
+          "id": "2026-12-28-pm-5"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：RobbyAnt 宣布 60 亿元融资",
+          "status": "公司宣布 A 轮融资；非性能或付费部署验证",
+          "importance": "中",
+          "body": [
+            "Reuters 12/29 02:04 UTC（洛杉矶 12/28 18:04）报道，蚂蚁集团孵化的 RobbyAnt 宣布完成 60 亿元人民币（约 8.4 亿美元）A 轮融资，超过 20 家战略及财务投资者参与；未披露估值。公司称资金主要用于具身基础模型研发与商业部署。",
+            "融资是新增资本投入信号，但公告未给出可比的 zero-shot、cross-embodiment、触觉／力控、数据效率、接管率或 uptime 改善，亦无执行器、手、传感器、电池、减速器降本或真实付费订单／量产 design win 数字。"
+          ],
+          "whyImportant": "分析：资金可延长研发与部署投入周期，但融资额不能替代产品经济性、真实可靠性或客户付款。",
+          "investmentImpact": "继续观察资金如何转化为客户验收、持续运行和单位任务成本。对 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence，暂无本窗口可核实的新增指标或订单依据，不因本轮融资上调相关盈利。",
+          "tags": [
+            "Physical AI",
+            "RobbyAnt",
+            "融资",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜RobbyAnt 融资公告报道",
+              "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
+            }
+          ],
+          "id": "2026-12-28-pm-6"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-am",
       "date": "2026-12-28",
       "period": "am",
