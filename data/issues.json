@@ -4,6 +4,177 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-29-pm",
+      "date": "2026-12-29",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-29T18:58:00-08:00",
+      "summary": "晚报｜截至洛杉矶 12/29 18:58，与今早去重。科技与芯片收盘进一步走弱；Google TPU 扩产及 Meta 租用容量的消息源报道值得关注，但不等于已确认收入转移。原油早涨晚跌，LNG 改道带来运输成本风险；440 亿美元 7 年期美债拍卖完成。机器人没有符合门槛的新增实证。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：科技跌幅扩大，美债高利率继续约束估值",
+          "status": "收盘已发生；非单一事件因果确认",
+          "importance": "高",
+          "body": [
+            "12/29 收盘：标普 500 跌 0.34% 至 7393.40，纳指跌 0.61% 至 24936.33，道指跌 0.05% 至 50455.94。NVDA 跌 1.2%、MU 跌 4.5%、AVGO 跌 1.5%、GOOGL 跌 1.6%。Reuters 报道 10 年期美债收益率日内触及 5.105%，不是日终官方曲线。"
+          ],
+          "whyImportant": "分析：相较早报，新增是收盘跌幅扩大；MU 的跌幅不能直接当作新增订单、价格或盈利下修的证据。",
+          "investmentImpact": "高利率→AI 基建融资成本与利润贴现率上升→科技估值承压。观察盈利兑现和融资条件；Google 代码失窃已在早报详述，本期只更新收盘，不重复为新事件。",
+          "tags": [
+            "MU",
+            "NVDA",
+            "AVGO",
+            "GOOGL",
+            "贴现率"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股收盘",
+              "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+            }
+          ],
+          "id": "2026-12-29-pm-1"
+        },
+        {
+          "category": "semi",
+          "title": "AI / 半导体：Google TPU 与客户替代路线出现新消息源报道",
+          "status": "Reuters 采访与匿名消息源；公司未确认具体计划",
+          "importance": "高",
+          "body": [
+            "Reuters 12/29 17:03 UTC（洛杉矶 09:03）报道：两名知情人士称，Google 预计明年委外芯片产量大致追平 NVIDIA；另一消息源称，Meta 最近同意租用 Google／Blackstone 支持的 Crux AI 所持大部分 2027 年 TPU 容量。Google 与 Crux 拒评，NVIDIA 与 Meta 未回应，TSMC 不评论客户传闻。"
+          ],
+          "whyImportant": "分析：若兑现，客户的替代选择与议价权可能增强；芯片数量相当不代表算力、收入、利润或市场份额相当。",
+          "investmentImpact": "TPU／其他加速器→客户采购多元化→NVDA 定价与毛利风险，同时可能改变 GOOGL、AMD、TSMC 及互连链机会。观察正式合同、量产交付、利用率和总拥有成本；不将消息源预期当作确认订单，也不据此断言 CUDA 护城河已消失。",
+          "tags": [
+            "NVDA",
+            "GOOGL",
+            "META",
+            "TSMC",
+            "TPU",
+            "竞争"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜NVIDIA 面临客户替代竞争",
+              "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+            }
+          ],
+          "id": "2026-12-29-pm-2"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：油价早涨晚跌，LNG 船改道增加运输风险",
+          "status": "原油结算与船舶跟踪；航时增量为估算",
+          "importance": "高",
+          "body": [
+            "12/29 Brent 结算 89.37 美元／桶，跌 0.87%；WTI 78.93 美元，跌 1.20%。与早报超过 1% 的上涨快照方向相反，不能用早盘行情代表全天。",
+            "Reuters 12/29 18:51 UTC（洛杉矶 10:51）援引 Kpler：Pearl LNG、BW Magnolia 改走尤卡坦海峡，仍有六艘 LNG 船经佛罗里达海峡。MarineTraffic 估算赴欧改道每航次增加约 500 海里、1.5 天；这不是航道关闭或出口中断的确认。",
+            "Barchart／Nasdaq 12/29 16:55 美东报道，1 月 NYMEX 天然气 NGF27 结算上涨 0.093 美元、涨 3.11%；当日到期，不能与 2 月合约拼接为连续涨跌。"
+          ],
+          "whyImportant": "分析：原油风险溢价回落与 LNG 运输成本上升可以并存；美国天然气受天气和到期因素影响，也不能替代欧洲／亚洲 LNG 价格。",
+          "investmentImpact": "战争／改道→航时、运费与保险→油气及通胀→美债收益率→科技估值，是条件性链条。观察实际船流、装船量、运价与供给损失；伊朗谈判条件、Bu Samra 受损等早报已覆盖背景不重报。",
+          "tags": [
+            "原油",
+            "天然气",
+            "LNG",
+            "航运",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜原油结算",
+              "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+            },
+            {
+              "title": "Reuters｜两艘 LNG 船改道",
+              "url": "https://www.reuters.com/business/energy/two-lng-tankers-change-course-away-florida-straits-after-us-strikes-cuba-data-2026-12-29/"
+            },
+            {
+              "title": "Barchart／Nasdaq｜天然气到期合约结算",
+              "url": "https://www.nasdaq.com/articles/nat-gas-prices-rebound-ahead-expiration-jan-nymex-contract"
+            }
+          ],
+          "id": "2026-12-29-pm-3"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：440 亿美元 7 年期美债拍卖完成",
+          "status": "官方拍卖结果；非期限溢价测算",
+          "importance": "中",
+          "body": [
+            "财政部 12/29 官方结果：7 年期发行规模 440 亿美元，最高中标收益率 4.985%，投标倍数 2.30；发行日 12/31。公开发行外 SOMA 获配约 43.34 亿美元，不能混入公开发行投标倍数。"
+          ],
+          "whyImportant": "分析：政府融资继续吸收资金，接近 5% 的融资利率凸显利息负担；单次拍卖不足以判断财政危机或资金流方向。",
+          "investmentImpact": "财政／发债→债券供求与期限溢价→长端利率→高估值科技。未核实发行前即时收益率及可靠期限溢价分解，不宣称拍卖尾差或全部利率上行来自财政赤字。",
+          "tags": [
+            "美债拍卖",
+            "发债压力",
+            "期限溢价",
+            "估值"
+          ],
+          "sources": [
+            {
+              "title": "TreasuryDirect｜7 年期官方结果",
+              "url": "https://treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261229_2.pdf"
+            }
+          ],
+          "id": "2026-12-29-pm-4"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：美元走强，Fed 纪要与日元风险仍待验证",
+          "status": "新行情；加息与干预属于预期",
+          "importance": "中",
+          "body": [
+            "Reuters 12/29 更新：美元指数涨 0.36% 至 106.76；12/30 02:03 UTC（洛杉矶 12/29 18:03）报道中，美元兑日元约 162.745。两者为不同时点快照；未核实本窗口实际汇市干预。",
+            "本窗口未核实新增 CPI／PPI／PCE、就业工资、Fed 决议／点阵图、日本政府债务／JGB 新政策、可比信用利差或跨境净资金流。12/30 Fed 纪要尚待发布，不能当作新的加息决定。"
+          ],
+          "whyImportant": "分析：日本收益率→资金回流→全球流动性仍是待验证链条；美元或日元单日变化不能证明实际资金回流。",
+          "investmentImpact": "观察清单：纪要是否改变利率路径定价；日本长端收益率、日元与资金流是否共振；信用利差是否扩大。当前已在美国中期选举后，继续核实财政、贸易、关税和监管正式文本；CXMT 名单调整已在早报说明，不重复为新出口政策。",
+          "tags": [
+            "美元",
+            "日元",
+            "JGB",
+            "Fed",
+            "信用利差",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美元指数更新",
+              "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/"
+            },
+            {
+              "title": "Reuters｜亚洲早盘日元",
+              "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/"
+            }
+          ],
+          "id": "2026-12-29-pm-5"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无实质更新",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未找到足以改变投资判断的新增量化指标、硬件经济性改善或真实付费 deployment／design win；不重复融资与普通演示。覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence。"
+          ],
+          "whyImportant": "分析：没有检出合格更新不等于公司没有进展；演示与未来计划不能代替可靠性和付款。",
+          "investmentImpact": "观察清单：zero-shot generalization、cross-embodiment transfer、触觉／力控、数据效率、human intervention rate、uptime、真实部署可靠性；执行器、手、传感器、电池、减速器成本；客户验收与付费订单。证据不足，暂不调整盈利或估值。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [],
+          "id": "2026-12-29-pm-6"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-am",
       "date": "2026-12-29",
       "period": "am",
