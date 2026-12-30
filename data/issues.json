@@ -4,6 +4,179 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-30-am",
+      "date": "2026-12-30",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-30T08:05:10-08:00",
+      "summary": "早报｜截至洛杉矶 12/30 08:05，与昨晚去重。Fed 纪要发布前风险偏好仍谨慎；NRG 与 AI 云客户签下长期购电协议，电力供给约束获得合同层面的新证据。原油继续下跌，印尼回应 NVIDIA 芯片用途；1X 开始向员工亲友预订者交付，仍缺独立可靠性与付费规模验证。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：等待 Fed 纪要，科技反弹仍有分化",
+          "status": "盘中行情与市场预期；纪要尚未发布",
+          "importance": "高",
+          "body": [
+            "Reuters 美东 10:20（洛杉矶 07:20）快照：标普 500 涨 0.01% 至 7394.14，纳指涨 0.04% 至 24946.42；多数芯片反弹，但 NVDA 跌约 1.5%，CrowdStrike 与 Palo Alto Networks 各涨逾 5%。这是盘中行情，非收盘或新增订单证据。",
+            "Fed 纪要预定今天美东 14:00（洛杉矶 11:00）发布；Reuters 引述 CME FedWatch，市场定价 1 月加息 25 基点概率约 85%。概率不是 Fed 决定，也不是新点阵图。"
+          ],
+          "whyImportant": "分析：利率路径与 AI 盈利兑现仍共同约束估值；网络安全股走强体现市场定价变化，不等于相关公司已披露收入上修。",
+          "investmentImpact": "利率预期→长端利率与融资成本→高估值科技。观察纪要后的美债、美元与信用利差；未核实本窗口新的 CPI／PPI／PCE、就业工资、财政赤字／发债政策或期限溢价分解，不以旧数据冒充新催化。",
+          "tags": [
+            "Fed",
+            "NVDA",
+            "网络安全",
+            "贴现率",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股盘中与加息预期",
+              "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+            },
+            {
+              "title": "Reuters｜纪要发布时间",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            }
+          ],
+          "id": "2026-12-30-am-1"
+        },
+        {
+          "category": "ai",
+          "title": "AI / 科技：NRG 签下长期购电协议，AI 电力需求转成合同",
+          "status": "公司文件确认签约；投产与财务贡献为预期",
+          "importance": "高",
+          "body": [
+            "NRG 12/30 披露，12/29 已与未具名、投资级全球云与 AI 超大规模客户签约：计划在得州建设 1.2 GW 天然气电站，支持约 1 GW 数据中心负载，协议支持投运后 15 年的预期收益。",
+            "预计投资约 32 亿美元，首台机组目标 2029 年末、全部合同容量目标 2030 年初投入运行。公司称项目财务预期不变；另有 2.4 GW 项目仍在洽谈，不是已签订单。"
+          ],
+          "whyImportant": "分析：新增是此前规划项目的正式 PPA；这提供长期用电需求证据，也说明芯片以外的发电、建设与许可仍是 AI 扩容瓶颈。",
+          "investmentImpact": "AI 负载→长期购电→发电与设备投资，关注 NRG、GE Vernova 及工程链。1–12 个月主要看融资、许可与建设兑现，不能把 2029–2030 年投产提前计入近期现金流；客户身份未知，不猜测 META、MSFT 或 GOOGL。",
+          "tags": [
+            "NRG",
+            "AI 电力",
+            "PPA",
+            "天然气发电",
+            "资本开支"
+          ],
+          "sources": [
+            {
+              "title": "NRG｜SEC 8-K，Item 8.01",
+              "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_8k.htm"
+            },
+            {
+              "title": "NRG 文件全文镜像",
+              "url": "https://www.stocktitan.net/sec-filings/NRG/8-k-nrg-energy-inc-reports-material-event-f6f43eb5f247.html"
+            }
+          ],
+          "id": "2026-12-30-am-2"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油跌逾 2%，库存消息压过地缘风险",
+          "status": "盘中报价；API 为行业消息，袭击为胡塞方声明",
+          "importance": "高",
+          "body": [
+            "Reuters 12/30 13:27 UTC（洛杉矶 05:27）：Brent 87.43 美元／桶、跌 2.2%；WTI 77.12 美元、跌 2.3%。不是结算价，也不是截至本期的即时价。",
+            "消息源援引 API 称上周美国原油库存增加 850 万桶；胡塞组织称袭击沙特能源设施及延布以东泵站，报道未获沙特即时确认。未取得本次 EIA 官方结果，不将 API 数字写成 EIA 数据，也不确认实际减产。"
+          ],
+          "whyImportant": "分析：战争新闻未使原油持续上涨，库存与供需预期也在定价；未核实新可比天然气报价，不混用昨晚到期 1 月与新近月合约。",
+          "investmentImpact": "战争→供给／运费→油气→通胀→美债→科技估值，是条件性链条；油跌可能缓解通胀压力，但不证明长端利率已下降。观察 EIA 原文、沙特确认、实际装船与产量；昨晚 LNG 改道不重复。",
+          "tags": [
+            "原油",
+            "API",
+            "EIA",
+            "中东",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜原油、库存与胡塞声明",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            }
+          ],
+          "id": "2026-12-30-am-3"
+        },
+        {
+          "category": "semi",
+          "title": "半导体：印尼称 NVIDIA 芯片用于本国数据中心",
+          "status": "官方立场与筹备监管；非美国解除限制",
+          "importance": "中",
+          "body": [
+            "印尼经济统筹部 12/30 声明称，NVIDIA 芯片用于数据中心、并非向外转售；政府正准备高性能计算硬件治理规则。AWS 引入翻新 GPU 的计划仍在技术、安全和合规评估中。"
+          ],
+          "whyImportant": "分析：这是东南亚数据中心与芯片流向监管的新官方回应，不是独立审计结论，也不能排除个别公司的违规风险。",
+          "investmentImpact": "终端用途核验→许可与交付周期→NVDA 及区域云服务收入。观察正式规则和美国许可，不将筹备文本视为已生效法律；昨晚 TPU 产量／容量消息源报道没有核实到新确认，不重复。",
+          "tags": [
+            "NVDA",
+            "印尼",
+            "AWS",
+            "出口管制",
+            "数据中心"
+          ],
+          "sources": [
+            {
+              "title": "印尼经济统筹部｜12/30 官方声明",
+              "url": "https://www.ekon.go.id/publikasi/detail/7329/menko-airlangga-indonesia-siap-perkuat-ekosistem-data-center-dan-semikonduktor-dorong-kemitraan-strategis-dengan-amerika-serikat"
+            }
+          ],
+          "id": "2026-12-30-am-4"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：1X 开始有限家庭交付",
+          "status": "公司自述；12/29 公告，首次发布时分未核实",
+          "importance": "中",
+          "body": [
+            "1X 12/29 公告称 NEO 已向湾区持有预订的员工亲友开始交付；开发者阶段计划 2027 年开始，大众交付日期未定。公告未给精确首次发布时分，不断言发生在昨晚之后。",
+            "公司称已将远程操作移出核心产品，世界模型与导航在机载运行，同时承认任务成功率随复杂度和环境变化；未提供可比接管率、uptime、独立测试或本批付款／验收规模。"
+          ],
+          "whyImportant": "分析：从演示进入有限真实家庭是部署信号，但员工亲友样本不能替代普通付费客户与规模化可靠性验证。",
+          "investmentImpact": "观察 zero-shot、cross-embodiment、触觉／力控、数据效率，以及接管率、uptime、服务成本和硬件单位经济性。NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Gemini Robotics、Physical Intelligence 暂无本窗口合格新增证据，不因 1X 自述上调供应链盈利。",
+          "tags": [
+            "1X",
+            "NEO",
+            "真实部署",
+            "机载计算",
+            "可靠性"
+          ],
+          "sources": [
+            {
+              "title": "1X｜Delivery Update",
+              "url": "https://www.1x.tech/discover/1x-delivery-update"
+            }
+          ],
+          "id": "2026-12-30-am-5"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：日元小幅回升，全球资金回流仍无确认",
+          "status": "新汇率快照；无新干预或资金流证据",
+          "importance": "中",
+          "body": [
+            "Reuters 12/30 全球市场更新中，美元兑日元回落约 0.14% 至 162.52；报道未给精确报价时分。未核实本窗口新 JGB／日本债务政策、实际干预、跨境净资金流或可比信用利差变化。"
+          ],
+          "whyImportant": "分析：日本收益率→本土资产吸引力→资金回流→全球流动性仍待验证，汇率小幅变化本身不足以证明资金撤离科技股。",
+          "investmentImpact": "观察日本长端收益率、日元与实际配置数据是否共振。美国已在中期选举后，继续追踪财政、贸易、关税、数据中心许可及监管正式文本，不把选前主张或尚未出台措施当作新政策；昨晚美债拍卖结果不重复。",
+          "tags": [
+            "日元",
+            "JGB",
+            "流动性",
+            "信用利差",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜全球市场与日元",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            }
+          ],
+          "id": "2026-12-30-am-6"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-pm",
       "date": "2026-12-29",
       "period": "pm",
