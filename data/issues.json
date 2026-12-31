@@ -4,6 +4,161 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-30-pm",
+      "date": "2026-12-30",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-30T18:59:00-08:00",
+      "summary": "晚报｜与今早去重。Fed 纪要维持偏紧信号，但不是新加息；美股从早盘近乎持平转为收跌。原油与新近月天然气结算走低，AI 模型资产安全及训练数据使用争议成为新增风险。机器人没有新增合格指标或付费订单，不重复早报 1X 交付。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：Fed 纪要确认进一步收紧倾向",
+          "status": "12/30 发布旧会议纪要；非新决议或新点阵图",
+          "importance": "高",
+          "body": [
+            "Fed 于 12/30 美东 14:00（洛杉矶 11:00）发布 12/8–9 会议纪要：几乎所有与会者认为基准情景下进一步加息可能合适；部分人士认为若通胀进展不足，可能需要超过 25 基点的增幅。",
+            "纪要将能源、关税、数据中心投入成本及需求列入通胀风险，并指出金融条件整体尚未限制需求。这些是当时的讨论，不是本期新 CPI／PPI／PCE、就业工资数据。"
+          ],
+          "whyImportant": "分析：AI 投资既支撑企业收入，也可能推高投入成本、延长紧缩周期，对高估值科技构成双向影响。",
+          "investmentImpact": "AI／财政需求与供给约束→通胀持续性→利率预期→融资成本与估值。纪要中的信用利差、资金流与期限溢价描述属于会前观察，不能当作今天实时变化；没有本期可靠期限溢价分解或新发债政策。观察实际利率、信用利差及下一轮通胀就业数据。",
+          "tags": [
+            "Fed",
+            "通胀",
+            "AI 投资",
+            "期限溢价",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Federal Reserve｜纪要发布说明",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+            },
+            {
+              "title": "Federal Reserve｜12/8–9 会议纪要",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000="
+            }
+          ],
+          "id": "2026-12-30-pm-1"
+        },
+        {
+          "category": "semi",
+          "title": "科技 / 半导体市场：早盘反弹未持续，美股连续第三天下跌",
+          "status": "收盘已发生；不是行业订单或盈利变动证明",
+          "importance": "高",
+          "body": [
+            "12/30 收盘：标普 500 跌 0.84% 至 7331.44，纳指跌 0.83% 至 24729.82，道指跌 0.98% 至 49962.51。相较早报近乎持平，风险偏好进一步转弱。",
+            "CrowdStrike 涨 3.4%、Palo Alto Networks 涨 3%，网络安全板块仍逆势走强；不能据股价上涨认定已获得新合同。"
+          ],
+          "whyImportant": "分析：市场同时面对利率与 AI 商业模式风险，板块分化比单看指数更有信息；不把全天变化全部归因于纪要。",
+          "investmentImpact": "对 NVDA、MU、AMD 及设备链，继续核对许可、客户资本开支与盈利兑现，不从大盘下跌倒推存储报价或订单下修。早报印尼声明和 NRG 购电协议没有核实到新增进展，不重复。",
+          "tags": [
+            "半导体",
+            "风险偏好",
+            "网络安全",
+            "NVDA",
+            "MU"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股收盘",
+              "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+            }
+          ],
+          "id": "2026-12-30-pm-2"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：原油结算扩大跌幅，天然气换月后继续走低",
+          "status": "结算已发生；库存数字来源分开列示",
+          "importance": "高",
+          "body": [
+            "12/30 Brent 结算 87.03 美元／桶、跌 2.62%；WTI 76.36 美元、跌 3.26%。Barchart／Nasdaq 报道 2 月 NYMEX 天然气 NGG27 收跌 0.018 美元、跌 0.65%；不与昨天到期的 1 月合约直接拼接。",
+            "本期读取到的 EIA 数据转引一致显示，12/25 当周商业原油库存增加约 496 万桶，总量约 4.283 亿桶；EIA 官方 PDF 本次未能直接读取，保留该核验限制。该数不是早报 API 的增加 850 万桶。"
+          ],
+          "whyImportant": "分析：原油供需与库存压力暂时压过战争风险溢价；美国天然气还受天气影响，不能用其跌幅代表欧洲／亚洲 LNG。",
+          "investmentImpact": "战争→实际供给／运费→油气→通胀→美债→科技估值，需逐段验证；油跌不等于战争结束或科技必涨。胡塞袭击声明和 LNG 改道已在前期覆盖，未核实新增减产或航道关闭，不重报。",
+          "tags": [
+            "原油",
+            "天然气",
+            "EIA",
+            "API",
+            "中东"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜油价结算",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            },
+            {
+              "title": "Barchart／Nasdaq｜2 月天然气结算",
+              "url": "https://www.nasdaq.com/articles/nat-gas-prices-slide-warm-us-temps-and-ample-storage"
+            },
+            {
+              "title": "EIA 库存数据转引｜OilPriceAPI",
+              "url": "https://www.oilpriceapi.com/data/inventory"
+            },
+            {
+              "title": "EIA 库存数据转引｜Quicda",
+              "url": "https://quicda.com/eia-releases/crude-oil"
+            }
+          ],
+          "id": "2026-12-30-pm-3"
+        },
+        {
+          "category": "ai",
+          "title": "AI / 科技：Anthropic 未遂入侵与模型使用争议新增",
+          "status": "消息源报道与当事人回应；非失窃或违约裁决",
+          "importance": "高",
+          "body": [
+            "Reuters 12/30 18:34 UTC（洛杉矶 10:34）报道，知情人士称 Anthropic 阻止了类似 Google 的入侵尝试，未见资产失窃迹象；CEO Amodei 随后称避免了本周攻击，并计划 1 月进一步加强安全投入。是否同一攻击者仍未确认。",
+            "另一篇 Reuters 报道转引纽约时报称，SpaceX 工程师使用 Anthropic 模型训练 Grok；Musk 回应称曾因“受污染数据”争议短暂切断 SpaceX 与 Tesla 的模型访问。这不是法院确认的违规或损害金额。"
+          ],
+          "whyImportant": "分析：模型知识产权保护、训练来源及服务条款会影响竞争优势、安全成本和客户关系；安全投入也可能挤占研发资源。",
+          "investmentImpact": "关注 ANT、SPCX、TSLA 及模型供应商的正式调查、合同和安全预算；不将未遂入侵写成已泄露，也不据报道直接测算赔偿或收入损失。Google 既有代码失窃不重复展开。",
+          "tags": [
+            "Anthropic",
+            "ANT",
+            "SPCX",
+            "TSLA",
+            "安全",
+            "模型知识产权"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Anthropic 未遂入侵",
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+            },
+            {
+              "title": "Reuters｜模型使用争议与 Musk 回应",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+            }
+          ],
+          "id": "2026-12-30-pm-4"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无实质更新",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实新增 zero-shot generalization、cross-embodiment transfer、触觉／力控、数据效率、接管率、uptime 或硬件经济性改善，也未找到新增真实付费 deployment／design win。早报 1X 交付和此前 Figure 训练场不重复，CES 展示预告不当作订单。"
+          ],
+          "whyImportant": "分析：没有检出合格更新不等于公司没有进展；演示、融资和会议安排不能替代可靠性与付款。",
+          "investmentImpact": "继续覆盖 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence。观察执行器、手、传感器、电池、减速器成本及客户验收。宏观观察清单仍包括日本债务／JGB／日元→资金回流→全球流动性；本窗口无新实际回流证据。美国已在中期选举后，关注财政、贸易、关税与监管正式文本，不把预期当作已实施政策。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [],
+          "id": "2026-12-30-pm-5"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-am",
       "date": "2026-12-30",
       "period": "am",
