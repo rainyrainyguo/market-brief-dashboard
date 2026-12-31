@@ -4,6 +4,159 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-31-am",
+      "date": "2026-12-31",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-31T07:57:00-08:00",
+      "summary": "早报｜截至洛杉矶 12/31 07:57，与昨晚去重。宏观主导：伊朗新打击风险报道推动油价反弹、长端利率上行；精炼铜关税进入明确实施阶段，初请失业金小升。补充核实 SK 海力士大额 DUV 采购，但首次披露早于窗口。AI 与机器人没有新的合格商业化或可靠性实证。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：伊朗打击风险重新定价，油价与长端利率上行",
+          "status": "盘中行情已发生；新打击计划仍属报道与预期",
+          "importance": "高",
+          "body": [
+            "Reuters 转引纽约时报称，Trump 正考虑重新对伊朗实施大规模打击，但尚未最终决定，规模与时间未明。另有两名知情人士称安全顾问周三讨论伊朗下一步行动，白宫未即时回应。不能写成美国已发动新一轮袭击。",
+            "12/31 14:27 UTC（洛杉矶 06:27）Reuters 快照：WTI 80.61 美元／桶、涨 5.57%。全球市场更新称美国 10 年期收益率上升约 9 基点至 5.15%；该债券报价精确时分未给，不是日终曲线或期限溢价测算。"
+          ],
+          "whyImportant": "分析：昨晚原油跌势未延续；地缘风险与利率共同上行，对高估值科技／半导体形成估值压力。",
+          "investmentImpact": "战争风险→油价／运费→通胀预期→美债收益率→科技贴现率，是条件性链条；实际减产与航运损失仍须核实。不将整个利率变化都归因于战争或财政，也未取得新可比天然气报价。观察白宫正式决定、实际装船、产量与保险成本。",
+          "tags": [
+            "伊朗",
+            "中东",
+            "WTI",
+            "美债",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜油价与打击风险报道",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+            },
+            {
+              "title": "Reuters｜全球市场与美债",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+            }
+          ],
+          "id": "2026-12-31-am-1"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：精炼铜进口关税明确为 15%，明年起实施",
+          "status": "总统公告；不是铜制品一律同税率",
+          "importance": "高",
+          "body": [
+            "白宫公告规定，附件范围内精炼铜进口自美东 2027/1/1 00:01 起征收 15% 关税，2028/1/1 起提高至 30%，除非被调整或终止。Reuters 首次报道时间为 12/31 02:55 UTC（洛杉矶 12/30 18:55），略早于上期截止，作为上期未收录的重要补充明确列出。"
+          ],
+          "whyImportant": "分析：精炼铜是电力与数据中心建设投入，关税可能改变区域价格、采购路径和项目成本；不是芯片本身新增 15% 关税。",
+          "investmentImpact": "关税→铜与电气设备投入成本→数据中心／电网资本开支→建设回报与交付。当前已在中期选举后，重点跟踪正式生效范围、转嫁条款和替代供应；不能将关税率直接等同整个 AI 项目成本增幅。",
+          "tags": [
+            "铜",
+            "关税",
+            "AI 电力",
+            "资本开支",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "白宫｜精炼铜进口总统公告",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+            },
+            {
+              "title": "Reuters｜铜关税与首次报道时间",
+              "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/"
+            }
+          ],
+          "id": "2026-12-31-am-2"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：初请升至 18.8 万，尚不足以证明就业转弱",
+          "status": "劳工部初值已发布；前值有修订",
+          "importance": "中",
+          "body": [
+            "劳工部 12/31 美东 08:30 发布：截至 12/26 当周季调初请 188,000，较修订后前值增加 6,000；四周均值 186,250。前值由 181,000 上修至 182,000。截至 12/19 当周续请 1,637,000，减少 1,000。",
+            "未核实本窗口新 CPI／PPI／PCE、非农或工资数据；昨晚 Fed 纪要不重复为新决议。全球市场报道日元约 162.67／美元、美元指数约 107.32，报价精确时分未给，不能作为资金回流证明。"
+          ],
+          "whyImportant": "分析：初请小升与续请下降并存，单周节假日数据不足以支持衰退或快速降息判断。",
+          "investmentImpact": "就业→工资／需求→通胀→Fed 路径→科技估值。观察四周趋势及后续非农。日本债务／JGB／日元→资金回流→全球流动性仍待验证；本窗口未核实新干预、净资金流、可比信用利差、新赤字／发债政策或期限溢价分解。",
+          "tags": [
+            "初请",
+            "就业",
+            "Fed",
+            "日元",
+            "流动性"
+          ],
+          "sources": [
+            {
+              "title": "美国劳工部｜12/31 初请报告",
+              "url": "https://oui.doleta.gov/press/2026/123126.pdf"
+            },
+            {
+              "title": "Reuters｜美元与日元",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+            }
+          ],
+          "id": "2026-12-31-am-3"
+        },
+        {
+          "category": "semi",
+          "title": "半导体：补充核实 SK 海力士 65.3 亿欧元 DUV 采购",
+          "status": "12/30 公司文件；窗口外补充，不是今天新增订单",
+          "importance": "高",
+          "body": [
+            "SK 海力士 12/30 文件披露，决定向 ASML 采购 DUV 扫描设备，合同金额 65.3 亿欧元；总估算包含配套设备、安装及改造，实际金额可变。设备预期在两年内陆续取得，随各台设备交付分期付款。Reuters 首次报道为 12/30 08:11 UTC（洛杉矶 00:11），早于本窗口，因前期遗漏而补充。"
+          ],
+          "whyImportant": "分析：这是实质设备投入证据，但采购、安装、量产爬坡与新增有效供给有时间差；不能把 DUV 订单写成 EUV 或立即投产。",
+          "investmentImpact": "对 ASML 是交付可见度信号；对 MU、SK 海力士及存储链，关注利用率、良率、产品组合和位元供给，而非仅看设备金额推算价格下跌。AI 商业化方面未核实新的合格合同或财务指引，昨晚 Anthropic 安全与模型使用争议不重复。",
+          "tags": [
+            "ASML",
+            "SK 海力士",
+            "MU",
+            "DUV",
+            "存储资本开支"
+          ],
+          "sources": [
+            {
+              "title": "SK 海力士｜SEC 6-K 设备采购文件",
+              "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
+            },
+            {
+              "title": "Reuters｜DUV 采购及披露时间",
+              "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
+            }
+          ],
+          "id": "2026-12-31-am-4"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无实质更新",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "未找到本窗口可核实的新增 zero-shot、cross-embodiment、触觉／力控、数据效率、接管率、uptime、硬件经济性或真实付费 deployment／design win。检索到的 AGIBOT 64 小时、64,828 次作业、99.99% 成功率来自 6 月验证，不能因年终转载当作新进展。"
+          ],
+          "whyImportant": "分析：旧指标换日期、普通 demo 或 CES 预告不能证明新可靠性与商业兑现。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence；观察执行器、手、传感器、电池、减速器成本、单位任务成本和客户验收。不据旧指标调整盈利或估值。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [
+            {
+              "title": "DH-Robotics｜7/2 公告，核对旧验证日期",
+              "url": "https://en.dh-robotics.com/14777.html"
+            }
+          ],
+          "id": "2026-12-31-am-5"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-pm",
       "date": "2026-12-30",
       "period": "pm",
