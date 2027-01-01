@@ -4,6 +4,150 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2027-01-01-am",
+      "date": "2027-01-01",
+      "period": "am",
+      "time": "08:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2027-01-01T08:04:00-08:00",
+      "summary": "早报｜截至洛杉矶 1/1 08:04，与昨晚去重。芯片法案到达预计成法日，但正式状态与实施细则仍须核实；精炼铜关税已进入公告规定的征税时点。Trump 称对伊朗没有迫在眉睫的行动，外交接触仍在推进，不等于和平协议。补充韩国出口数据；美股元旦休市，机器人无合格新增实证。",
+      "cards": [
+        {
+          "category": "semi",
+          "title": "半导体：芯片法案进入预计成法日，勿混同实施细则",
+          "status": "条件性法律进程报道；未核实正式成法记录",
+          "importance": "高",
+          "body": [
+            "Reuters 1/1 14:31 UTC（洛杉矶 06:31）报道，若 Trump 不否决，扩大对华先进芯片与设备限制的法案将于周五无签字成法；报道仍使用条件表述。本期未取得正式成法记录、完整最终实施文本或许可细则，不能据日历直接断言所有限制已落地。",
+            "Reuters 称法案涉及芯片追踪及盟友设备限制；技术支持、存量设备服务也可能受影响。中国稀土进一步反制仍属可能措施，未确认全面禁运。"
+          ],
+          "whyImportant": "分析：风险不限于 GPU 新机销售，也可能经设备维护、客户产线与交付影响整个半导体链。",
+          "investmentImpact": "关注 NVDA、AMD、AVGO、ASML 的许可、服务收入和客户交付。区分成法、行政实施、适用对象与过渡期；不据传闻直接调整订单金额。AI 商业化暂无本窗口合格新增合同或财务指引，不重复此前安全事件。",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "ASML",
+            "出口管制"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜1/1 芯片法案进程",
+              "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+            }
+          ],
+          "id": "2027-01-01-am-1"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：精炼铜关税进入征税时点，CBP 给出执行指引",
+          "status": "已公告措施进入生效时点；非新宣布第二次加税",
+          "importance": "高",
+          "body": [
+            "CBP 执行指引明确：附件覆盖的精炼铜产品，对美东 2027/1/1 00:01 起报关消费或出仓消费的货物加征 15% 税，涉及 HTSUS 9903.82.27。本期新增是执行时点已到及海关指引，不重复此前宣布。"
+          ],
+          "whyImportant": "分析：铜、电缆与电力建设采购面临区域成本变化；适用范围要按分类核实，不能当作全部芯片或所有铜制品统一加税。",
+          "investmentImpact": "关税→投入品价格／采购路径→数据中心与电网资本开支→项目回报。观察转嫁条款、库存和供货地区。美国已在中期选举后，贸易、财政和监管风险仍以正式文本为准；没有本窗口新赤字／发债政策或期限溢价测算。",
+          "tags": [
+            "铜关税",
+            "CBP",
+            "AI 电力",
+            "资本开支",
+            "选后政策"
+          ],
+          "sources": [
+            {
+              "title": "CBP｜精炼铜 Section 232 执行指引",
+              "url": "https://content.govdelivery.com/bulletins/gd/USDHSCBP-43829e7"
+            }
+          ],
+          "id": "2027-01-01-am-2"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：Trump 称伊朗行动并不迫近，外交接触仍待结果",
+          "status": "新表态与会谈计划；非停火或解除封锁",
+          "importance": "高",
+          "body": [
+            "Reuters 更新报道，Trump 在佛罗里达跨年活动上称对伊朗“没有迫在眉睫”的行动；伊朗表示计划与地区国家举行会谈。周日会谈安排及参与国来自媒体报道，尚非已完成的外交成果。报道页面沿用 12/31 初稿日期，未给该段更新精确时分。",
+            "未据此核实新美军打击、停火、航道恢复或新增供给损失。NYSE／Nasdaq 1/1 元旦休市，不把昨晚股价与油气结算冒充今天新行情。"
+          ],
+          "whyImportant": "分析：措辞较单纯打击猜测更具体，但不能排除后续升级，也不足以确认能源风险溢价已消退。",
+          "investmentImpact": "战争／外交→装船、运费与油气→通胀→美债→科技估值，继续逐段验证。本窗口未核实新 CPI／PPI／PCE、就业工资、Fed 决议、新可比油气报价或信用利差。日本债务／JGB／日元→资金回流→全球流动性仍缺实际流量证据，不把假期静态价格当作新配置变化。",
+          "tags": [
+            "伊朗",
+            "中东",
+            "外交",
+            "元旦休市",
+            "流动性"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Trump 表态与地区会谈",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+            },
+            {
+              "title": "NYSE｜假期日历",
+              "url": "https://www.nyse.com/trade/hours-calendars"
+            },
+            {
+              "title": "Nasdaq｜假期日历",
+              "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?language=en"
+            }
+          ],
+          "id": "2027-01-01-am-3"
+        },
+        {
+          "category": "semi",
+          "title": "半导体：补充韩国 12 月出口，芯片金额创新高",
+          "status": "1/1 发布数据；首次报道早于上期截止",
+          "importance": "高",
+          "body": [
+            "韩国政府 1/1 公布：12 月出口 1413 亿美元、同比增 103.3%；Reuters 引述产业部门称，半导体出口 744.5 亿美元、同比增 258.5%。Reuters 首次报道为 1/1 01:05 UTC（洛杉矶 12/31 17:05），早于昨晚截止，因上期未收录而补充，不能称隔夜才发生。"
+          ],
+          "whyImportant": "分析：出口金额是 AI／存储需求的实物贸易信号，但包含价格、产品组合、补库存及发货时点影响，不等于位元销量同幅增长。",
+          "investmentImpact": "对 SK 海力士、三星、MU 与设备链，关注价格和量的拆分、客户库存及后续资本开支。行业总出口不能直接映射某家公司收入或未来季度增速，也不足以证明高价不会压制下游终端需求。",
+          "tags": [
+            "韩国出口",
+            "存储",
+            "MU",
+            "SK 海力士",
+            "AI 需求"
+          ],
+          "sources": [
+            {
+              "title": "韩国政府｜2026 年出口公告",
+              "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148979168&pWise=mMain&pWiseMain=A3"
+            },
+            {
+              "title": "Reuters｜韩国出口与芯片数据",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
+            }
+          ],
+          "id": "2027-01-01-am-4"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无实质更新",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实可改变投资判断的新 zero-shot generalization、cross-embodiment transfer、触觉／力控、robot-data efficiency、接管率、uptime、真实部署可靠性、硬件降本或付费 deployment／design win。新年产能目标、产品展示与部署计划不足以当作已验收订单。"
+          ],
+          "whyImportant": "分析：没有检出合格更新不等于公司没有进展；规划产能与售价也不能代替实际产量、成本和可靠性。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence。观察执行器、手、传感器、电池、减速器成本、单位任务经济性和客户付款；证据不足，暂不调整盈利或估值。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [],
+          "id": "2027-01-01-am-5"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-pm",
       "date": "2026-12-31",
       "period": "pm",
