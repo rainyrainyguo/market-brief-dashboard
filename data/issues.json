@@ -4,6 +4,140 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2026-12-31-pm",
+      "date": "2026-12-31",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2026-12-31T19:03:00-08:00",
+      "summary": "晚报｜与今早去重。年末收盘确认风险偏好继续走弱，科技与半导体承压；美债收益率进一步上行。WTI 大涨，美国天然气却因库存降幅偏小继续下跌，不能将两者合并为单一能源通胀信号。AI 与机器人暂无合格新增实证。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：长端收益率进一步上行，融资与估值压力加重",
+          "status": "晚市报价；非官方日终曲线或期限溢价分解",
+          "importance": "高",
+          "body": [
+            "AP 12/31 晚市报道，美国 10 年期收益率约 5.21%，前一日晚市约 5.06%；2 年期约 4.99%，前一日约 4.83%。相较早报 10 年期约 5.15%，利率压力进一步扩大；不同来源与时点不可混算为精确收盘变动。"
+          ],
+          "whyImportant": "分析：长短端同升同时提高借债成本和远期利润贴现率，高估值科技、AI 基建融资更敏感。",
+          "investmentImpact": "战争风险／能源→通胀预期→Fed 路径与美债→科技估值，是条件性链条。美国考虑伊朗新打击仍是报道，不等于已作决定；本窗口未核实新的 CPI／PPI／PCE、工资、Fed 决议／点阵图、赤字／发债政策或可靠期限溢价分解。日本债务／JGB／日元→资金回流→全球流动性仍待证实，未取得新干预、净资金流或可比信用利差数据。",
+          "tags": [
+            "美债",
+            "融资成本",
+            "期限溢价",
+            "日本流动性",
+            "科技估值"
+          ],
+          "sources": [
+            {
+              "title": "AP｜年末市场与美债晚市报价",
+              "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+            }
+          ],
+          "id": "2026-12-31-pm-1"
+        },
+        {
+          "category": "semi",
+          "title": "科技 / 半导体：美股连续第四天下跌，MU 跌 2.6%",
+          "status": "12/31 收盘已发生；非盈利指引更新",
+          "importance": "高",
+          "body": [
+            "12/31 收盘：标普 500 跌 0.90% 至 7265.61，纳指跌 0.96% 至 24493.17，道指跌 0.88% 至 49520.78；NVDA 跌 1.3%、MU 跌 2.6%、AMD 跌 1.4%。三大指数连续第四天下跌。",
+            "全市场成交约 147.6 亿股，低于过去 20 日平均 179.8 亿股；低成交量下的日内波动不宜直接外推为机构净流出。"
+          ],
+          "whyImportant": "分析：新增是收盘确认，而非早报期货或盘中判断；个股跌幅不能证明存储价格、客户订单或全年盈利发生新变化。",
+          "investmentImpact": "对 NVDA、MU、AMD、ASML 继续关注客户预算、许可、交付、良率与盈利兑现。早报 SK 海力士 DUV 采购不重复。当前已在美国中期选举后，贸易、关税与 AI 监管仍以正式文本为准，不把国会可能行动当作已实施限制。",
+          "tags": [
+            "MU",
+            "NVDA",
+            "AMD",
+            "半导体",
+            "风险偏好"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜美股与半导体收盘",
+              "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+            }
+          ],
+          "id": "2026-12-31-pm-2"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：WTI 收涨 5.9%，美国天然气反向下跌",
+          "status": "结算与 EIA 官方库存；战争升级仍未确认",
+          "importance": "高",
+          "body": [
+            "12/31 WTI 收于 80.87 美元／桶、涨 5.9%，高于早报 80.61 美元的盘中快照。涨势反映伊朗新打击风险重新定价，未据此确认实际新增减产或出口损失。",
+            "EIA 12/31 美东 10:30 发布：12/25 当周美国天然气库存减少 79 Bcf 至 3576 Bcf，比五年均值高 260 Bcf、约 7.8%。Barchart／Nasdaq 报道 2 月 NYMEX 天然气 NGG27 收跌 0.059 美元、跌 2.15%；不与已到期 1 月合约混用。"
+          ],
+          "whyImportant": "分析：地缘风险推动原油，美国天然气则受天气与库存供需约束；Henry Hub 也不能代表欧洲／亚洲 LNG 价格。",
+          "investmentImpact": "战争→油价／运费→通胀→美债→科技估值需逐段验证。观察真实装船、能源设施损失及持续供应，不能因油价上涨断言战争已升级，也不能因美国天然气便宜认定全球 AI 电力成本同步下降。早报铜关税与初请数据不重复。",
+          "tags": [
+            "WTI",
+            "天然气",
+            "EIA",
+            "中东",
+            "通胀"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜原油收市更新",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+            },
+            {
+              "title": "EIA｜12/31 天然气库存报告",
+              "url": "https://ir.eia.gov/ngs/ngs.html"
+            },
+            {
+              "title": "Barchart／Nasdaq｜2 月天然气结算",
+              "url": "https://www.nasdaq.com/articles/robust-storage-and-warm-us-weather-push-nat-gas-prices-lower"
+            }
+          ],
+          "id": "2026-12-31-pm-3"
+        },
+        {
+          "category": "ai",
+          "title": "AI / 科技：无实质更新，观察现金流与安全投入",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实足以改变未来 1–12 个月判断的新模型商业合同、财务指引或正式安全处置结果。此前 Anthropic 未遂入侵、模型使用争议及 NRG 购电合同不重复；年终预测不当作公司承诺。"
+          ],
+          "whyImportant": "分析：模型能力、融资、合同与实际现金回报须分开；股价波动不是新增商业化证据。",
+          "investmentImpact": "观察 hyperscaler 资本开支、付费使用、推理毛利、安全预算与融资条款，并与高利率下项目回报比较。缺少新增实证，暂不调整相关收入或盈利判断。",
+          "tags": [
+            "AI 商业化",
+            "现金流",
+            "资本开支",
+            "安全"
+          ],
+          "sources": [],
+          "id": "2026-12-31-pm-4"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无实质更新",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未找到合格的新 zero-shot generalization、cross-embodiment transfer、触觉／力控、robot-data efficiency、人类接管率、uptime、部署可靠性、硬件降本或真实付费 deployment／design win。普通演示、CES 预告及旧工厂验证不补数。"
+          ],
+          "whyImportant": "分析：没有检出合格新闻不等于公司没有进展；需可比较的任务表现、持续运行与客户付款。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence。观察执行器、手、传感器、电池、减速器成本及单位任务经济性；证据不足，暂不调整盈利或估值。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [],
+          "id": "2026-12-31-pm-5"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-am",
       "date": "2026-12-31",
       "period": "am",
