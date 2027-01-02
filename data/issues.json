@@ -4,6 +4,146 @@
   "archiveNote": "历史正文迁移自原 Dashboard；期次时间沿用原记录（约 PT）。",
   "issues": [
     {
+      "id": "2027-01-01-pm",
+      "date": "2027-01-01",
+      "period": "pm",
+      "time": "19:00",
+      "timezone": "America/Los_Angeles",
+      "updatedAt": "2027-01-01T19:04:00-08:00",
+      "summary": "晚报｜截至洛杉矶 1/1 19:04，与早报去重。美以恢复对伊朗的大规模打击，已从行动猜测转为确认发生，成为科技／半导体最重要的宏观风险。假期缺乏新的可比油气与利率定价；纽约 AI 安全义务进入执行阶段。芯片法案正式状态和机器人实证暂无合格新增确认。",
+      "cards": [
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：美以恢复打击伊朗，升级已确认",
+          "status": "军事行动已确认；供给损失及市场反应待核实",
+          "importance": "高",
+          "body": [
+            "美军中央司令部 1/1 发布声明，确认已对伊朗革命卫队展开重大作战，行动仍在继续；以军公告确认美以联合行动。与早报的“没有迫近行动”表态相比，这是实质性升级。以方页面为当地 1/2，处于洛杉矶 1/1 晚报窗口。",
+            "以军称侦测到伊朗向以色列发射导弹。关于伊朗核武进度、具体领导人是否遇袭及战果，不能把交战方指控或匿名消息当作独立确认；本期未核实新增油气设施损失、航运中断规模或持续时间。"
+          ],
+          "whyImportant": "分析：打击已发生，但能源供给是否受损决定冲击能否从风险溢价变成持续的成本与盈利压力。战事持续时间比单次袭击标题更重要。",
+          "investmentImpact": "战争→原油／LNG、运费与保险→通胀→Fed 预期与美债→科技估值。该链条是情景分析：避险买债也可能压低收益率，不能预设所有环节同向。NVDA、AMD 及高估值软件面临折现率与风险偏好压力；数据中心、电力与设备项目还受能源成本影响。观察能源设施、霍尔木兹实际通航及客户资本开支，暂不把风险情景折算成已损失订单。",
+          "tags": [
+            "伊朗",
+            "中东升级",
+            "NVDA",
+            "AMD",
+            "能源与估值"
+          ],
+          "sources": [
+            {
+              "title": "美军中央司令部／DVIDS｜1/1 重大作战声明",
+              "url": "https://www.dvidshub.net/video/1034784/centcom-initiates-major-combat-operations-against-irans-islamic-revolutionary-guard-corps-irgc"
+            },
+            {
+              "title": "IDF｜当地 1/2 联合行动公告",
+              "url": "https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/idf-live-updates-january-2-2027/"
+            },
+            {
+              "title": "Reuters｜打击、导弹与美国国会反应",
+              "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            }
+          ],
+          "id": "2027-01-01-pm-1"
+        },
+        {
+          "category": "macro",
+          "title": "宏观 / 市场环境：国会拟限制战争；假期价格不代表新定价",
+          "status": "立法意向，尚非生效限制；宏观数据无合格新增",
+          "importance": "高",
+          "body": [
+            "Reuters 报道，Jeffries 表示众议院民主党拟于下周推进具有约束力的立法，结束对伊朗战争。这是政治与立法意向，尚非已通过的停战或拨款限制。2026 年中期选举已经结束，现阶段应跟踪新国会的财政、贸易与监管行动。",
+            "1/1 为元旦休市日。本期未核实可比的新原油／天然气结算、美债曲线或期限溢价、美元／日元、信用利差和资金流；不重复昨晚收盘数字充当袭击后的市场反应。亦未核实本窗口新增 CPI／PPI／PCE、就业工资、Fed 决议／点阵图或赤字／发债政策。"
+          ],
+          "whyImportant": "分析：军事升级、国会制约和预算融资是不同变量；立法主张不等于战争结束，发债压力也不能仅凭战事标题量化。",
+          "investmentImpact": "观察清单：①原油与天然气实际供应、重开市报价；②2 年／10 年美债、通胀补偿及期限溢价，区分政策利率与长端供给压力；③赤字／新增拨款和国债拍卖，验证财政／发债→期限溢价→长端利率；④JGB／日元及日本跨境证券流，验证日本收益率→资金回流→全球流动性，不能只凭日元涨跌认定回流；⑤美元、信用利差与基金流是否共同显示风险偏好收缩；⑥选后关税、出口管制和 AI 监管的正式文本。",
+          "tags": [
+            "选后政策",
+            "财政与发债",
+            "期限溢价",
+            "JGB／日元",
+            "信用与资金流"
+          ],
+          "sources": [
+            {
+              "title": "Reuters｜Jeffries 立法意向",
+              "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            },
+            {
+              "title": "NYSE｜假期日历",
+              "url": "https://www.nyse.com/trade/hours-calendars"
+            }
+          ],
+          "id": "2027-01-01-pm-2"
+        },
+        {
+          "category": "ai",
+          "title": "AI / 科技：纽约 RAISE Act 开始执行，关注合规与发布节奏",
+          "status": "已生效义务；公告新增执行确认，非当日才立法",
+          "importance": "高",
+          "body": [
+            "纽约 DFS 署名公告于 1/1 20:33 GMT（洛杉矶 12:33）经新闻稿渠道分发，确认 RAISE Act 已生效：覆盖的前沿 AI 开发者须在 72 小时内报告重大安全事件；若有迫近的死亡或严重人身伤害风险，须在 24 小时内通知有关部门；发布新模型或显著不同模型时须提供透明度报告。",
+            "大型开发者另须提交季度灾难性风险评估。公告列出的已注册公司包括 Anthropic、Google、Meta、Microsoft、OpenAI、SpaceX Super Intelligence。生效日与此前立法属于已知安排，本期新增为执行确认及注册信息，不称其为突然出台的新禁令。"
+          ],
+          "whyImportant": "分析：安全事件与模型发布开始进入可执行的州级报告流程，合规资源、审计留痕及产品发布安排会影响商业化节奏；注册本身不是安全认证。",
+          "investmentImpact": "关注 GOOGL、META、MSFT 及模型供应商的安全投入和履约能力；对 NVDA／云算力需求的影响取决于实际研发与上线节奏。本公告不足以证明全国暂停训练、需求下降或收入损失。观察实际事件披露、执法及企业指引，暂不据此下调算力订单。",
+          "tags": [
+            "RAISE Act",
+            "AI 监管",
+            "GOOGL",
+            "META",
+            "MSFT"
+          ],
+          "sources": [
+            {
+              "title": "纽约 DFS 署名公告｜RAISE Act 执行与注册名单（新闻稿分发）",
+              "url": "https://www.einnews.com/pr_news/966098595/governor-hochul-holds-ai-developers-accountable-as-new-york-s-nation-leading-raise-act-now-in-effect"
+            }
+          ],
+          "id": "2027-01-01-pm-3"
+        },
+        {
+          "category": "semi",
+          "title": "半导体：法案正式状态暂无新增确认",
+          "status": "无实质更新",
+          "importance": "高",
+          "body": [
+            "本期未取得较早报新增的正式成法记录、最终实施规则或许可细则，不把“预计 1/1 无签字成法”改写成所有限制已生效。韩国出口与精炼铜关税早报已覆盖，本期不重复。"
+          ],
+          "whyImportant": "分析：法律进程、适用范围、实施期限与客户交付之间仍需逐项核对。",
+          "investmentImpact": "继续跟踪 NVDA、AMD、AVGO、ASML 的许可及设备服务规则，以及中方实际反制。没有新增确认，不据日期推算新增收入损失或全面稀土禁运。",
+          "tags": [
+            "出口管制",
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "ASML"
+          ],
+          "sources": [],
+          "id": "2027-01-01-pm-4"
+        },
+        {
+          "category": "robot",
+          "title": "Physical AI / 机器人投资信号：无实质更新",
+          "status": "无实质更新",
+          "importance": "中",
+          "body": [
+            "本窗口未核实可改变投资判断的新 zero-shot generalization、cross-embodiment transfer、触觉／力控精细操作、robot-data efficiency、接管率、uptime、真实部署可靠性、硬件降本或付费 deployment／design win。年终回顾与普通演示不作为新增证据。"
+          ],
+          "whyImportant": "分析：任务展示、规划产能和预订量不能替代连续运行可靠性、客户验收与单位任务经济性。",
+          "investmentImpact": "继续跟踪 NVDA、ON、ADI、TER、TSLA、Unitree、Figure、Nabtesco、Harmonic Drive、THK、Nidec、Google／Gemini Robotics、Physical Intelligence。观察执行器、手、传感器、电池、减速器的成本与良率，以及付费部署、接管频率和可用工时；暂无依据调整机器人盈利或估值。",
+          "tags": [
+            "Physical AI",
+            "可靠性",
+            "硬件经济性",
+            "付费部署"
+          ],
+          "sources": [],
+          "id": "2027-01-01-pm-5"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-am",
       "date": "2027-01-01",
       "period": "am",
